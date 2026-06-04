@@ -36,7 +36,7 @@ Clone the repository. Run the following line from your terminal / command prompt
 git clone https://github.com/siegarmi/LCA-MS.git
 ```
 
-Install the two python environments "ingredients" and "lca_meat_substitutes" using the provided yaml files.
+Set up the two python environments "ingredients" and "lca_meat_substitutes" using the provided yaml files.
 Run the following lines from your terminal / command prompt:
 
 ```
@@ -44,13 +44,31 @@ conda env create -f /path/to/folder/ingredients.yml
 conda env create -f /path/to/folder/lca_meat_substitutes.yml
 ```
 
-
-
-
-
 ## Run
 
+It is recommended to run the code from the provide jupyter notebooks in the following order:
+1. ingredient_list_parsing.ipynb
+2. value_chain_creation.ipynb
+3. LCA.ipynb
+Outputs will be stored in the "Outputs" folder.
 
+Either run them in an integrated development environment such as vs code or launch a jupyter lab.
+To run the first two notebooks, the jupyter lab should be launched from the "ingredients" environment:
+
+```
+conda activate ingredients
+jupyter lab
+```
+
+To run the last notebook, the jupyter lab should be launched from the "lca_meat_substitutes" environment:
+
+```
+conda activate lca_meat_substitutes
+jupyter lab
+```
+
+If access to the databases listed under the section [Database access](#database-access) is unavailable, only the first script can be run.
+However, (intermediate) results can be checked by running the first cell of the notebook to load necessary dependencies and the sections labelled "Inspection of results".
 
 ## Model dependencies
 
