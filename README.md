@@ -72,6 +72,8 @@ conda activate lca_meat_substitutes
 jupyter lab
 ```
 
+From the jupyter lab that opens in the web browser, navigate to the cloned repository and open the notebook. Run the cells step by step.
+
 If access to the databases listed under the section [Database access](#database-access) is unavailable, only the first script can be run.
 However, (intermediate) results can be checked by running the first cell of the notebook to load necessary dependencies and the sections labelled "Inspection of results".
 
