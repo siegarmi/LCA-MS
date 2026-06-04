@@ -1,0 +1,54 @@
+﻿name activity;name faostat;name water use;crop type
+almond production;Almonds, in shell;almond;perennial crop
+apple production;Apples;apple;perennial crop
+aubergine production, open field;Eggplants (aubergines);eggplant;annual crop
+barley grain production;Barley;barley;annual crop
+Beans, dry, at farm;Beans, dry;bean;annual crop
+Beans, green, at farm;String beans;greenbean;annual crop
+beetroot production;Edible roots and tubers with high starch or inulin content, n.e.c., fresh;beetfor;annual crop
+bell pepper production, open field;Chillies and peppers, green (Capsicum spp. and Pimenta spp.);chillieetc;annual crop
+black pepper production;Pepper (Piper spp.), raw;pepper;perennial crop
+blackcurrant cultivation;Currants;currant;perennial crop
+Broad beans, at farm;Broad beans and horse beans, green;broadbean;annual crop
+Cabbages, at farm;Cabbages;cabbage;annual crop
+Carrots and turnips, at farm;Carrots and turnips;carrot;annual crop
+Cassava, at farm;Cassava, fresh;cassava;annual crop
+Cauliflowers and broccoli, at farm;Cauliflowers and broccoli;cauliflower;annual crop
+chestnut production;Chestnuts, in shell;chestnut;perennial crop
+Chick peas, at farm;Chick peas, dry;chickpea;annual crop
+chilli production;Chillies and peppers, green (Capsicum spp. and Pimenta spp.);chillieetc;annual crop
+cocoa bean production, sun-dried;Cocoa beans;cocoa;perennial crop
+Coconuts, at orchard;Coconuts, in shell;coconut;perennial crop
+coriander production;Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw;aniseetc;annual crop
+grape production, conventional, plain region;Grapes;grape;perennial crop
+Groundnuts, with shell, at farm;Groundnuts, excluding shelled;groundnut;annual crop
+guar cultivation;Other pulses n.e.c.;legumenes;annual crop
+leek production;Leeks and other alliaceous vegetables;vegetablenes;annual crop
+lemon production;Lemons and limes;lemonlime;perennial crop
+Lentils, at farm;Lentils, dry;lentil;annual crop
+Linseed, at farm;Linseed;linseed;annual crop
+Lupins, at farm;Lupins;lupin;annual crop
+Maize, at farm;Maize (corn);maize;annual crop
+mango production;Mangoes, guavas and mangosteens;mango;perennial crop
+millet production;Millet;millet;annual crop
+mint production;Peppermint, spearmint;spinach;annual crop
+Mustard seed, at farm;Mustard seed;mustard;annual crop
+Oil palm fruit, at orchard;Oil palm fruit;oilpalm;perennial crop
+olive production;Olives;olive;perennial crop
+onion production;Onions and shallots, dry (excluding dehydrated);onion;annual crop
+orange production, fresh grade;Oranges;orange;perennial crop
+peach production;Peaches and nectarines;peachetc;perennial crop
+pomegranate production;Other fruits, n.e.c.;fruitnes;perennial crop
+Potatoes, at farm;Potatoes;potato;annual crop
+quinoa production;Quinoa;quinoa;annual crop
+radish production, unheated;Edible roots and tubers with high starch or inulin content, n.e.c., fresh;rootnes;annual crop
+Rice, at farm;Rice;rice;annual crop
+Sesame seed, at farm;Sesame seed;sesame;annual crop
+spelt grain production, conventional, plain region;Mixed grain;mixedgrain;annual crop
+Spinach, at farm;Spinach;spinach;annual crop
+sugar beet production;Sugar beet;sugarbeet;annual crop
+Sunflower seed, at farm;Sunflower seed;sunflower;annual crop
+tea production, dried;Tea leaves;tea;perennial crop
+tomato production, processing grade, open field;Tomatoes;tomato;annual crop
+zucchini production, conventional, plain region;Other vegetables, fresh n.e.c.;vegetablenes;annual crop
+hibiscus cultivation;Other stimulant, spice and aromatic crops, n.e.c.;spicenes;annual crop

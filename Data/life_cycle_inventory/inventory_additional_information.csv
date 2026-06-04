@@ -1,0 +1,423 @@
+﻿skip;;;;;;;;
+ingredient_name;type;data_source;comment;activity_name;additional_processes;cooled_transport;data_quality;data_quality_reason
+acerola extract;Functional ingredients;collected datasets;"see tab ""inventory""";acerola extract production;;no;medium;Directly covered by study relying on literature or lab-/pilot-scale data
+acerola juice;Functional ingredients;collected datasets;"see tab ""inventory""";acerola juice production;;yes;medium;Directly covered by study relying on literature or lab-/pilot-scale data
+acetic acid;Functional ingredients;ecoinvent;;market for acetic acid;;no;high;Database entry
+agar;Functional ingredients;collected datasets;"see tab ""inventory""";agar production;;no;high;Directly covered by study relying on industrial data
+agave syrup;Bulk ingredients;collected datasets;"see tab ""inventory""";agave syrup production;;no;high;Detailed inventory from Agribalyse database
+alcohol;Functional ingredients;ecoinvent;Multiple production pathways --> market used;market for ethanol, without water, in 95% solution state, from fermentation;;no;high;Database entry
+alcohol vinegar;Functional ingredients;collected datasets;"Approximated by corn vinegar; see tab ""inventory""";corn vinegar production;;no;low;Close proxy with low quality data
+algae;Bulk ingredients;collected datasets;"see tab ""inventory""";brown algae drying;;no;medium;"Cultivation directly covered by study using industry-scale data; drying energy consumption estimated"
+alginate;Functional ingredients;collected datasets;"see tab ""inventory""";sodium alginate extraction;;no;medium;"Cultivation directly covered by study using industry-scale data; biorefinery modelled based on lab-data"
+allspice;Functional ingredients;collected datasets;"Approximated by black pepper;see tab ""inventory""";black pepper drying;;no;low;Weak/general proxy
+almonds;Bulk ingredients;collected datasets;"see tab ""inventory""";almond milling;;no;high;Only milling energy added to database inventory of almond production
+alpha-cyclodextrin;Functional ingredients;ecoinvent;Approximated by glucose;market for glucose;;no;low;Weak/general proxy
+ammonium bicarbonate;Functional ingredients;ecoinvent;;ammonium bicarbonate production;;no;high;Database entry
+ammonium carbonate;Functional ingredients;ecoinvent;;ammonium carbonate production;;no;high;Database entry
+anis;Functional ingredients;ecoinvent;Approximated by coriander seed;coriander production;;no;low;Weak/general proxy
+annatto bixin;Functional ingredients;collected datasets;"see tab ""inventory""";annatto bixin production;;no;low;Inventory of study has relevant gaps/unclarities
+anthocyanin;Functional ingredients;collected datasets;"see tab ""inventory""";anthocyanin extraction;;no;low;Inventory compiled from multiple sources for process parameters
+antioxidant;Functional ingredients;ecoinvent;"Approximated by citric acid;Multiple production pathways --> market used";market for citric acid;;no;low;Weak/general proxy
+apple;Bulk ingredients;ecoinvent;;apple production;"slicing of ingredients;steam peeling;washing of ingredients";no;high;Database entry
+apple fiber;Functional ingredients;collected datasets;"see tab ""inventory""";fruit and vegetable fiber production;;no;low;Inventory compiled from multiple sources for process parameters
+apple juice concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";apple juice concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+apple puree;Functional ingredients;collected datasets;"see tab ""inventory""";apple puree production;;yes;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+apple vinegar;Functional ingredients;collected datasets;"Approximated by wine vinegar;see tab ""inventory""";wine vinegar production;;no;low;Weak/general proxy
+arabic gum;Functional ingredients;collected datasets;"see tab ""inventory""";arabic gum production;;no;low;Inventory compiled from multiple sources for process parameters
+aroma;Functional ingredients;collected datasets;"see tab ""inventory""";average aroma production;;no;low;Approximated as a mix of several aroma extracts
+aromatic plants;Functional ingredients;collected datasets;"Approximated by dried mint; see tab ""inventory""";dried mint production;;no;low;Weak/general proxy
+aronia powder;Functional ingredients;collected datasets;"see tab ""inventory""";aronia powder production;;no;low;"Aronia cultivation approximated by blackcurrant; Inventory for juice production based on industry data; drying step compiled from multiple sources for process parameters"
+ascorbic acid;Functional ingredients;ecoinvent;;ascorbic acid production;;no;high;Database entry
+average fiber;Functional ingredients;collected datasets;"see tab ""inventory""";average fiber;;no;low;Approximated as a mix of several fiber sources
+average cheese;Bulk ingredients;agrifootprint;;Cheese, from cheese production, at processing;;yes;high;Database entry
+average starch;Bulk ingredients;collected datasets;"see tab ""inventory""";average starch;;no;low;Approximated as a mix of several starch sources
+average vinegar;Functional ingredients;collected datasets;"Approximated by corn vinegar;see tab ""inventory""";corn vinegar production;;no;low;Weak/general proxy
+balsamic vinegar;Functional ingredients;collected datasets;"Approximated by wine vinegar;see tab ""inventory""";wine vinegar production;;no;low;Weak/general proxy
+bamboo fiber;Functional ingredients;collected datasets;"see tab ""inventory""";bamboo fiber extraction;;no;low;Inventory compiled from multiple sources for process parameters
+barley;Bulk ingredients;agrifootprint;;Barley grain, dried, at storage;;no;high;Database entry
+basil;Functional ingredients;collected datasets;"see tab ""inventory""";dried basil production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+bay leaf;Functional ingredients;ecoinvent;Approximated by dried tea leaves;tea production, dried;;no;low;Weak/general proxy
+bean flour;Bulk ingredients;collected datasets;"see tab ""inventory""";bean milling;;no;high;"Bean cultivation covered by database; dehulling and milling energy and losses estimated from multiple sources for peas."
+bean protein;Bulk ingredients;collected datasets;"see tab ""inventory""";bean protein isolation;;no;medium;"Bean cultivation covered by database; Processing approximated by pea processing using a robust inventory."
+beans;Bulk ingredients;agrifootprint;;Beans, dry, dried, at storage;water blanching;no;high;Database entry
+beet juice concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";sugar beet concentrate production;;no;medium;"Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+beetroot;Bulk ingredients;collected datasets;"see tab ""inventory""";beetroot production;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;high;Detailed inventory from Agribalyse database
+beetroot concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";beetroot concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+beets concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";sugar beet concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+bell pepper;Bulk ingredients;ecoinvent;;bell pepper production, open field;"slicing of ingredients;steam peeling;washing of ingredients";yes;high;Database entry
+bell pepper juice concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";bell pepper juice concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+bell pepper puree;Bulk ingredients;collected datasets;"see tab ""inventory""";bell pepper puree production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+beta-carotene;Functional ingredients;collected datasets;"see tab ""inventory""";carotene production, dunaliella;;no;medium;Cultivation directly covered by study based on modelled data. Some adjustments necessary to better reflect industrial scale.
+black beans;Bulk ingredients;agrifootprint;;Beans, dry, dried, at storage;water blanching;no;high;Database entry
+blackcurrant concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";blackcurrant concentrate production;;no;low;"Blackcurrant cultivation approximated by blueberry cultivations; Cultivation covered by database; Inventory for juice production based on industry data for different products; concentration step compiled from multiple sources for process parameters"
+brandy vinegar;Functional ingredients;collected datasets;"see tab ""inventory""";brandy vinegar production;;no;low;Inventory compiled from multiple sources for process parameters
+breadcrumb;Bulk ingredients;ecoinvent;;breadcrumbs production;;no;high;Database entry
+broccoli;Bulk ingredients;agrifootprint;;Cauliflowers and broccoli, at farm;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+broth;Bulk ingredients;collected datasets;"see tab ""inventory""";broth production;;no;medium;Inventory from Agribalyse database for one recipe (but high variability among broths)
+buckwheat;Bulk ingredients;agrifootprint;Approximated by oat grain;Oat grain, dried, at storage;water blanching;no;low;Weak/general proxy
+buckwheat flour;Bulk ingredients;collected datasets;"Approximated by oat flour; see tab ""inventory""";oat flour production;;no;low;Weak/general proxy
+buffered vinegar powder;Functional ingredients;collected datasets;"see tab ""inventory""";buffered vinegar powder production;;no;low;Inventory compiled from multiple sources for process parameters
+bulgur;Bulk ingredients;agrifootprint;Approximated by wheat grain;Wheat grain, dried, at storage;water blanching;no;medium;Close proxy
+butter;Bulk ingredients;ecoinvent;;butter production, from cow milk;;yes;high;Database entry
+butter beans;Bulk ingredients;agrifootprint;Approximated by just beans;Beans, dry, dried, at storage;water blanching;no;medium;Close proxy
+cabbage;Bulk ingredients;agrifootprint;;Cabbages, at farm;"slicing of ingredients;washing of ingredients;steam blanching";no;high;Database entry
+calcium;Functional ingredients;ecoinvent;Approximated by calcium carbonate;calcium carbonate production, precipitated;;no;low;Weak/general proxy
+calcium acetate;Functional ingredients;ecoinvent;"Approximated by citric acid;Multiple production pathways --> market used";market for citric acid;;no;low;Weak/general proxy
+calcium alginate;Functional ingredients;collected datasets;"Approximated by sodium alginate;see tab ""inventory""";sodium alginate extraction;;no;medium;Close proxy with medium quality data
+calcium carbonate;Functional ingredients;ecoinvent;;calcium carbonate production, precipitated;;no;high;Database entry
+calcium chloride;Functional ingredients;ecoinvent;Multiple production pathways --> market used;market for calcium chloride;;no;high;Database entry
+calcium citrates;Functional ingredients;ecoinvent;"Approximated by citric acid;Multiple production pathways --> market used";market for citric acid;;no;low;Weak/general proxy
+calcium disodium edta;Functional ingredients;ecoinvent;Approximated by inorganic chemical production;market for chemical, inorganic;;no;low;Weak/general proxy
+calcium hydroxide;Functional ingredients;ecoinvent;;hydrated lime production, loose;;no;high;Database entry
+calcium lactate;Functional ingredients;ecoinvent;Approximated by lactic acid production;lactic acid production;;no;low;Weak/general proxy
+calcium oxide;Functional ingredients;ecoinvent;;quicklime production, milled, loose;;no;high;Database entry
+calcium phosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+calcium propionat;Functional ingredients;ecoinvent;Approximated by organic chemical production;market for chemical, organic;;no;low;Weak/general proxy
+calcium sulphate;Functional ingredients;ecoinvent;;market for gypsum, mineral;;no;high;Database entry
+cane sugar;Bulk ingredients;agrifootprint;;Sugar, from sugar cane, at processing;;no;high;Database entry
+cannellini beans;Bulk ingredients;agrifootprint;Approximated by just beans;Beans, dry, dried, at storage;water blanching;no;medium;Close proxy
+carrageenan;Functional ingredients;collected datasets;"see tab ""inventory""";carrageenan production;;no;medium;Directly covered by study relying on a mix of pilot and industrial data. Minor adjustments necessary, e.g., drying step modelled based on multiple inputs.
+caramel;Functional ingredients;collected datasets;"see tab ""inventory""";caramel production;;no;low;Inventory compiled from multiple sources for process parameters
+caraway;Functional ingredients;ecoinvent;Approximated by coriander seed;coriander production;;no;low;Weak/general proxy
+cardamom;Functional ingredients;collected datasets;"see tab ""inventory""";cardamom drying;;no;high;Directly covered by study relying on industrial-scale data
+carotene;Functional ingredients;collected datasets;"see tab ""inventory""";carotene production, dunaliella;;no;medium;Cultivation directly covered by study based on modelled data. Some adjustments necessary to better reflect industrial scale.
+carrot;Bulk ingredients;agrifootprint;;Carrots and turnips, at farm;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;high;Database entry
+carrot concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";carrot concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+carrot fiber;Functional ingredients;collected datasets;"see tab ""inventory""";fruit and vegetable fiber production;;no;low;Inventory compiled from multiple sources for process parameters
+carrot puree;Bulk ingredients;collected datasets;"see tab ""inventory""";carrot puree production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+cauliflower;Bulk ingredients;agrifootprint;;Cauliflowers and broccoli, at farm;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+cauliflower juice concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";cauliflower concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+cayenne pepper;Functional ingredients;collected datasets;"Approximated by chilli powder;see tab ""inventory""";chilli powder production;;no;medium;Close proxy with medium quality data
+celery;Bulk ingredients;ecoinvent;;celery production;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+celery powder;Functional ingredients;collected datasets;"see tab ""inventory""";celery powder production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+cellulose;Functional ingredients;ecoinvent;;cellulose fibre production;;no;high;Database entry
+cheddar cheese;Bulk ingredients;agrifootprint;Approximated by average cheese;Cheese, from cheese production, at processing;;yes;medium;Close proxy
+cheese;Bulk ingredients;agrifootprint;;Cheese, from cheese production, at processing;;yes;high;Database entry
+cherry tomato;Bulk ingredients;ecoinvent;;tomato production, processing grade, open field;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+chestnut flour;Bulk ingredients;collected datasets;"see tab ""inventory""";chestnut flour production;;no;high;"Directly covered by study relying on farm data; energy for milling added"
+chickpea;Bulk ingredients;agrifootprint;;Chick peas, dried, at storage;water blanching;no;high;Database entry
+chickpea flour;Bulk ingredients;collected datasets;"see tab ""inventory""";chickpea milling;;no;high;"Chickpea cultivation covered by database; dehulling and milling energy and losses estimated from multiple sources for peas."
+chickpea protein isolate;Bulk ingredients;collected datasets;"see tab ""inventory""";chickpea protein isolation;;no;medium;"Chickpea cultivation covered by database; Processing approximated by pea processing using a robust inventory."
+chilli;Functional ingredients;ecoinvent;;chilli production;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+chilli paste;Functional ingredients;collected datasets;"see tab ""inventory""";chilli paste production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+chilli powder;Functional ingredients;collected datasets;"see tab ""inventory""";chilli powder production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+chives;Functional ingredients;ecoinvent;Approximated by onions;onion production;washing of ingredients;yes;medium;Close proxy
+chlorella;Functional ingredients;collected datasets;"see tab ""inventory""";chlorella powder production;;no;high;Directly covered by study relying on industrial data for cultivation and lab-/pilot-scale data for processing
+chlorella oil;Functional ingredients;collected datasets;"see tab ""inventory""";chlorella oil production;;no;high;Directly covered by study relying on industrial data for cultivation and lab-/pilot-scale data for processing
+cinnamon;Functional ingredients;collected datasets;"see tab ""inventory""";cinnamon drying;;no;high;Directly covered by study relying on industrial-scale data
+citric acid;Functional ingredients;ecoinvent;;market for citric acid;;no;high;Database entry
+citrus extract;Functional ingredients;collected datasets;"see tab ""inventory""";citrus peel phenol extraction;;no;low;Inventory compiled from multiple sources for process parameters
+citrus fiber;Functional ingredients;collected datasets;"see tab ""inventory""";fruit and vegetable fiber production;;no;low;Inventory compiled from multiple sources for process parameters
+clove;Functional ingredients;collected datasets;"see tab ""inventory""";clove drying;;no;high;Directly covered by study relying on industrial-scale data
+cocoa beans;Bulk ingredients;ecoinvent;;cocoa bean production, sun-dried;;no;high;Database entry
+cocoa butter;Bulk ingredients;collected datasets;"see tab ""inventory""";cocoa processing, butter;;yes;high;Directly covered by study relying on industrial data
+cocoa extract;Functional ingredients;collected datasets;"see tab ""inventory""";cocoa powder phenol extraction;;no;low;Inventory for phenol extraction compiled from multiple sources for process parameters
+cocoa powder;Functional ingredients;collected datasets;"see tab ""inventory""";cocoa processing, powder;;no;high;Directly covered by study relying on industrial data
+coconut;Bulk ingredients;agrifootprint;;Coconuts, dehusked, at processing;;no;high;Database entry
+coconut extract;Functional ingredients;agrifootprint;Approximated by coconut oil;Refined coconut oil, at processing;;no;medium;Close proxy
+coconut milk;Bulk ingredients;collected datasets;"see tab ""inventory""";coconut milk production;;no;high;Inventory from Agribalyse database
+coconut oil;Bulk ingredients;agrifootprint;;Refined coconut oil, at processing;;no;high;Database entry
+coriander;Functional ingredients;ecoinvent;;coriander production;;no;high;Database entry
+corn;Bulk ingredients;agrifootprint;;Maize, at farm;;yes;high;Database entry
+corn fiber;Functional ingredients;collected datasets;"see tab ""inventory""";corn wet milling, fiber;;no;high;Directly covered by study relying on industrial data
+corn flour;Bulk ingredients;agrifootprint;;Maize flour, at processing;;no;high;Database entry
+corn oil;Bulk ingredients;agrifootprint;;Refined maize germ oil (solvent), at processing;;no;high;Database entry
+corn protein;Bulk ingredients;collected datasets;"see tab ""inventory""";corn gluten drying;;no;high;Directly covered by study relying on industrial data
+corn starch;Bulk ingredients;collected datasets;"see tab ""inventory""";corn wet milling, starch;;no;high;Directly covered by study relying on industrial data
+corn syrup;Bulk ingredients;collected datasets;"see tab ""inventory""";corn starch refining;;no;high;Directly covered by study relying on industrial data
+corn vinegar;Functional ingredients;collected datasets;"see tab ""inventory""";corn vinegar production;;no;low;Inventory compiled from multiple sources for process parameters
+couscous;Bulk ingredients;agrifootprint;Approximated by wheat grain;Wheat grain, dried, at storage;water blanching;no;medium;Close proxy
+cream;Bulk ingredients;ecoinvent;;market for cream, from cow milk;;yes;high;Database entry
+cucumber;Bulk ingredients;ecoinvent;;cucumber production, in heated greenhouse;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+cumin;Functional ingredients;collected datasets;"see tab ""inventory""";cumin drying;;no;high;Directly covered by study relying on industrial-scale data
+curry;Functional ingredients;collected datasets;"see tab ""inventory""";curry powder production;;no;low;Composition approximated
+date;Bulk ingredients;ecoinvent;;palm date production;;yes;high;Database entry
+defatted soy flour;Bulk ingredients;collected datasets;"see tab ""inventory""";soybean defatting, meal;;no;high;Robust inventory based on multiple studies (most relying on industrial data)
+defatted sunflower seeds;Bulk ingredients;agrifootprint;;Sunflower seed expelled dehulled (pressing), at processing;;no;high;Database entry
+dextrin;Functional ingredients;collected datasets;"see tab ""inventory""";dextrine production, from wheat starch slurry;;no;low;Inventory for dextine extraction compiled from multiple sources for process parameters
+dextrose;Functional ingredients;ecoinvent;;glucose production;;no;high;Database entry
+diacetyl tartaric acid;Functional ingredients;ecoinvent;Approximated by organic chemical production;market for chemical, organic;;no;low;Weak/general proxy
+dicalcium phosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+diglyceride;Functional ingredients;collected datasets;"see tab ""inventory""";diglyceride approximation;;no;medium;Close proxy
+dill;Functional ingredients;collected datasets;"see tab ""inventory""";dried dill production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+diphosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+dipotassium phosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+disodium dihydrogen diphosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+disodium diphosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+dried apple;Bulk ingredients;collected datasets;"see tab ""inventory""";dried apple production;;no;low;Inventory compiled from multiple sources for process parameters
+dried tomato;Bulk ingredients;collected datasets;"see tab ""inventory""";dried tomato production;;no;low;Inventory compiled from multiple sources for process parameters
+egg powder;Functional ingredients;collected datasets;"see tab ""inventory""";egg powder production;;no;low;Inventory compiled from multiple sources for process parameters
+egg white powder;Functional ingredients;collected datasets;"see tab ""inventory""";egg white powder production;;no;low;Inventory compiled from multiple sources for process parameters
+egg yolk powder;Functional ingredients;collected datasets;"see tab ""inventory""";egg yolk powder production;;no;low;Inventory compiled from multiple sources for process parameters
+eggplant;Bulk ingredients;ecoinvent;;aubergine production, open field;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;high;Database entry
+emmental cheese;Bulk ingredients;agrifootprint;Approximated by average cheese;Cheese, from cheese production, at processing;;yes;medium;Close proxy
+euchema algae;Bulk ingredients;collected datasets;"see tab ""inventory""";red algae drying;;no;high;Directly covered by study relying on industrial data. Minor adjustments necessary, e.g., drying step modelled based on multiple inputs.
+faba bean;Bulk ingredients;collected datasets;"see tab ""inventory""";faba bean cleaning and dehulling;;no;high;"Faba bean cultivation covered by database; dehulling energy and losses estimated from multiple sources for peas."
+faba bean flour;Bulk ingredients;collected datasets;"see tab ""inventory""";faba bean milling;;no;high;"Faba bean cultivation covered by database; dehulling and milling energy and losses estimated from multiple sources for peas."
+faba bean protein concentrate;Bulk ingredients;collected datasets;"see tab ""inventory""";faba bean protein concentration;;no;medium;"Faba bean cultivation covered by database; Processing approximated by pea processing using a robust inventory."
+faba bean protein isolate;Bulk ingredients;collected datasets;"see tab ""inventory""";faba bean protein isolation;;no;medium;"Faba bean cultivation covered by database; Processing approximated by pea processing using a robust inventory."
+fennel seed;Functional ingredients;ecoinvent;Approximated by coriander seed;coriander production;;no;low;Weak/general proxy
+fenugreek;Functional ingredients;ecoinvent;Approximated by coriander seed;coriander production;;no;low;Weak/general proxy
+ferments;Functional ingredients;ecoinvent;;enzymes production;;no;high;Database entry
+feta cheese;Bulk ingredients;collected datasets;"see tab ""inventory""";feta cheese production;;yes;high;Detailed inventory from Agribalyse database
+figs;Bulk ingredients;ecoinvent;Approxmated by pomegranate;pomegranate production;;yes;low;Weak/general proxy
+flavor;Functional ingredients;collected datasets;"Approximated by average aroma;see tab ""inventory""";average aroma production;;no;low;Weak/general proxy
+food coloring;Functional ingredients;collected datasets;"Approximated by beet juice concentrate because it was the most used colorant in the dataset;see tab ""inventory""";sugar beet concentrate production;;no;low;Weak/general proxy
+fructose;Functional ingredients;ecoinvent;Approximated by glucose production;glucose production;;no;low;Weak/general proxy
+fruit and plant concentrates;Functional ingredients;collected datasets;"Approximated by beet juice concentrate because it was the most used concentrate in the dataset;see tab ""inventory""";sugar beet concentrate production;;no;low;Weak/general proxy
+galangal root;Bulk ingredients;agrifootprint;Approximated by potatoes;Potatoes, at farm;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;low;Weak/general proxy
+garlic;Bulk ingredients;ecoinvent;Approximated by onion;onion production;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;low;Weak/general proxy
+garlic paste;Bulk ingredients;collected datasets;"see tab ""inventory""";garlic paste production;;no;low;"Cultivation approximated by onions; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+garlic powder;Functional ingredients;collected datasets;"see tab ""inventory""";garlic powder production;;no;low;"Cultivation approximated by onions; Inventory for juice production based on industry data for similar products; drying step compiled from multiple sources for process parameters"
+gherkin;Bulk ingredients;ecoinvent;Approximated by cucumber;cucumber production, in heated greenhouse;"slicing of ingredients;washing of ingredients;steam blanching";yes;low;Weak/general proxy
+ginger;Bulk ingredients;collected datasets;"see tab ""inventory""";conventional ginger cultivation;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;high;Directly covered by study relying on industrial-scale data
+ginger powder;Functional ingredients;collected datasets;"see tab ""inventory""";ginger powder production;;no;medium;"Cultivation directly covered by study relying on industrial-scale data; Inventory for juice production based on industry data for similar products; drying step compiled from multiple sources for process parameters"
+glucose;Functional ingredients;ecoinvent;;glucose production;;no;high;Database entry
+monosodium glutamate;Functional ingredients;ecoinvent;Approximated by citric acid;citric acid production;;no;low;Weak/general proxy
+glycerine;Functional ingredients;ecoinvent;;glycine production;;no;high;Database entry
+glycerol;Functional ingredients;ecoinvent;Approximated by glycerine;glycine production;;no;low;Weak/general proxy
+goat cheese;Bulk ingredients;collected datasets;"Approximated by feta cheese;see tab ""inventory""";feta cheese production;;no;medium;Close proxy with high quality data
+gouda cheese;Bulk ingredients;agrifootprint;Approximated by average cheese;Cheese, from cheese production, at processing;;yes;medium;Close proxy
+grape concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";grape concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+green bean;Bulk ingredients;agrifootprint;;Beans, green, at farm;"washing of ingredients;steam blanching";yes;high;Database entry
+guar gum;Functional ingredients;collected datasets;"see tab ""inventory""";guar gum production;;no;medium;"Directly covered by study relying on real farm data; field emissions not quantified"
+hemp seeds;Functional ingredients;agrifootprint;Approximated by linseeds;Linseed, dried, at storage;water blanching;no;low;Weak/general proxy
+herbs;Functional ingredients;collected datasets;"Approximated by dried mint; see tab ""inventory""";dried mint production;;no;low;Weak/general proxy
+hibiscus extract;Functional ingredients;collected datasets;"see tab ""inventory""";hibiscus extract production;;no;low;Cultivation and processing inventory compiled from multiple souces to obtain process parameters
+honey;Bulk ingredients;collected datasets;"see tab ""inventory""";honey production;;no;low;Inventory compiled from multiple sources for process parameters
+hydrochloric acid;Functional ingredients;ecoinvent;Multiple production pathways --> market used;market for hydrochloric acid, without water, in 30% solution state;;no;high;Database entry
+hydrolysed corn protein;Bulk ingredients;collected datasets;"see tab ""inventory""";corn gluten hydrolysis and drying;;no;high;Directly covered by study relying on industrial data
+hydrolysed rapeseed protein;Bulk ingredients;collected datasets;"see tab ""inventory""";rapeseed protein hydrolysis;;no;high;"Cultivation covered by database; robust inventory for processing developed within this study; hydrolysis step adapted from soy protein"
+hydrolysed soy protein concentrate;Bulk ingredients;collected datasets;"see tab ""inventory""";soy protein concentrate hydrolysis;;no;high;"Soy cultivation covered by database; Processing data from robust inventory except for hydrolysis step, which was modelled based on process parameters"
+hydrolysed soy protein isolate;Bulk ingredients;collected datasets;"see tab ""inventory""";soy protein isolate hydrolysis;;no;high;"Soy cultivation covered by database; Processing data from robust inventory except for hydrolysis step, which was modelled based on process parameters"
+hydrolysed wheat protein;Bulk ingredients;collected datasets;"see tab ""inventory""";wheat gluten and starch separation, including gluten hydrolysis;;no;high;"Cultivation covered by database; robust inventory for processing; hydrolysis step adapted from soy protein"
+inoculate;Functional ingredients;collected datasets;"Approximated by yeast; see tab ""inventory""";yeast production;;no;low;Weak/general proxy
+inulin;Functional ingredients;collected datasets;"see tab ""inventory""";inulin extraction;;no;low;Inventory compiled from multiple sources for process parameters
+iron;Functional ingredients;ecoinvent;Multiple production pathways --> market used;market for iron ore concentrate;;no;high;Database entry
+iron diphosphate;Functional ingredients;ecoinvent;Approximated by inorganic chemical production;chemical production, inorganic;;no;low;Weak/general proxy
+iron fumarate;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+iron gluconate;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+iron oxide;Functional ingredients;ecoinvent;Approximated by inorganic chemical production;chemical production, inorganic;;no;low;Weak/general proxy
+iron pyrophosphate;Functional ingredients;ecoinvent;Approximated by inorganic chemical production;chemical production, inorganic;;no;low;Weak/general proxy
+jackfruit;Bulk ingredients;ecoinvent;Approximated by mango cultivation;mango production;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;low;Weak/general proxy
+kidney beans;Bulk ingredients;agrifootprint;Approximated by just beans;Beans, dry, dried, at storage;water blanching;no;medium;Close proxy
+konjac;Functional ingredients;collected datasets;"see tab ""inventory""";konjac glucomannan extraction;;no;low;"Inventory compiled from multiple sources for process parameters; proxy for cultivation"
+lactic acid;Functional ingredients;ecoinvent;;lactic acid production;;no;high;Database entry
+lecithin;Functional ingredients;collected datasets;"see tab ""inventory""";lecithin drying;;no;low;Inventory compiled from multiple sources for process parameters
+leek;Bulk ingredients;collected datasets;"see tab ""inventory""";leek production;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Detailed inventory from Agribalyse database
+leek concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";leek concentrate production;;no;medium;"Cultivation covered by detailed inventory; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+leek powder;Functional ingredients;collected datasets;"see tab ""inventory""";leek powder production;;no;medium;"Cultivation covered by detailed inventory; Inventory for juice production based on industry data for similar products; drying step compiled from multiple sources for process parameters"
+lemon;Bulk ingredients;ecoinvent;;lemon production;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+lemon fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";fruit and vegetable fiber production;;no;low;Inventory compiled from multiple sources for process parameters
+lemon juice concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";lemon concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+lemon powder;Functional ingredients;collected datasets;"see tab ""inventory""";lemon powder production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; drying step compiled from multiple sources for process parameters"
+lemongrass;Functional ingredients;ecoinvent;Approximated by sugar cane production;Sugar cane, at farm;"slicing of ingredients;washing of ingredients;steam blanching";yes;low;Weak/general proxy
+lemongrass oil;Functional ingredients;collected datasets;"see tab ""inventory""";lemongrass oil extraction;;no;low;"Inventory compiled from multiple sources for process parameters; cultivation approximated by sugar cane"
+lentils;Bulk ingredients;agrifootprint;;Lentils, at farm;water blanching;no;high;Database entry
+lime juice concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";lime concentrate production;;no;medium;"Cultivation approximated by database entry for lemons; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+lime powder;Functional ingredients;collected datasets;"see tab ""inventory""";lime powder production;;no;medium;"Cultivation approximated by database entry for lemons; Inventory for juice production based on industry data for similar products; drying step compiled from multiple sources for process parameters"
+linseed;Bulk ingredients;agrifootprint;;Linseed, dried, at storage;water blanching;no;high;Database entry
+linseed flour;Bulk ingredients;collected datasets;"see tab ""inventory""";defatted linseed milling;;no;high;"Defatted linseed covered by database; energy demand for drying added"
+linseed oil;Bulk ingredients;agrifootprint;;Refined linseed oil (solvent), at processing;;no;high;Database entry
+locust bean gum;Functional ingredients;collected datasets;"Approximated by guar gum;see tab ""inventory""";guar gum production;;no;low;Medium proxy with medium quality data
+lovage;Functional ingredients;collected datasets;"see tab ""inventory""";dried lovage production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+lupin;Bulk ingredients;agrifootprint;;Lupins, dried, at storage;;no;high;Database entry
+lupin tempeh;Bulk ingredients;collected datasets;"Approximated by tempeh; see tab ""inventory""";tempeh production;;no;low;Weak/general proxy
+lycopene;Functional ingredients;collected datasets;"see tab ""inventory""";lycopene extraction;;no;medium;Directly covered by study relying on literature or lab-/pilot-scale data
+mace;Functional ingredients;collected datasets;"see tab ""inventory""";mace drying;;no;high;Directly covered by study relying on industrial-scale data
+malic acid;Functional ingredients;collected datasets;"see tab ""inventory""";malic acid synthesis;;no;low;Inventory compiled from multiple sources for process parameters
+malt extract;Functional ingredients;collected datasets;"see tab ""inventory""";malt extract production;;no;low;"Inventory for malted barley worth from multiple studies for beer production; malt extraction step added based on process parameters"
+malt vinegar;Functional ingredients;collected datasets;"see tab ""inventory""";malt vinegar production;;no;low;"Inventory for malted barley worth from multiple studies for beer production; vinegar production step added based on process parameters"
+malted barley;Functional ingredients;collected datasets;"see tab ""inventory""";malt production, from barley;;no;high;Directly covered by study relying on industrial data
+maltodextrin;Functional ingredients;collected datasets;"see tab ""inventory""";maltodextrin production;;no;medium;Inventory compiled from two different studies
+maltose;Functional ingredients;collected datasets;"Approximated by malt extract;see tab ""inventory""";malt extract production;;no;low;Medium proxy with low quality data
+mango puree;Bulk ingredients;collected datasets;"see tab ""inventory""";mango puree production;;yes;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+maple syrup;Bulk ingredients;collected datasets;"see tab ""inventory""";maple syrup production;;no;high;Detailed inventory from Agribalyse database
+marjoram;Functional ingredients;collected datasets;"see tab ""inventory""";dried marjoram production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+methylcellulose;Functional ingredients;collected datasets;"see tab ""inventory""";methylcellulose production;;no;low;Stochiometric approximation
+microbial coagulant;Functional ingredients;ecoinvent;;enzymes production;;no;high;Database entry
+milk;Bulk ingredients;agrifootprint;;Whole milk, at processing;;yes;high;Database entry
+milk powder;Bulk ingredients;agrifootprint;;Whole milk powder, at processing;;no;high;Database entry
+millet;Bulk ingredients;ecoinvent;;millet production;water blanching;no;high;Database entry
+mint;Functional ingredients;collected datasets;"see tab ""inventory""";dried mint production;;no;medium;heating energy approximated
+molasses;Functional ingredients;agrifootprint;;Sugar beet molasses, at processing;;no;high;Database entry
+monoglyceride;Functional ingredients;collected datasets;"see tab ""inventory""";monoglyceride approximation;;no;low;Stochiometric approximation
+mozzarella cheese;Bulk ingredients;agrifootprint;Approximated by average cheese;Cheese, from cheese production, at processing;;yes;medium;Close proxy
+mushroom;Bulk ingredients;collected datasets;"see tab ""inventory""";mushroom production;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Directly covered by study relying on real farm data
+mushroom extract;Functional ingredients;collected datasets;"see tab ""inventory""";mushroom phenol extraction;;no;low;Inventory compiled from multiple sources for process parameters
+mustard;Functional ingredients;agrifootprint;;Mustard seed, dried, at storage;;no;high;Database entry
+mycoprotein;Bulk ingredients;collected datasets;"see tab ""inventory""";mycoprotein production;;no;medium;"Directly covered by study relying on old industry scale data; process efficiency has been updated based on impact reduction in newer studies with confidential inventories"
+natural flavor;Functional ingredients;collected datasets;"Approximated by average aroma;see tab ""inventory""";average aroma production;;no;low;Weak/general proxy
+niacin;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+nigella;Functional ingredients;ecoinvent;Approximated by coriander seed;coriander production;;no;low;Weak/general proxy
+natriumascorbate;Functional ingredients;ecoinvent;Approximated by nitric acid;nitric acid, without water, in 50% solution state;;no;low;Weak/general proxy
+nutmeg;Functional ingredients;collected datasets;"see tab ""inventory""";nutmeg drying;;no;high;Directly covered by study relying on industrial-scale data
+nuts;Bulk ingredients;collected datasets;"Approximated by almonds;see tab ""inventory""";almond milling;;no;low;Weak/general proxy
+oat fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";oat fiber processing;;no;medium;"Inventory for oat husks covered by database; energy for milling added"
+oat flakes;Bulk ingredients;collected datasets;"see tab ""inventory""";oat flake production;;no;high;"Inventory for oat production covered by database; oat flaking added based on industry-scale inventory"
+oat flour;Bulk ingredients;collected datasets;"see tab ""inventory""";oat flour production;;no;medium;"Inventory for oat production covered by database; energy for milling added based on wheat milling"
+oat protein;Bulk ingredients;collected datasets;"see tab ""inventory""";oat protein concentration;;no;high;Directly covered by study relying on industry scale-date
+oats;Bulk ingredients;agrifootprint;;Oat grain, dried, at storage;;no;high;Database entry
+olive;Bulk ingredients;ecoinvent;;olive production;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+olive oil;Bulk ingredients;collected datasets;"see tab ""inventory""";olive oil production;;no;high;"Cultivation covered by database; oil extraction based on invenotry from Agribalyse"
+onion;Bulk ingredients;ecoinvent;;onion production;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";no;high;Database entry
+onion powder;Functional ingredients;collected datasets;"see tab ""inventory""";onion powder production;;no;low;Inventory compiled from multiple sources for process parameters
+onion puree;Bulk ingredients;collected datasets;"see tab ""inventory""";onion puree production;;yes;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+orange juice concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";orange concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+orange peel;Functional ingredients;ecoinvent;Approximated by lemon production;lemon production;"slicing of ingredients;washing of ingredients;steam blanching";yes;low;Weak/general proxy
+oregano;Functional ingredients;collected datasets;"see tab ""inventory""";dried oregano production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+oregano oil;Functional ingredients;collected datasets;"see tab ""inventory""";oregano oil extraction;;no;low;"Cultivation approximated by mint; oil extraction compiled from muliple sources for process parameters"
+palm oil;Bulk ingredients;agrifootprint;;Refined palm oil, at processing;;no;high;Database entry
+paprika powder;Functional ingredients;collected datasets;"Approximated by chilli powder; see tab ""inventory""";chilli powder production;;no;medium;Close proxy with medium quality data
+parmesan cheese;Bulk ingredients;agrifootprint;Approximated by average cheese;Cheese, from cheese production, at processing;;yes;low;Weak/general proxy
+parsley;Functional ingredients;collected datasets;"see tab ""inventory""";dried parsley production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+parsnip;Bulk ingredients;agrifootprint;;Carrots and turnips, at farm;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;high;Database entry
+pea;Bulk ingredients;agrifootprint;;Peas, dry, dried, at storage;water blanching;no;high;Database entry
+pea fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";pea protein isolation, fiber;;no;high;"Pea cultivation covered by database; Processing data from robust inventory"
+pea flour;Bulk ingredients;collected datasets;"see tab ""inventory""";pea milling;;no;high;"Pea cultivation covered by database; Processing data from robust inventory"
+pea protein concentrate;Bulk ingredients;collected datasets;"see tab ""inventory""";pea protein concentration;;no;high;"Pea cultivation covered by database; Processing data from robust inventory"
+pea protein isolate;Bulk ingredients;collected datasets;"see tab ""inventory""";pea protein isolation, protein;;no;high;"Pea cultivation covered by database; Processing data from robust inventory"
+pea starch;Bulk ingredients;collected datasets;"see tab ""inventory""";pea protein isolation, starch;;no;high;"Pea cultivation covered by database; Processing data from robust inventory"
+peach powder;Functional ingredients;collected datasets;"see tab ""inventory""";peach powder production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; drying step compiled from multiple sources for process parameters"
+peanut;Bulk ingredients;agrifootprint;;Groundnuts, shelled, at processing;;no;high;Database entry
+pectin;Functional ingredients;collected datasets;"see tab ""inventory""";pectin extraction;;no;medium;"Directly covered by study relying on literature or lab-/pilot-scale data; energy demands and sources were adapted to better reflect industry-scale"
+pepper;Functional ingredients;collected datasets;"see tab ""inventory""";black pepper drying;;no;high;Detailed inventory from Agribalyse database complemented by data on sun-drying
+phenol;Functional ingredients;collected datasets;"Approximated by average aroma;see tab ""inventory""";average aroma production;;no;low;Weak/general proxy
+pine nuts;Bulk ingredients;collected datasets;"Approximated by chestnuts;see tab ""inventory""";chestnut production;;no;low;Weak/general proxy
+plantain fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";fruit and vegetable fiber production;;no;low;Inventory compiled from multiple sources for process parameters
+polyphosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+pomegranate extract;Functional ingredients;collected datasets;"see tab ""inventory""";pomegranate peel phenol extraction;;no;low;Inventory compiled from multiple sources for process parameters
+poppy seeds;Functional ingredients;agrifootprint;Approximated by linseed;Linseed, dried, at storage;;no;low;Weak/general proxy
+potassium acetate;Functional ingredients;ecoinvent;"Approximated by acetic acid;multiple production methods --> market used";market for acetic acid;;no;low;Weak/general proxy
+potassium alginate;Functional ingredients;collected datasets;"Approximated by sodium alginate;see tab ""inventory""";sodium alginate extraction;;no;medium;Close proxy with medium quality data
+potassium chloride;Functional ingredients;ecoinvent;;potassium chloride production;;no;high;Database entry
+potassium hydroxide;Functional ingredients;ecoinvent;;potassium hydroxide production;;no;high;Database entry
+potassium iodate;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+potassium lactate;Functional ingredients;ecoinvent;Approximated by lactic acid production;lactic acid production;;no;low;Weak/general proxy
+potassium phosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+potassium sorbate;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+potato;Bulk ingredients;agrifootprint;;Potatoes, cooled, at storage;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;high;Database entry
+potato fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";fruit and vegetable fiber production;;no;low;Inventory compiled from multiple sources for process parameters
+potato flakes;Bulk ingredients;collected datasets;"see tab ""inventory""";potato flake production;;no;high;"Cultivation covered by database; Processing directly covered by study relying on industrial data"
+potato flour;Bulk ingredients;collected datasets;"see tab ""inventory""";potato flour production;;no;high;"Cultivation covered by database; Processing directly covered by study relying on industrial data"
+potato powder;Bulk ingredients;collected datasets;"Approximated by potato flour;see tab ""inventory""";potato flour production;;no;medium;Close proxy with high quality data
+potato protein;Bulk ingredients;agrifootprint;;Potato protein, at processing;;no;high;Database entry
+potato starch;Bulk ingredients;agrifootprint;;Potato starch dried, at processing;;no;high;Database entry
+preservatives;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+psyllium fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";psyllium fiber production;;no;low;Inventory compiled from multiple sources for process parameters
+pumpkin;Bulk ingredients;ecoinvent;Approximated by zucchini production;zucchini production, conventional, plain region;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;medium;Close proxy
+pumpkin seed;Bulk ingredients;collected datasets;"see tab ""inventory""";pumpkin seed production;;no;low;Inventory compiled from multiple sources for process parameters
+quinoa;Bulk ingredients;collected datasets;"see tab ""inventory""";quinoa production;water blanching;no;high;Directly covered by study relying on farm data
+radish concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";radish concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data for similar products; concentration step compiled from multiple sources for process parameters"
+raisins;Bulk ingredients;collected datasets;"see tab ""inventory""";raisin production;;no;medium;"Cultivation covered by database; drying step added"
+rapeseed oil;Bulk ingredients;agrifootprint;;Refined rapeseed oil (pressing), at processing;;no;high;Database entry
+rapeseed protein;Bulk ingredients;collected datasets;"see tab ""inventory""";rapeseed protein isolation;;no;high;"Cultivation covered by database; processing based on robust inventory developed within this study"
+rice;Bulk ingredients;agrifootprint;;Rice, dried, at storage;water blanching;no;high;Database entry
+rice bran oil;Bulk ingredients;agrifootprint;;Refined rice bran oil, at processing;;no;high;Database entry
+rice flake;Bulk ingredients;collected datasets;"see tab ""inventory""";rice flaking;;no;low;Approximation from oat flaking
+rice flour;Bulk ingredients;collected datasets;"see tab ""inventory""";rice flour production;;no;high;"Rice cultivation covered by database; milling energy and losses estimated from multiple sources for wheat."
+rice protein;Bulk ingredients;collected datasets;"see tab ""inventory""";rice starch and protein separation, protein;;no;high;"Cultivation covered by database; processing based on robust inventory developed within this study"
+rice starch;Bulk ingredients;collected datasets;"see tab ""inventory""";rice starch and protein separation, starch;;no;high;"Cultivation covered by database; processing based on robust inventory developed within this study"
+rice syrup;Bulk ingredients;collected datasets;"see tab ""inventory""";rice syrup production;;no;low;Inventory compiled from multiple sources for process parameters
+ricotta cheese;Bulk ingredients;agrifootprint;Approximated by average cheese;Cheese, from cheese production, at processing;;yes;low;Weak/general proxy
+roquefort cheese;Bulk ingredients;agrifootprint;Approximated by average cheese;Cheese, from cheese production, at processing;;yes;medium;Close proxy
+rosemary;Functional ingredients;collected datasets;"see tab ""inventory""";dried rosemary production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+rusk;Bulk ingredients;collected datasets;"see tab ""inventory""";rusk production;;no;high;Inventory from Agribalyse database
+rye flour;Bulk ingredients;agrifootprint;;Rye flour, at processing;;no;high;Database entry
+safflower oil;Functional ingredients;agrifootprint;Approximated by sunflower oil;Refined sunflower oil (pressing), at processing;;no;low;Weak/general proxy
+sage;Functional ingredients;collected datasets;"see tab ""inventory""";dried sage production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+salt;Functional ingredients;ecoinvent;;market for salt;;no;high;Database entry
+sea buckthorn oil;Functional ingredients;collected datasets;"see tab ""inventory""";sea buckthorn extraction;;no;low;"Cultivation approximated by blackcurrant; Inventory compiled from multiple sources for process parameters"
+sea salt;Functional ingredients;ecoinvent;;salt production from seawater, evaporation pond;;no;high;Database entry
+seasoning;Functional ingredients;collected datasets;"Approximated by black pepper;see tab ""inventory""";black pepper drying;;no;low;Weak/general proxy
+seaweed;Bulk ingredients;collected datasets;"see tab ""inventory""";brown algae drying;;no;medium;"Cultivation directly covered by study using industry-scale data; drying energy consumption estimated"
+sesame;Bulk ingredients;agrifootprint;;Sesame seed, dried, at storage;;no;high;Database entry
+sesame oil;Functional ingredients;collected datasets;"see tab ""inventory""";sesame oil production;;no;medium;"Cultivation covered by database; oil extraction modified based on close proxy rapeseed oil extraction"
+sesame paste;Bulk ingredients;collected datasets;"see tab ""inventory""";sesame paste production;;no;medium;Inventory from Agribalyse database for one recipe (many exist)
+shea fat;Bulk ingredients;collected datasets;"see tab ""inventory""";shea butter production;;no;medium;"Directly covered by study relying on industrial data; however scenarios depend highly on mechnaization which can be variable (only mechanized case considered)"
+shochu;Functional ingredients;ecoinvent;Approximated by ethanol production from sugar beet;ethanol production from sugar beet;;no;low;Weak/general proxy
+silicon dioxide;Functional ingredients;ecoinvent;;silica sand production;;no;high;Database entry
+smoke;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+sodium acetate;Functional ingredients;ecoinvent;"Approximated by acetic acid;multiple production methods --> market used";market for acetic acid;;no;low;Weak/general proxy
+sodium alginate;Functional ingredients;collected datasets;"see tab ""inventory""";sodium alginate extraction;;no;medium;"Cultivation directly covered by study using industry-scale data; biorefinery modelled based on lab-data"
+sodium ascorbate;Functional ingredients;ecoinvent;Approximated by ascorbic acid production;ascorbic acid production;;no;low;Weak/general proxy
+sodium bicarbonate;Functional ingredients;ecoinvent;;soda production, solvay process;;no;high;Database entry
+sodium carboxyl;Functional ingredients;ecoinvent;Approximated by carboxymethyl cellulose powder;carboxymethyl cellulose production, powder;;no;low;Weak/general proxy
+sodium diphosphate;Functional ingredients;ecoinvent;Approximated by sodium phosphate;sodium phosphate production;;no;low;Weak/general proxy
+sodium hydroxide;Functional ingredients;ecoinvent;Multiple production methods --> market used;market for sodium hydroxide, without water, in 50% solution state;;no;high;Database entry
+sodium lactate;Functional ingredients;ecoinvent;Approimated by lactic acid;lactic acid production;;no;low;Weak/general proxy
+sodium metabisulphite;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+sodium phosphates;Functional ingredients;ecoinvent;;sodium phosphate production;;no;high;Database entry
+sodium sulphite;Functional ingredients;ecoinvent;;sodium sulfite production;;no;high;Database entry
+soft cheese;Bulk ingredients;agrifootprint;Approximated by average cheese;Cheese, from cheese production, at processing;;yes;medium;Close proxy
+sorbic acid;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+sorbitol;Functional ingredients;ecoinvent;Approximated by glucose;glucose production;;no;low;Weak/general proxy
+soy fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";soy fiber production;;no;medium;Directly covered by study relying on modelled data
+soy flour;Bulk ingredients;collected datasets;"see tab ""inventory""";soybean full-fat flour production;;no;low;Inventory compiled from multiple sources for process parameters
+soy protein concentrate;Bulk ingredients;collected datasets;"see tab ""inventory""";soy protein concentration;;no;high;"Soy cultivation covered by database; Processing data from robust inventory"
+soy protein isolate;Bulk ingredients;collected datasets;"see tab ""inventory""";soy protein isolation;;no;high;"Soy cultivation covered by database; Processing data from robust inventory"
+soy sauce;Bulk ingredients;collected datasets;"see tab ""inventory""";soy sauce production;;no;medium;Inventory from Agribalyse database for one recipe (many exist)
+soybean oil;Bulk ingredients;collected datasets;"see tab ""inventory""";soybean oil refining;;no;high;"Soy cultivation covered by database; Processing data from robust inventories"
+soybeans;Bulk ingredients;agrifootprint;;Soybeans, dried, at storage;;no;high;Database entry
+spelt;Bulk ingredients;ecoinvent;;spelt grain production, conventional, plain region;water blanching;no;high;Database entry
+spice;Functional ingredients;collected datasets;"Approximated by black pepper;see tab ""inventory""";black pepper drying;;no;low;Weak/general proxy
+spinach;Bulk ingredients;agrifootprint;;Spinach, at farm;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+spirit vinegar;Functional ingredients;collected datasets;"Approximated by corn vinegar;see tab ""inventory""";corn vinegar production;;no;low;Close proxy with low quality data
+spirulina;Functional ingredients;collected datasets;"see tab ""inventory""";spirulina powder production;;no;high;Directly covered by study relying on industry data
+spirulina oil;Functional ingredients;collected datasets;"see tab ""inventory""";spirulina oil production;;no;medium;"Cultivation based on industry data; oil extraction approximated based on chlorella (adjusting for yields)"
+spring onion;Bulk ingredients;ecoinvent;Approximated by onions;onion production;"slicing of ingredients;washing of ingredients;steam blanching";yes;medium;Close proxy
+star anise;Functional ingredients;collected datasets;"Approximated by black pepper;see tab ""inventory""";black pepper drying;;no;low;Weak/general proxy
+stearin;Functional ingredients;ecoinvent;Approximated by stearic acid;market for stearic acid;;no;low;Weak/general proxy
+sucrose ester;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+sugar;Bulk ingredients;agrifootprint;;Sugar, from sugar beet, at processing;;no;high;Database entry
+sugar beet concentrate;Functional ingredients;collected datasets;"see tab ""inventory""";sugar beet concentrate production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+sunflower oil;Bulk ingredients;agrifootprint;;Refined sunflower oil (pressing), at processing;;no;high;Database entry
+sunflower protein;Bulk ingredients;collected datasets;"see tab ""inventory""";sunflower protein concentration;;no;high;"Cultivation covered by database; processing based on robust inventory developed within this study"
+sunflower seeds;Bulk ingredients;agrifootprint;;Sunflower seed, dried, at storage;;no;high;Database entry
+sweet potato;Bulk ingredients;agrifootprint;Approximated by potatoes;Potatoes, at farm;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;medium;Close proxy
+syrup;Bulk ingredients;collected datasets;"Approximated by corn syrup;see tab ""inventory""";corn starch refining;;no;low;Weak/general proxy
+tapioca;Bulk ingredients;agrifootprint;;Cassava, at farm;"slicing of ingredients;steam peeling;washing of ingredients;steam blanching";yes;high;Database entry
+tapioca starch;Bulk ingredients;agrifootprint;;Tapioca starch (with use of co-products), at processing;;no;high;Database entry
+tapioca syrup;Bulk ingredients;collected datasets;"see tab ""inventory""";tapioca syrup production;;no;low;Approximated by rice syrup production replacing rice flour by cassava starch
+tara gum;Functional ingredients;collected datasets;"Approximated by guar gum;see tab ""inventory""";guar gum production;;no;low;Medium proxy with medium quality data
+tea extract;Functional ingredients;collected datasets;"see tab ""inventory""";tea catechins extraction;;no;low;Inventory compiled from multiple sources for process parameters
+tempeh;Bulk ingredients;collected datasets;"see tab ""inventory""";tempeh production;;yes;high;Directly covered by study relying on industry data
+tetrasodium diphosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+thiamin;Functional ingredients;ecoinvent;Approximated by organic chemical production;chemical production, organic;;no;low;Weak/general proxy
+thickener;Functional ingredients;ecoinvent;Approximated by methylcellulose (most used thickener in dataset);methylcellulose production;;no;low;Weak/general proxy
+thyme;Functional ingredients;collected datasets;"see tab ""inventory""";dried thyme production;;no;low;"Cultivation approximated by mint; heating energy approximated"
+thyme oil;Functional ingredients;collected datasets;"see tab ""inventory""";thyme oil extraction;;no;low;"Cultivation approximated by mint; inventory for oil extraction compiled from multiple sources for process parameters"
+titanium dioxide;Functional ingredients;ecoinvent;Multiple production methods --> market used;market for titanium dioxide;;no;high;Database entry
+tofu average;Bulk ingredients;ecoinvent;;tofu production;;yes;high;Database entry
+tofu calcium sulphate;Bulk ingredients;ecoinvent;;tofu production;;yes;high;Database entry
+tofu multi-coagulant;Bulk ingredients;ecoinvent;;tofu production;;yes;high;Database entry
+tofu nigari;Bulk ingredients;ecoinvent;;tofu production;;yes;high;Database entry
+tomato;Bulk ingredients;ecoinvent;Multiple production methods --> market used;tomato production, processing grade, open field;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry
+tomato juice;Bulk ingredients;collected datasets;"see tab ""inventory""";tomato juice production;;no;high;"Cultivation covered by database; Inventory for juice production based on industry data"
+tomato paste;Bulk ingredients;collected datasets;"see tab ""inventory""";tomato paste production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; concentration step compiled from multiple sources for process parameters"
+tomato powder;Functional ingredients;collected datasets;"see tab ""inventory""";tomato powder production;;no;medium;"Cultivation covered by database; Inventory for juice production based on industry data; drying step compiled from multiple sources for process parameters"
+tricalcium citrate;Functional ingredients;ecoinvent;Approximated by citric acid;citric acid production;;no;low;Weak/general proxy
+triphosphate;Functional ingredients;ecoinvent;Approximated by phosphate fertilizer;monoammonium phosphate production;;no;low;Weak/general proxy
+turmeric;Functional ingredients;collected datasets;"see tab ""invenotry""";turmeric powder production;;no;medium;"Cultivation directly covered by study relying on industrial-scale data; Inventory for juice production based on industry data for similar products; drying step compiled from multiple sources for process parameters"
+vegetable fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";fruit and vegetable fiber production;;no;low;Inventory compiled from multiple sources for process parameters
+vegetarian rennet;Functional ingredients;ecoinvent;;enzymes production;;no;high;Database entry
+vinegar;Functional ingredients;collected datasets;"Approximated by corn vinegar;see tab ""inventory""";corn vinegar production;;no;low;Close proxy with low quality data
+vinegar powder;Functional ingredients;collected datasets;"see tab ""inventory""";vinegar powder production;;no;low;Inventory compiled from multiple sources for process parameters
+vitamin b12;Functional ingredients;collected datasets;"see tab ""inventory""";vitamin B12 production;;no;medium;Directly covered by study relying on literature data
+wakame;Bulk ingredients;collected datasets;"see tab ""inventory""";brown algae drying;;no;medium;"Cultivation directly covered by study using industry-scale data; drying energy consumption estimated"
+water;Bulk ingredients;ecoinvent;Multiple production methods --> market used;market for tap water;;no;high;Database entry
+wheat fiber;Bulk ingredients;collected datasets;"see tab ""inventory""";wheat gluten and starch separation, fiber;;no;high;"Wheat cultivation covered by database; Processing data from robust inventory"
+wheat flakes;Bulk ingredients;collected datasets;"see tab ""inventory""";wheat flaking;;no;medium;"Wheat cultivation covered by database; Flaking approximated by oat flaking"
+wheat flour;Bulk ingredients;collected datasets;"see tab ""inventory""";wheat milling, flour;;no;high;"Wheat cultivation covered by database; Processing data from robust inventory"
+wheat protein;Bulk ingredients;collected datasets;"see tab ""inventory""";wheat gluten and starch separation, gluten;;no;high;"Wheat cultivation covered by database; Processing data from robust inventory"
+wheat starch;Bulk ingredients;collected datasets;"see tab ""inventory""";wheat gluten and starch separation, starch;;no;high;"Wheat cultivation covered by database; Processing data from robust inventory"
+whey powder;Bulk ingredients;agrifootprint;;Whey powder dried, at processing;;no;high;Database entry
+white beans;Bulk ingredients;agrifootprint;Approximated by just beans;Beans, dry, dried, at storage;water blanching;no;medium;Close proxy
+white wine vinegar;Functional ingredients;collected datasets;"see tab ""inventory""";wine vinegar production;;no;low;Inventory compiled from multiple sources for process parameters
+wine;Functional ingredients;collected datasets;"see tab ""inventory""";wine production, average;;no;high;Directly covered by study relying on farm data
+wine vinegar;Functional ingredients;collected datasets;"see tab ""inventory""";wine vinegar production;;no;low;Inventory compiled from multiple sources for process parameters
+xanthan gum;Functional ingredients;collected datasets;"see tab ""inventory""";xanthan gum production;;no;medium;Directly covered by study relying on modelled data
+yeast extract;Functional ingredients;collected datasets;"see tab ""inventory""";yeast extract production;;no;medium;"Yeast production covered by study relying on industry data; extract production modelled based on multiple sources for parameter values"
+zinc;Functional ingredients;ecoinvent;Multiple production methods --> market used;market for zinc;;no;high;Database entry
+zinc oxide;Functional ingredients;ecoinvent;;zinc oxide production;;no;high;Database entry
+zucchini;Bulk ingredients;ecoinvent;;zucchini production, conventional, plain region;"slicing of ingredients;washing of ingredients;steam blanching";yes;high;Database entry

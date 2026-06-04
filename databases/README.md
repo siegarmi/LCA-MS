@@ -1,0 +1,3 @@
+Store the Agrifootprint v.6.3 database here as a Simapro.csv file and save it as agrifootprint_6_3_all_allocations.csv. (Even if it only contains economic allocation data, this is fine)
+
+If a different version or format of the agrifootprint database is used, or if it was not obtained via openLCA, the code in "import_agrifootprint_db_functions.py" might need to be adapted for the matching with ecoinvent v3.11.

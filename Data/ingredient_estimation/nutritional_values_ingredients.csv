@@ -1,0 +1,266 @@
+﻿Ingredient;Energy_kcal;Protein_g;Carbohydrates_g;Sugar_g;Total_fat_g;Saturated_fat_g;Fiber_g;Calcium_mg;Iron_mg;Potassium_mg;Magnesium_mg;Sodium_mg;Vitamin_C_mg;Vitamin_A_IU;Vitamin_E_mg;Source
+butter;717;0.85;0.06;0.06;81.1;50.5;0;24;0.02;24;2;11;0;2500;2.32;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173430/nutrients
+cocoa butter;884;0;0;0;100;59.7;0;0;0;0;0;0;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171421/nutrients
+coconut fat;884;0;0;0;100;86.5;0;0;0;0;0;0;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172365/nutrients
+coconut oil;892;0;0;0;99.1;82.5;0;1;0.05;0;0;0;0;0;0.11;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171412/nutrients
+corn oil;900;0;0;0;100;12.9;0;0;0;0;0;0;0;0;14.3;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171029/nutrients
+flaxseed oil;884;0.11;0;0;100;8.98;0;1;0;0;0;0;0;0;0.47;https://fdc.nal.usda.gov/fdc-app.html#/food-details/167702/nutrients
+olive oil;884;0;0;0;100;10.7;0;0;0.1;0.9;0.9;0;0;43;25.92;https://naehrwertdaten.ch/en/search/#/food/340771
+palm oil;884;0;0;0;100;49.3;0;0;0.01;0;0;0;0;0;15.9;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171015/nutrients
+rapeseed oil;884;0;0;0;100;7.36;0;0;0;0;0;0;0;0;17.5;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172336/nutrients
+rice bran oil;884;0;0;0;100;19.7;0;0;0.07;0;0;0;0;0;32.3;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171013/nutrients
+sesame oil;884;0;0;0;100;14.2;0;0;0;0;0;0;0;0;1.4;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171016/nutrients
+shea fat;884;0;0;0;100;46.6;0;0;0;0;0;0;0;0;0;https://www.healthifyme.com/blog/shea-butter/
+soybean oil;884;0;0;0;100;15.6;0;0;0.05;0;0;0;0;0;8.18;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171411/nutrients
+sunflower oil;884;0;0;0;100;10;0;0.9;0.1;0.9;0;0.9;0;0;51.26;https://naehrwertdaten.ch/en/search/#/food/340753
+chlorella oil;884;0;0;0;100;33.77;0;NA;NA;NA;NA;0;NA;NA;NA;Assumption: 100% fat and 33.77% saturated fats (https://doi.org/10.3390/app131810451)
+spirulina oil;884;0;0;0;100;51.03;0;NA;NA;NA;NA;0;NA;NA;NA;Assumption: 100% fat and 51.03% saturated fats (https://doi.org/10.3390/app131810451)
+average oil;886.1818182;0.01;0;0;99.91818182;25.25818182;0;0.263636364;0.034545455;0.163636364;0.081818182;0.081818182;0;3.909090909;15.21272727;estimated as an average
+corn starch;354;0.3;88;0;0;0;0.6;1;0.5;5;2;6;0;107;0;https://naehrwertdaten.ch/en/search/#/food/340838
+potato starch;336;0.6;83.1;0;0.1;0;0.1;35;1.8;15;6;8;0;0;0;https://naehrwertdaten.ch/en/search/#/food/340181
+wheat starch;348;0.4;85.8;0;0.1;0;1.2;0;0;16;4;2;0;0;0;https://naehrwertdaten.ch/en/search/#/food/339462
+rice starch;343;0.8;85;0;0;0;0;0;0;0;0;11;0;0;0;https://frida.fooddata.dk/food/179?lang=en
+pea starch;357;0.8;87.1;0.1;0;0;2.1;1.7;1;3;0;32.7;0;0;0;https://www.ingredion.com/na/en-us/search.html?initialTab=&q=pea+starch&activePage=1&perPage=6
+tapioca starch;353;0.1;87.8;0;0.1;0;0;27;0.2;25;0;3;0;0;0;https://www.ingredion.com/na/en-us/search.html?initialTab=&q=tapioca+starch&activePage=5&perPage=6
+average starch;348.5;0.5;86.13333333;0.016666667;0.05;0;0.666666667;10.78333333;0.583333333;10.66666667;2;10.45;0;17.83333333;0;estimated as an average
+bamboo fiber;190;0;0.5;0.5;0;0;93.8;0.02;1.39;0;0;20.7;0;0;0;https://www.ingredion.com/na/en-us/search.html?initialTab=&q=bamboo+fiber&activePage=1&perPage=6
+citrus fiber;27;0;3.4;0;1;0.3;92.2;200;0;0;0;560;0;0;0;https://www.ingredion.com/na/en-us/search.html?initialTab=&q=citrus+fiber&activePage=1&perPage=6
+oat fiber;6;0;1.1;0;0.1;0;96;NA;NA;NA;NA;0;NA;NA;NA;https://portal.pacovis.ch/Spezifikation/R176.12,5?docType=FOODSPEZ
+pea fiber;25;4;1;0;1;0;90;0;0;0;0;0;0;0;0;https://www.ebroingredients.com/ingredients/pulse/pisumrich-pea-fiber/
+potato fiber;47;0;11.8;0;0;0;74.2;43;0;2;0;382;0;0;0;https://www.ingredion.com/na/en-us/search.html?initialTab=&q=potato+fiber&activePage=1&perPage=6
+psyllium fiber;43.6;0;10.9;0;0;0;78;0;17;970;0;111;0;0;0;https://fdc.nal.usda.gov/food-details/1742558/nutrients
+wheat fiber;197;0;0;0;0.5;0;96;NA;NA;NA;NA;0.4;NA;NA;NA;https://portal.pacovis.ch/Spezifikation/2607.4?docType=FOODSPEZ
+average fiber;76.51428571;0.571428571;4.1;0.071428571;0.371428571;0.042857143;88.6;48.604;3.678;194.4;0;153.4428571;0;0;0;estimated as an average
+apple;57;0.28;11.2;10;0.15;0;2.4;6;0.13;100;5;2;0;51;0.18;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168202/nutrients
+apricot;48;1.4;9.24;9.24;0.39;0;2;13;0.39;259;10;1;10;1930;0.89;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171697/nutrients
+figs;249;3.3;54.1;47.9;0.93;0;9.8;162;2.03;680;68;10;1.2;10;0.35;https://fdc.nal.usda.gov/fdc-app.html#/food-details/174665/nutrients
+date;277;1.81;68.3;66.5;0.15;0;6.7;64;0.9;696;54;1;0;149;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168191/nutrients
+gherkin;11;0.33;1.06;1.06;0.2;0.052;1.2;0;0.4;23;4;1210;1;191;0.09;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169379/nutrients
+lemon;29;1.1;6.52;2.5;0.3;0.039;2.8;26;0.6;138;8;2;53;22;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/167746/nutrients
+pineapple;50;0.54;11.7;9.85;0.12;0.009;1.4;13;0.29;109;12;1;47.8;58;0.02;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169124/nutrients
+jackfruit;95;1.72;21.7;19.1;0.64;0.195;1.5;24;0.23;448;29;2;13.7;110;0.34;https://fdc.nal.usda.gov/fdc-app.html#/food-details/174687/nutrients
+cheddar cheese;410;24.2;2.13;0.27;33.8;19.4;0;711;0.16;76;27;644;0;994;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170899/nutrients
+emmental cheese;408;28.4;0;0;32.6;20.3;0;1030;0.4;84;31;170;0;976.7;0.35;https://naehrwertdaten.ch/en/search/#/food/340165
+feta cheese;265;14.2;3.88;0;21.5;13.3;0;493;0.65;62;19;1140;0;422;0.18;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173420/nutrients
+goat cheese;364;21.6;0.12;0.12;29.8;20.6;0;298;1.62;158;29;415;0;1460;0.26;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173433/nutrients
+mozzarella cheese;299;22.2;2.4;0;22.1;13.9;0;505;0.44;76;20;486;0;676;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170845/nutrients
+parmesan cheese;392;35.8;3.22;0.11;25;14.8;0;1180;0.82;92;44;1180;0;781;0.22;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170848/nutrients
+ricotta cheese;150;7.54;7.27;0.27;10.2;6.42;0;206;0.13;219;20;110;0;445;0.11;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170851/nutrients
+roquefort cheese;369;21.5;2;0;30.6;19.3;0;662;0.56;91;30;1810;0;1050;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171250/nutrients
+gouda cheese;356;24.9;2.22;2.22;27.4;17.6;0;700;0.24;121;29;819;0;563;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171241/nutrients
+average cheese;334.8;22.3;2.6;0.3;25.9;16.2;0.0;642.8;0.6;108.8;27.7;752.7;0.0;818.6;0.1;estimated as an average
+cream;252;2.3;3.4;3.4;25.4;15.3;0;84;0;130;7.5;48;0.6;893.3;0.6;https://naehrwertdaten.ch/en/search/#/food/340357
+double cream;468;1.9;2.7;2.7;50;30;0;49;0.1;65;5;22;1;1476.7;1.64;https://naehrwertdaten.ch/en/search/#/food/340818
+milk powder;480;24.7;35.1;35.1;26.2;15.7;0;1060;0.7;1160;88;370;11;800;0.5;https://naehrwertdaten.ch/en/search/#/food/340270
+milk;59;3.2;4.8;4.8;2.9;1.7;0;120;0;160;11;39;0.7;96.7;0.09;https://naehrwertdaten.ch/en/search/#/food/341058
+sheep milk;108;5.98;5.36;5.36;7;4.6;0;193;0.1;137;18;44;4.2;147;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170882/nutrients
+goat milk;57;2.8;4.2;4.2;3.2;2;0;120;0;200;10;32;2;183.3;0.08;https://naehrwertdaten.ch/en/search/#/food/339673
+whey powder;359;58.1;29.1;1.16;1.16;0.581;0;698;1.26;872;233;372;34.9;2910;7.85;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173177/nutrients
+corn flour;375;5.59;80.9;0.64;1.39;0.171;1.9;2;0.91;90;18;1;0;214;0.15;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169695/nutrients
+breadcrumbs;373;12.7;73.5;4.4;2.1;0.5;4.5;50;1.2;130;23;400;0;0;0.4;https://naehrwertdaten.ch/en/search/#/food/339686
+oat flakes;381;13.5;59.5;1;7.5;1;10.5;53;3.8;400;120;20;0;0;0.75;https://naehrwertdaten.ch/en/search/#/food/339720
+oat flour;404;14.7;59.2;0.8;9.12;1.61;6.5;55;4;371;144;19;0;0;0.7;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169741/nutrients
+rice flour;366;5.95;77.7;0.12;1.42;0.386;2.4;10;0.35;76;35;0;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169714/nutrients
+rice flake;352;7.8;74;0.6;2.2;0;2.2;23;2.6;0;157;4;0;0;0;"dmBio, Reisflocken Kalorien - Neue Produkte - Fddb; https://www.vitalabo.ch/en-CH/alnatura/organic-rice-flakes-1?sai=33125&gad_source=1&gclid=Cj0KCQjw1um-BhDtARIsABjU5x6PA2kbi4FtgvcN5vw4_nYmJZfOF3WeyhF0IUc8kBRH9c0cyRfK0toaApSjEALw_wcB"
+rye flour;349;10.9;63.6;1.1;1.52;0.18;11.8;24;2.54;374;63;2;0;0;1.43;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168886/nutrients
+wheat flakes;390;10.2;62.9;17.2;3.36;0.433;16.9;45;67.7;630;190;586;240;1770;80.5;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173002/nutrients
+wheat flour;364;10.3;73.6;0.27;0.98;0.155;2.7;15;1.17;107;22;2;0;0;0.06;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169761/nutrients
+chickpea flour;387;22.4;47;10.8;6.69;0.693;10.8;45;4.86;846;166;64;0;41;0.83;https://fdc.nal.usda.gov/fdc-app.html#/food-details/174288/nutrients
+soy flour;434;37.8;22.3;7.5;20.6;2.99;9.6;206;6.37;2520;429;13;0;120;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/174273/nutrients
+hemp seeds;553;31.6;4.67;1.5;48.8;4.6;4;70;7.95;1200;700;5;0.5;11;0.8;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170148/nutrients
+linseed;533;21.3;3.6;1.4;42.2;4.6;26.9;240;6.3;680;320;40;0;0;0.5;https://naehrwertdaten.ch/en/search/#/food/339456
+pumpkin seed;559;30.2;4.7;1.4;49;8.66;6;46;8.82;809;592;7;1.9;16;2.18;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170556/nutrients
+sesame;573;17.7;11.6;0.3;49.7;6.96;11.8;975;14.6;468;351;11;0;9;0.25;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170150/nutrients
+sunflower seeds;584;20.8;11.4;2.62;51.5;4.46;8.6;78;5.25;645;325;9;1.4;50;35.2;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients
+sesame paste;586;18.1;18.5;0;50.9;7.12;5.5;960;19.2;582;362;12;0;50;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170191/nutrients
+almonds;579;21.2;9.1;4.35;49.9;3.8;12.5;269;3.71;733;270;1;0;2;25.6;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170567/nutrients
+hazelnuts;628;15;7;4.34;60.8;4.46;9.7;114;4.7;680;163;0;6.3;20;15;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170581/nutrients
+average nut;603.5;18.1;8.05;4.345;55.35;4.13;11.1;191.5;4.205;706.5;216.5;0.5;3.15;11;20.3;estimated as an average
+peanut;567;25.8;7.6;4.72;49.2;6.28;8.5;92;4.58;705;168;18;0;0;8.33;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172430/nutrients
+pine nuts;673;13.7;9.4;3.59;68.4;4.9;3.7;16;5.53;597;251;2;0.8;29;9.33;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170591/nutrients
+chestnut flour;385;5.29;71.6;28;4.64;0.689;8.7;56;1.62;1030;68.8;2.5;4;6.67;1;"https://fdc.nal.usda.gov/fdc-app.html#/food-details/2515377/nutrients; https://naehrwertdaten.ch/en/search/#/food/339463"
+agave syrup;310;0.09;76.2;68;0.45;0;0.2;1;0.09;4;1;4;17;156;0.98;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170277/nutrients
+barley malt flour;361;10.3;71.2;0.8;1.84;0.386;7.1;37;4.71;224;97;11;0.6;19;0.57;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169740/nutrients
+cane sugar;380;0.12;98.1;97;0;0;0;83;0.71;133;9;28;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168833/nutrients
+corn syrup;283;0;76.8;76.8;0.2;0;0;13;0;1;1;62;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168837/nutrients
+dextrose;375;0;87.5;87.5;0;0;0;0;0;0;0;0;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/1991846/nutrients
+fructose;368;0;100;92.7;0;0;0;0;0.1;0;0;12;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169896/nutrients
+honey;304;0.3;82.2;82.1;0;0;0.2;6;0.42;52;2;4;0.5;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169640/nutrients
+malt extract;318;6.2;71.3;71.3;0;0;0;0;0.96;320;72;35;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169660/nutrients
+maple syrup;260;0.04;67;60.5;0.06;0.007;0;102;0.11;212;21;12;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169661/nutrients
+molasses;290;0;74.7;74.7;0.1;0.018;0;205;4.72;1460;242;37;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168820/nutrients
+sugar;387;0;100;99.8;0;0;0;1;0.05;2;0;1;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169655/nutrients
+distilled vinegar;18;0;0.04;0.04;0;0;0;6;0.03;2;1;2;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172237/nutrients
+apple vinegar;21;0;0.93;0.4;0;0;0;7;0.2;73;5;5;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173469/nutrients
+balsamic vinegar;88;0.49;17;15;0;0;0;27;0.72;112;12;23;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172241/nutrients
+barley malt vinegar;100;0;20;13;0;0;0;0;1.2;0;0;0;0;0;0;https://www.recipal.com/ingredients/12942-nutrition-facts-calories-protein-carbs-fat-malt-vinegar
+brandy vinegar;2;0;1;0;0;0;0;0;0;0;0;20;0;0;0;https://www.vehgroshop.com/pdf_files/Specsheets/80164_Brandy_Vinegar_Organic.pdf
+wine vinegar;19;0.04;0.27;0;0;0;0;6;0.45;39;4;8;0.5;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172240/nutrients
+average vinegar;41.3;0.1;6.5;4.7;0.0;0.0;0.0;7.7;0.4;37.7;3.7;9.7;0.1;0.0;0.0;estimated as an average
+lemon juice concentrate;154;3;43;41;1;0;3;60;0.8;620;55;7;220;0;0;Calories in Lemon Juice Concentrate, 400 GPL
+yeast extract;185;23.9;13.9;1.6;0.9;0;6.5;67;4.04;2100;180;3380;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/167717/nutrients
+egg powder;592;48;1.13;0.56;43.9;15.1;0;244;7.2;540;34;476;0;1030;3.88;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172188/nutrients
+egg white powder;382;81.1;7.8;5.4;0;0;0;62;0.15;1120;88;1280;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172204/nutrients
+egg yolk powder;669;33.6;0.66;0.23;59.1;20.3;0;289;9.56;264;26;149;0;1720;4.81;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173428/nutrients
+beetroot;54;1.8;10;10;0.1;0;3;19;0.3;450;22;49;5.5;3.3;0.06;https://naehrwertdaten.ch/en/search/#/food/341108
+bell pepper;39;1.1;6.4;6.2;0.4;0.1;2.5;11;0.4;170;13;3.4;143.4;300;2.97;https://naehrwertdaten.ch/en/search/#/food/340514
+broccoli;35;3.3;2.9;1.7;0.5;0.1;2.8;42;0.7;320;19;9.8;74.2;133.3;1.39;https://naehrwertdaten.ch/en/search/#/food/339969
+cabbage;20;2.2;3.1;2.6;0.4;0.1;2.4;35;0.3;260;13;6.8;49.9;26.7;0.96;https://naehrwertdaten.ch/en/search/#/food/340566
+carrot;44;0.7;8;6.3;0.4;0.1;2.8;31;0.1;210;6.7;25;2.8;2306.7;0.3;https://naehrwertdaten.ch/en/search/#/food/340457
+cauliflower;26;1.8;2.1;1.7;0.7;0.2;2;23;0.2;240;9.3;5.4;47.5;0;0.09;https://naehrwertdaten.ch/en/search/#/food/340520
+celery;20;0.6;2.4;1.3;0.4;0;2.2;46;0.1;350;11;71;7.8;16.7;0.06;https://naehrwertdaten.ch/en/search/#/food/341110
+tomato;26;1.1;4;3.9;0.3;0.1;1.5;11;0.2;250;9;2.7;24.5;153.3;0.55;https://naehrwertdaten.ch/en/search/#/food/340659
+cucumber;14;0.7;2;1.9;0.1;0;0.8;15;0.2;140;10;0.9;9.2;63.3;0.09;https://naehrwertdaten.ch/en/search/#/food/340236
+eggplant;21;1.1;2.4;2.4;0.1;0;2.7;12;0.3;210;14;2.3;1.5;13.3;0.18;https://naehrwertdaten.ch/en/search/#/food/340775
+leek;31;1.7;3.9;3.7;0.3;0;3;27;0.3;210;8.2;4.9;15.7;36.7;0.57;https://naehrwertdaten.ch/en/search/#/food/340449
+mushroom;34;3.9;0.7;0.2;0.4;0.1;6;8.9;2.5;380;13;4.4;3.3;43.3;0.13;https://naehrwertdaten.ch/en/search/#/food/341151
+olive;176;1.4;0.8;0.8;17.2;2.1;6.2;80;8.5;19;16;710;0;73.3;6.95;https://naehrwertdaten.ch/en/search/#/food/340102
+onion;43;1.2;7;5.4;0.7;0.2;2.2;24;0.2;130;8.4;7.2;4.1;3.3;0.07;https://naehrwertdaten.ch/en/search/#/food/341104
+pumpkin;29;1.1;4.7;4;0.1;0;2.2;43;0.2;370;8.2;0.8;12.2;1110;0.11;https://naehrwertdaten.ch/en/search/#/food/340427
+spring onion;32;1.83;4.74;2.33;0.19;0.032;2.6;72;1.48;276;20;16;18.8;997;0.55;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170005/nutrients
+sugar beet;44;1.68;7.96;7.96;0.18;0.028;2;16;0.79;305;23;77;3.6;35;0.04;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169146/nutrients
+sweet potato;81;1.6;17.1;4.2;0.1;0;3;40;0.5;370;25;51;15.8;1140;0.27;https://naehrwertdaten.ch/en/search/#/food/339780
+zucchini;20;1.9;2.2;2.1;0.2;0;1.1;21;0.7;220;24;2.9;13;43.3;0;https://naehrwertdaten.ch/en/search/#/food/340140
+potato;75;2;15.6;0.7;0.1;0;2.1;5;0.2;350;22;0.9;15.8;0;0.06;https://naehrwertdaten.ch/en/search/#/food/340046
+tapioca;131;1;29.8;0.4;0.2;0.1;2.8;30;0.7;220;59;0.8;21;6.7;0;https://naehrwertdaten.ch/en/search/#/food/339830
+spinach;31;3.3;1.6;0.1;0.8;0.1;2.3;130;1.9;660;110;77;36.9;1120;1.71;https://naehrwertdaten.ch/en/search/#/food/341022
+tomato juice;17;0.85;3.13;2.58;0.29;0.019;0.4;10;0.39;217;11;10;70.1;450;0.32;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170545/nutrients
+tomato paste;82;4.32;14.8;12.2;0.47;0.1;4.1;36;2.98;1010;42;59;21.9;1520;4.3;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170459/nutrients
+apple juice;46;0.1;11.1;9.62;0.13;0.022;0.2;8;0.12;101;5;4;0.9;1;0.01;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173933/nutrients
+dried apple;264;1.4;55.4;50;1.6;0.7;11.2;30;1.2;620;23;10;1.8;0;1.57;https://naehrwertdaten.ch/en/search/#/food/339946
+apple puree;42;0.17;10.2;9.39;0.1;0.008;1.1;4;0.23;74;3;2;1;29;0.16;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171695/nutrients
+mango puree;51;0.11;12.8;12.4;0.06;0.014;0.3;17;0.36;24;3;5;15.2;692;0.21;https://fdc.nal.usda.gov/fdc-app.html#/food-details/167785/nutrients
+carrot puree;26;0.8;4.3;3.64;0.1;0.018;1.7;22;0.37;196;9;69;5.7;11500;0.52;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173506/nutrients
+potato flakes;354;8.34;74.6;3.36;0.41;0.169;6.6;27;1.21;1100;66;77;81;11;0.03;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170445/nutrients
+potato flour;357;6.9;77.2;3.52;0.34;0.09;5.9;65;1.38;1000;65;55;3.8;0;0.25;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168446/nutrients
+tomato powder;302;12.9;58.2;43.9;0.44;0.062;16.5;166;4.56;1930;178;134;117;17200;12.2;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170461/nutrients
+corn;96;3.41;18.6;4.54;1.5;0.197;2.4;3;0.45;218;26;253;5.5;263;0.09;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168525/nutrients
+barley;352;9.91;62.1;0.8;1.16;0.244;15.6;29;2.5;280;79;9;0;22;0.02;https://fdc.nal.usda.gov/food-details/170284/nutrients
+buckwheat;346;11.7;64.7;3;2.71;0.591;10.3;17;2.47;320;221;11;0;0;NA;https://fdc.nal.usda.gov/food-details/170685/nutrients
+oats;379;13.2;56.6;0.99;6.52;1.11;10.1;52;4.25;362;138;6;0;0;0.42;https://fdc.nal.usda.gov/food-details/173904/nutrients
+quinoa;368;14.1;57.2;3;6.07;0.706;7;47;4.57;563;197;5;0;14;2.44;https://fdc.nal.usda.gov/food-details/168874/nutrients
+spelt;338;14.6;59.5;6.82;2.43;0.406;10.7;27;4.44;388;136;8;0;10;0.79;https://fdc.nal.usda.gov/food-details/169745/nutrients
+rice;365;7.13;78.7;0.12;0.66;0.18;1.3;28;0.8;115;25;5;0;0;0.11;https://fdc.nal.usda.gov/food-details/169756/nutrients
+wheat;337;14.5;59.5;7.84;2.13;0.196;11.1;22;3.77;403;130;5;0;10;0.61;https://fdc.nal.usda.gov/food-details/169743/nutrients
+rusk;421;11.6;74.6;14.2;7.8;1;2.9;39;1.4;210;33;500;0;0;3.32;https://naehrwertdaten.ch/en/search/#/food/341191
+teff;367;13.3;65.1;1.84;2.38;0.449;8;180;7.63;427;184;12;0;9;0.08;https://fdc.nal.usda.gov/food-details/169747/nutrients
+millet;378;11;64.3;0.4;4.22;0.723;8.5;8;3.01;195;114;5;0;0;0.05;https://fdc.nal.usda.gov/food-details/169702/nutrients
+bulgur;342;12.3;63.4;0.41;1.33;0.232;12.5;35;2.46;410;164;17;0;9;0.06;https://fdc.nal.usda.gov/food-details/170688/nutrients
+couscous;376;12.8;72.4;0.3;0.64;0.117;5;24;1.08;166;44;10;0;0;NA;https://fdc.nal.usda.gov/food-details/169699/nutrients
+pea;331;21.3;51.9;2.8;1.7;0.3;11.6;39;4.3;1060;96;6.6;3.9;NA;0.13;https://naehrwertdaten.ch/en/search/#/food/349565
+soybeans;396;38.2;8.7;6.8;18.3;2.4;22;200;6.6;1800;220;4.7;34;NA;0.64;https://naehrwertdaten.ch/en/search/#/food/349090
+lupin;371;36.2;21.5;0;9.74;1.16;18.9;176;4.36;1010;198;15;4.8;0;NA;https://fdc.nal.usda.gov/food-details/172423/nutrients
+lentils;352;24.6;52.7;2.03;1.06;0.154;10.7;35;6.51;677;47;6;4.5;39;0.49;https://fdc.nal.usda.gov/food-details/172420/nutrients
+black beans;341;21.6;46.9;2.12;1.42;0.366;15.5;123;5.02;1480;171;5;0;17;0.21;https://fdc.nal.usda.gov/food-details/173734/nutrients
+beans;305;20.9;40.7;1.2;1.5;0.3;22.6;130;6.3;1510;160;1.3;2.7;0;0.15;https://naehrwertdaten.ch/en/search/#/food/349551
+chickpea;378;20.5;50.8;10.7;6.04;0.603;12.2;57;4.31;718;79;24;0;67;0.82;https://fdc.nal.usda.gov/food-details/173756/nutrients
+faba bean;341;26.1;23.3;5.7;1.53;0.254;25;103;6.7;1060;192;13;1.4;53;0.05;https://fdc.nal.usda.gov/food-details/175205/nutrients
+pea flour;370;26;45;3;2;0;17;50;4.1;NA;NA;15;0;0;NA;Calories in Yellow Pea Flour
+faba bean flour;341;26.1;33.3;5.7;1.53;0.254;25;103;6.7;1060;192;13;1.4;176.7;0.05;https://fdc.nal.usda.gov/fdc-app.html#/food-details/175205/nutrients
+lemon powder;300;11;56;22;0;0;22;220;6;0;0;22;440;0;0;https://www.recipal.com/ingredients/358465-nutrition-facts-calories-protein-carbs-fat-organic-lemon-juice-powder
+defatted soy flour;327;51.5;16.4;16.4;1.22;0.136;17.5;241;9.24;2380;290;20;0;40;0.12;https://fdc.nal.usda.gov/fdc-app.html#/food-details/174275/nutrients
+allspice;263;6.09;50.5;0;8.69;2.55;21.6;661;7.06;1040;135;77;39.2;540;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171315/nutrients
+anis;340;17.8;52.8;0;15.8;0.5;14.9;672;37.4;1452.5;NA;16.3;NA;NA;NA;Calories in Anise Seed
+basil;233;23;10.1;1.71;4.07;2.16;37.7;2240;89.8;2630;711;76;0.8;744;10.7;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171317/nutrients
+bay leaf;313;7.61;48.7;0;8.36;2.28;26.3;834;43;529;120;23;46.5;6180;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170917/nutrients
+caraway;333;19.8;11.9;0.64;14.6;0.62;38;689;16.2;1350;258;17;21;363;2.5;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170918/nutrients
+cardamom;311;10.8;40.5;0;6.7;0.68;28;383;14;1120;229;18;21;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170919/nutrients
+cayenne pepper;318;12;29.4;10.3;17.3;3.26;27.2;148;7.8;2010;152;30;76.4;41600;29.8;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170932/nutrients
+chilli powder;282;13.5;14.9;7.19;14.3;2.46;34.8;330;17.3;1950;149;2870;0.7;29600;38.1;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171319/nutrients
+chives;311;21.2;38.1;0;3.5;0.591;26.2;813;20;2960;640;70;660;68300;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170075/nutrients
+cinnamon;247;3.99;27.5;2.17;1.24;0.345;53.1;1000;8.32;431;60;10;3.8;295;2.32;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171320/nutrients
+clove;274;5.97;31.6;2.38;13;3.95;33.9;632;11.8;1020;259;277;0.2;160;8.82;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171321/nutrients
+coriander;298;12.4;13.1;0;17.8;0.99;41.9;709;16.3;1270;330;35;21;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170922/nutrients
+cumin;375;17.8;33.7;2.25;22.3;1.54;10.5;931;66.4;1790;366;168;7.7;1270;3.33;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170923/nutrients
+turmeric;312;9.68;44.4;3.21;3.25;1.84;22.7;168;55;2080;208;27;0.7;0;4.43;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172231/nutrients
+curry;325;14.3;2.6;2.76;14;1.65;53.2;525;19.1;1170;255;52;0.7;19;25.2;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170924/nutrients
+dill;253;20;42.2;0;4.36;0.234;13.6;1780;48.8;3310;451;208;50;5850;NA;https://fdc.nal.usda.gov/food-details/172233/nutrients
+paprika powder;282;14.1;19.1;10.3;12.9;2.14;34.9;229;21.1;2280;178;68;0.9;49300;29.1;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171329/nutrients
+fennel seed;345;15.8;12.5;0;14.9;0.48;39.8;1200;18.5;1690;385;88;21;135;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171323/nutrients
+fenugreek;323;23;33.8;0;6.41;1.46;24.6;176;33.5;770;191;67;3;60;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171324/nutrients
+garlic powder;331;16.6;63.7;2.43;0.73;0.249;9;79;5.65;1190;0.979;60;1.2;0;0.67;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients
+ginger powder;335;8.98;57.5;3.39;4.24;2.6;14.1;114;19.8;1320;214;27;0.7;30;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170926/nutrients
+mace;475;6.71;30.3;0;32.4;9.51;20.2;252;13.9;463;163;80;21;800;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170927/nutrients
+marjoram;271;12.7;20.3;4.09;7.04;0.529;40.3;1990;82.7;1520;346;77;51.4;8070;1.69;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170928/nutrients
+mint;285;19.9;22.2;0;6.03;1.58;29.8;1490;87.5;1920;602;344;0;10600;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/172239/nutrients
+mustard;508;26.1;15.9;6.79;36.2;1.99;12.2;266;9.21;738;370;13;7.1;31;5.07;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170929/nutrients
+nutmeg;525;5.84;28.5;2.99;36.3;25.9;20.8;184;3.04;350;183;16;3;102;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171326/nutrients
+onion powder;341;10.4;63.9;6.63;1.04;0.219;15.2;384;3.9;985;113;73;23.4;0;0.27;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171327/nutrients
+oregano;265;9;26.4;4.09;4.28;1.55;42.5;1600;36.8;1260;270;25;2.3;1700;18.3;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171328/nutrients
+parsley;292;26.6;23.9;7.27;5.48;1.38;26.7;1140;22;2680;400;452;125;1940;8.96;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170930/nutrients
+pepper;251;10.4;38.7;0.64;3.26;1.39;25.3;443;9.71;1330;171;20;0;547;1.04;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients
+rosemary;331;4.88;21.5;0;15.2;7.37;42.6;1280;29.2;955;220;50;61.2;3130;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171333/nutrients
+sage;315;10.6;20.4;1.71;12.8;7.03;40.3;1650;28.1;1070;428;11;32.4;5900;7.48;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170935/nutrients
+thyme;276;9.11;26.9;1.71;7.43;2.73;37;1890;124;814;220;55;50;3800;7.48;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170938/nutrients
+average spice;319.36;13.54;30.83;2.57;11.39;2.84;29.06;814.61;31.12;1437.80;274.31;166.68;42.29;7533.31;6.62;estimated as an average
+salt;0;0;0;0;0;0;0;24;0.33;8;1;38800;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients
+parsnip;71;1.32;13.4;4.8;0.3;0.05;3.6;37;0.58;367;29;10;13;0;1;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170009/nutrients
+ginger;80;1.82;15.8;1.7;0.75;0.203;2;16;0.6;415;43;13;5;0;0.26;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169231/nutrients
+garlic;149;6.36;31;1;0.5;0.089;2.1;181;1.7;401;25;17;31.2;9;0.08;https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients
+garlic paste;421;3.4;18.8;0.6;39.1;5.5;1.1;191.6;1.3;220.2;NA;2671.9;NA;NA;NA;https://www.nutritionix.com/food/garlic-paste
+chili;40;1.87;7.31;5.3;0.44;0.042;1.5;14;1.03;322;23;9;144;952;0.69;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170106/nutrients
+chilli paste;175;2.1;43.8;29.7;0.8;0.1;0.6;13.1;0.4;50.4;NA;2796.9;NA;NA;NA;https://www.nutritionix.com/food/chili-paste
+algae oil;857;0;0;0;100;3.5;0;0;0;0;0;0;0;0;0;https://www.recipal.com/ingredients/166464-nutrition-facts-calories-protein-carbs-fat-culinary-algae-oil
+poppy seeds;525;18;8.6;2.99;41.6;4.52;19.5;1440;9.76;719;347;26;1;0;1.77;https://fdc.nal.usda.gov/fdc-app.html#/food-details/171330/nutrients
+raisins;299;3.3;74.8;65.2;0.25;0.094;4.5;62;1.79;744;36;26;2.3;0;0.12;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168165/nutrients
+spirulina;26;5.92;2.02;0.3;0.39;0.135;0.4;12;2.79;127;19;98;0.9;56;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/170091/nutrients
+wine;85;0.07;2.61;0.62;0;0;0;8;0.46;127;12;4;0;2;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/173190/nutrients
+soy sauce;53;8.14;4.13;0.4;0.57;0.073;0.8;33;1.45;435;74;5490;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/174277/nutrients
+mycoprotein;85;11;3;0.5;2.9;0.7;6;0;0.5;0;0;5;0;0;0;https://www.researchgate.net/publication/333756098_Mycoprotein_The_Future_of_Nutritious_Nonmeat_Protein_a_Symposium_Review/figures?lo=1
+sunflower protein;350.7;55.3;7.4;3.9;5.4;0.55;20.4;0;0;0;0;0.01;0;0;0;"https://shop.sunflowerfamily.de/pages/nahrwertangaben/#sonnen-protein; https://www.sunflowerprotein.com/; https://www.alpenpower.com/en/product/sunflower-protein/"
+potato protein;325.5;76.5;1.5;0.5;1.5;0;0.7;40;NA;NA;NA;20;NA;NA;NA;https://www.deuka.de/en/lexicon/potato-egg-white/#:~:text=Potato%20protein%20is%20a%20by,dried%20using%20special%20technical%20processes.
+rice protein;406.2;80.9;5.8;0.2;5.5;1.9;2.7;0;0;0;0;0.072;0;0;0;"https://www.korodrogerie.de/en/organic-rice-protein-powder-500g#:~:text=What%20is%20rice%20protein%20isolate,used%20for%20cooking%20and%20baking.; https://www.vitalabo.ch/en-CH/raab-vitalfood/organic-rice-protein-powder; https://www.nutrivitashop.com/rice-protein-100-pure-organic-isolate-non-gmo-high-protein-vegan-usp-grade/; https://www.pulsin.co.uk/product/pulsin-rice-protein/; https://www.iswari.com/en/shop/rice-protein-powder-bio-250gr?v=2"
+soy protein concentrate;365;67.5;19.6;2;1.6;0.3;3;300;12;2000;300;10;0;0;0;Solae Alpha 8 IP functional soy protein concentrate (product sheet from Adrian)
+soy protein isolate;363;85;2;1;1.5;0.6;3;0.6;14.5;200;100;1000;0;0;0;"https://fdc.nal.usda.gov/fdc-app.html#/food-details/174276/nutrients; knowde Bunge PurePro Soy 90F-G"
+wheat protein;370;75.2;13.2;0;1.85;0.272;0.6;142;5.2;100;25;29;0;0;0;https://fdc.nal.usda.gov/fdc-app.html#/food-details/168147/nutrients
+pea protein isolate market;412.3;76.9;4.3;0.7;8.0;1.5;2.8;113.0;19.7;1820.0;130;770;0;0;0;"https://www.feedtables.com/content/pea-protein-concentrate; https://www.healthline.com/nutrition/pea-protein-powder#nutritional-benefits; https://tools.myfooddata.com/nutrition-facts/100009803/100g; https://shop.bioticsresearch.com/products/pea-protein-isolate#:~:text=Pea%20Protein%20Isolate%20is%20available,%2D%20450mg%2C%20Potassium%20%2D%2060mg.; https://www.starfitnutrition.ch/en/produkte/proteins-23/diet-protein-251/pea-protein-isolate-5577"
+pea protein isolate ingredion;394.0;78.7;0.4;0.4;8.6;1.7;2.8;128.0;16.1;436.0;106.0;1460.0;0.0;0.0;0.0;knowde Ingredion Vitessence Pulse 1803 C Pea protein isolate
+pea protein isolate phlexproteins;412.0;80.0;3.9;0.1;3.0;2.0;3.6;113.0;-;-;-;818;0;0;0;knowde Phlexproteins pea protein isolate 80%
+pea protein isolate emsland;411.0;80.0;3.0;0.5;10.0;2.5;2.0;106.0;23.6;54.0;-;1000.0;0.0;0.0;0.0;knowde Emslandgroup Empro E 86 HV Pea Protein
+pea protein isolate;407.3;78.9;2.9;0.4;7.4;1.9;2.8;115.0;19.8;770.0;118.0;1012.0;0.0;0.0;0.0;mix of the above
+pea protein concentrate;310.0;50.0;18.2;2.8;4.2;0.7;15.9;102.0;6.9;1990.0;0.0;7.0;0.0;0.0;0.0;knowde ingredion Vitessence pulse 1556 protein
+corn gluten;520.0;61.6;15.5;0.4;6.0;0.8;4.9;0.3;119.0;1.2;0.5;0.8;NA;14.2;24.4;https://feedtables.com/content/corn-gluten-meal (only for feed available)
+lentil protein;327.0;53.3;18.4;2.4;4.0;0.7;12.9;51.0;6.4;1870.0;180.0;3.0;0.0;1.6;0.0;knowde Ingredion Vitessence Pulse 2550 Protein
+faba bean protein concentrate;316.0;56.1;12.4;1.9;4.5;0.8;13.4;119.0;6.5;2140.0;245.0;6.0;0.0;1.8;0.0;knowde Ingredion Vitessence Pulse 3600 Protein
+faba bean protein isolate;377.1;79.2;1.8;0.0;5.3;1.4;2.7;NA;NA;NA;NA;800;NA;NA;NA;Fava Bean Protein Powder | VeganFriendly.org.uk
+oat protein;377.0;56.0;11.5;0;8.5;1.5;15.0;NA;NA;NA;NA;0;NA;NA;NA;knwode meurens natural natu pro-oat
+chickpea protein;374.0;60.0;15.4;2.4;2.2;0.4;14.0;66.8;9.0;1880.0;NA;11.4;NA;NA;NA;spec_sheet.pdf
+rapeseed protein;363;85;5;1;1.5;0.6;0.5;NA;NA;NA;NA;1000;NA;NA;NA;Based on SPI with confirmation from: https://doi.org/10.1080/10408398.2020.1809342
+lemon peel;47.0;1.5;5.4;4.2;0.3;0.0;10.6;134.0;0.8;160.0;15.0;6.0;129.0;50.0;0.3;https://fdc.nal.usda.gov/food-details/167749/nutrients
+lemon juice;22.0;0.4;6.6;2.5;0.2;0.0;0.3;6.0;0.1;103.0;6.0;1.0;38.7;6.0;0.2;Lemon juice, raw - USDA FoodData Central Food Details
+okara;76.0;3.5;3.2;0;1.7;0.2;9;80.0;1.3;213.0;26.0;9.0;0.0;0.0;NA;"https://fdc.nal.usda.gov/food-details/172452/nutrients; https://doi.org/10.1080/87559129.2011.595023"
+cashew;553.0;18.2;30.2;5.9;43.8;7.8;3.3;37.0;6.7;660.0;292.0;12.0;0.5;0.0;0.9;https://fdc.nal.usda.gov/food-details/170162/nutrients
+apple juice concentrate;266.0;0.0;65.0;55.0;0.0;0.0;0.0;40.0;0.2;320.0;NA;4.0;2.0;0.0;NA;Calories in Apple Juice Concentrate 70 BRIX
+beet juice concentrate;203.2;5.3;52.4;36.0;1.1;0;13.2;74.1;4.8;2381.7;105.9;179.9;52.9;NA;NA;https://greenwoodassociates.com/wp-content/uploads/specSheets/Specs-BEJC65F-L001-PA55.pdf
+bell pepper puree;30.0;1.0;6.0;4.0;0.0;0.0;1.0;10.0;0.4;200.0;NA;40.0;NA;NA;NA;Red Oak Foods - Organic Red Bell Pepper Concentrate, Aseptic
+blackcurrant concentrate;229.0;4.0;53.0;26.0;3.5;0.0;0.0;310.0;3.7;1050.0;NA;0;395.0;150.0;NA;Calories in Black Currant Juice Concentrate
+caramel;235.0;0.0;59.0;57.0;0.0;0.0;0.0;NA;NA;NA;NA;0.0;NA;NA;NA;Nigay-Caramel-LFC-11.06.2020.pdf
+carrot concentrate;234.1;3.1;53.3;41.4;0.9;0;6.8;114.7;0.3;1900.3;NA;488.3;8.8;125240.0;NA;https://www.greenwoodassociates.com/products/carrot-juice-concentrate-60-brix-cajc60a-0001-cs32-in-cases/
+safflower oil;884.0;0.0;0.0;0.0;100.0;7.5;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;34.1;Oil, safflower, salad or cooking, high oleic (primary safflower oil of commerce) - USDA FoodData Central Food Details
+agar;300.0;5.0;70.0;0.0;0.0;0.0;10.0;750.0;22.5;NA;NA;100.0;0.0;0.0;NA;Calories in Agar Agar Powder
+gums;332.0;4.6;0.0;0.0;0.5;0.1;77.3;294.0;0.0;0.0;0.0;125.0;0.0;0.0;0.0;Gums, seed gums (includes locust bean, guar) - Nutrients - SR Legacy | USDA FoodData Central
+methylcellulose;380.0;0.0;0.0;0.0;0.0;0.0;94.0;40.0;0.0;NA;NA;135.0;0.0;0.0;NA;Calories in Methylcellulose LV
+maltodextrin;367.0;0.0;97.0;7.0;0.0;0.0;0.0;0.0;0.0;NA;NA;0.0;0.0;0.0;NA;Calories in Maltodextrin
+seaweed;288.51;13.6;58.1;0.0;0.2;0.0;28.4;1828.0;14.0;467.0;NA;364.0;NA;NA;NA;Evaluation of Nutritional Composition of The Dried Seaweed Ulva lactuca from Pameungpeuk Waters, Indonesia - PMC
+tofu multi-coagulant;78.0;9.0;2.0;0.6;4.2;0.8;0.9;201.0;1.6;148.0;37.0;12.0;0.2;0.0;0.0;Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari) - USDA FoodData Central Food Details
+tofu nigari;145.0;12.7;3.8;0.0;10.0;1.4;0.6;345.0;2.8;146.0;53.0;2.0;0.3;NA;NA;Tofu, hard, prepared with nigari - USDA FoodData Central Food Details
+tofu calcium sulphate;76.0;8.1;1.6;0.6;4.8;0.7;0.3;350.0;5.4;121.0;30.0;7.0;0.1;85.0;0.0;Tofu, raw, regular, prepared with calcium sulfate - USDA FoodData Central Food Details
+tofu average;148.0;14.7;2.9;0.6;8.5;1.4;0.5;120.0;2.0;150.0;100.0;35.0;0.5;0.0;0.55;Search - The Swiss Food Composition Database
+tempeh;192;20.3;7.64;0;10.8;2.54;0;111;2.7;412;81;9;0;0;NA;Tempeh - USDA FoodData Central Food Details
+breadcrumb;373.0;12.7;73.5;4.4;2.1;0.5;4.5;50.0;1.2;130.0;23.0;400.0;0.0;0.0;0.4;Search - The Swiss Food Composition Database
+buckwheat flour;348.0;11.5;68.4;0.0;2.2;0.3;4.2;24.0;2.5;390.0;160.0;17.0;0.0;0.0;0.1;Search - The Swiss Food Composition Database
+lima beans;338.0;21.5;44.4;8.5;0.7;0.2;19.0;81.0;7.5;1720.0;224.0;18.0;0.0;0.0;0.0;https://fdc.nal.usda.gov/food-details/174252/nutrients
+cannellini beans;333.0;23.4;45.1;2.1;0.9;0.2;15.2;240.0;10.4;1800.0;190.0;16.0;0.0;0.0;0.2;https://fdc.nal.usda.gov/food-details/175202/nutrients
+chilli;40.0;1.9;7.3;5.3;0.4;0.0;1.5;14.0;1.0;322.0;23.0;9.0;144.0;952.0;0.7;Peppers, hot chili, red, raw - Nutrients - SR Legacy | USDA FoodData Central
+coconut;384.0;4.6;4.8;4.8;36.5;32.1;9.0;20.0;2.3;380.0;39.0;35.0;2.0;0.0;0.2;Search - The Swiss Food Composition Database
+coconut milk;214.0;2.4;3.1;1.7;21.3;18.9;0.1;18.0;3.3;220.0;46.0;13.0;1.0;0.0;0.7;Search - The Swiss Food Composition Database
+defatted sunflower seeds;326.0;48.1;30.6;0.0;1.6;0.1;5.2;114.0;6.6;67.0;346.0;3.0;1.3;49.0;0.0;Seeds, sunflower seed flour, partially defatted - Nutrients - SR Legacy | USDA FoodData Central
+linseed flour;334.0;31.0;5.4;0.7;13.0;1.5;36.5;NA;NA;NA;NA;52;NA;NA;NA;WOO® Linseed flour
+green bean;34.0;2.0;4.4;3.4;0.2;0.1;3.2;54.0;0.9;240.0;24.0;3.6;8.4;193;0.4;Search - The Swiss Food Composition Database
+kidney beans;337.0;22.5;46.1;2.1;1.1;0.2;15.2;83.0;6.7;1360.0;138.0;12.0;4.5;0.0;0.2;https://fdc.nal.usda.gov/food-details/173744/nutrients
+orange peel;97.0;1.5;14.4;0.0;0.2;0.0;10.6;161.0;0.8;212.0;22.0;3.0;136.0;420.0;0.3;Orange peel, raw - Nutrients - SR Legacy | USDA FoodData Central
+konjac;186.0;1.0;0.0;0.0;0.0;0.0;90.0;0.0;0.0;0.0;NA;7.0;0.0;0.0;NA;Calories in Konjac
+carrageenan;240.0;0.0;60.0;0.0;0.0;0.0;60.0;20.0;0.0;NA;NA;230.0;0.0;0.0;NA;Calories in Kappa Carrageenan
+sodium alginate;200.0;5.0;11.0;0.0;0.0;0.0;39.0;0.0;18.0;NA;NA;0.0;0.0;0.0;0.0;"Calories in sodium alginate; sodium is zero because it does not contribute to salt"
+cocoa powder;380.0;22.4;11.6;0.9;20.6;12.4;29.5;140.0;49.0;3900.0;500.0;45.0;0.0;10.0;0.6;Search - The Swiss Food Composition Database
+chlorella;410.0;58.0;23.0;0.0;9.0;0.0;0.0;220.0;130.0;NA;315.0;0.0;10.0;15390.0;1.5;Calories in Organic Chlorella

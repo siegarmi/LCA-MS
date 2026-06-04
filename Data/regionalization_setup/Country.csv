@@ -1,0 +1,250 @@
+﻿Country;ISO2;ISO3;Numeric;Region;FAOSTAT_name;Region_Group_Paper_1;Region_Group_Paper_2;Region_Group_Paper_2_fewer_cat;IFADATA_name;GLOBIOM;GLOBIOM_region;GLOBIOM_region_FPE2021;FRA;AWARE;AFDB_region;IMAGE_region;Ecoinvent_region;GLOBIOM_30
+Andorra;AD;AND;20;Other Europe;Andorra;RoW;RoW;Europe;;#N/A;ROWE;;Andorra;Andorra;RER;WEU;RER;
+United Arab Emirates (the);AE;ARE;784;RME;United Arab Emirates;RME;RME;RoW;;UntdArabEm;MiddleEast;MidEastNorthAfr;United Arab Emirates;United Arab Emirates;RME;ME;RME;MidEastNAfr
+Afghanistan;AF;AFG;4;Other Asia;Afghanistan;RoW;RoW;RoW;Afghanistan;Afghanistan;RSAS;;Afghanistan;Afghanistan;SAS;RSAS;RAS;RSAS
+Antigua and Barbuda;AG;ATG;28;Other America;Antigua and Barbuda;RoW;RoW;RoW;;#N/A;RCAM;;Antigua and Barbuda;Antigua and Barbuda;RLA;RCAM;RLA;
+Anguilla;AI;AIA;660;Other America;Anguilla;RoW;RoW;RoW;;#N/A;RCAM;;Anguilla;Anguilla;RLA;RCAM;RLA;
+Albania;AL;ALB;8;Other Europe;Albania;RoW;RoW;Europe;Albania;Albania;RCEU;RCEU;Albania;Albania;RER;CEU;Europe without Switzerland;RCEU
+Armenia;AM;ARM;51;Other FSU;Armenia;RoW;RoW;RoW;Armenia;Armenia;Former_USSR;Former_USSR;Armenia;Armenia;FSU;STAN;RAS;Former USSR
+Angola;AO;AGO;24;Africa;Angola;RAF;RAF;Africa;;Angola;SouthernAf;SouthernAf;Angola;Angola;RAF;RSAF;RAF;RoSAfr
+Antarctica;AQ;ATA;10;Antarctica;Antarctica;RoW;RoW;RoW;;#N/A;;;#N/A;#N/A;;#N/A;#N/A;
+Argentina;AR;ARG;32;Other America;Argentina;RoW;AR;RoW;Argentina;Argentina;ArgentinaReg;ArgentinaReg;Argentina;Argentina;RLA;RSAM;AR;RSAM
+American Samoa;AS;ASM;16;Oceania;American Samoa;RoW;RoW;RoW;;#N/A;Pacific_Islands;;;American Samoa;OCE;OCE;AU;
+Austria;AT;AUT;40;EU;Austria;EU;EU;Europe;Austria;Austria;EU_MidWest;AUTReg;Austria;Austria;RER;WEU;Europe without Switzerland;EU MidWest
+Australia;AU;AUS;36;Oceania;Australia;RoW;RoW;RoW;Australia;Australia;AustraliaReg;ANZ;Australia;Australia;OCE;OCE;AU;ANZ
+Aruba;AW;ABW;533;Other America;Aruba;RoW;RoW;RoW;;#N/A;RCAM;;Aruba;Aruba;RLA;RCAM;RLA;
+Åland Islands;AX;ALA;248;Other Europe;Åland Islands;RoW;RoW;Europe;;#N/A;EU_North;DNKReg;#N/A;#N/A;RER;WEU;Europe without Switzerland;
+Azerbaijan;AZ;AZE;31;Other FSU;Azerbaijan;RoW;RoW;RoW;Azerbaijan;Azerbaijan;Former_USSR;Former_USSR;Azerbaijan;Azerbaijan;FSU;STAN;RAS;Former USSR
+Bosnia and Herzegovina;BA;BIH;70;Other Europe;Bosnia and Herzegovina;RoW;RoW;Europe;Bosnia and Herzegovina;BosniaHerzg;RCEU;RCEU;Bosnia and Herzegovina;Bosnia and Herzegovina;RER;CEU;Europe without Switzerland;RCEU
+Barbados;BB;BRB;52;Other America;Barbados;RoW;RoW;RoW;;#N/A;RCAM;;Barbados;Barbados;RLA;RCAM;RLA;
+Bangladesh;BD;BGD;50;Other Asia;Bangladesh;RoW;RoW;RoW;Bangladesh;Bangladesh;RSAS;RSAS;Bangladesh;Bangladesh;SAS;RSAS;RAS;RSAS
+Belgium;BE;BEL;56;EU;Belgium;EU;EU;Europe;Belgium;Belgium;EU_MidWest;BELReg;Belgium;Belgium;RER;WEU;Europe without Switzerland;EU MidWest
+Burkina Faso;BF;BFA;854;Africa;Burkina Faso;RAF;RAF;Africa;;BurkinaFaso;WesternAf;WesternAf;Burkina Faso;Burkina Faso;RAF;WAF;RAF;WestCentAfr
+Bulgaria;BG;BGR;100;EU;Bulgaria;EU;EU;Europe;Bulgaria;Bulgaria;EU_CentralEast;BGRReg;Bulgaria;Bulgaria;RER;CEU;Europe without Switzerland;EU CentEast
+Bahrain;BH;BHR;48;RME;Bahrain;RME;RME;RoW;;Bahrain;MiddleEast;;Bahrain;Bahrain;RME;ME;RME;MidEastNAfr
+Burundi;BI;BDI;108;Africa;Burundi;RAF;RAF;Africa;;Burundi;EasternAf;EasternAf;Burundi;Burundi;RAF;EAF;RAF;EasternAf
+Benin;BJ;BEN;204;Africa;Benin;RAF;RAF;Africa;;Benin;WesternAf;WesternAf;Benin;Benin;RAF;WAF;RAF;WestCentAfr
+Saint Barthélemy;BL;BLM;652;Other America;Saint Barthélemy;RoW;RoW;RoW;;#N/A;RSAM;;Saint Barthélemy;#N/A;RLA;RSAM;RLA;
+Bermuda;BM;BMU;60;Other America;Bermuda;RoW;RoW;RoW;;#N/A;RCAM;;Bermuda;#N/A;RLA;RCAM;RLA;
+Brunei Darussalam;BN;BRN;96;ASEAN;Brunei Darussalam;RoW;ASEAN;Southeast Asia;;BruneiDarsm;RSEA_OPA;RSEA_OPA;Brunei Darussalam;Brunei;SAS;SEAS;RAS;RSEA OPA
+Bolivia (Plurinational State of);BO;BOL;68;Other America;Bolivia (Plurinational State of);RoW;RoW;RoW;;Bolivia;RSAM;RSAM;Bolivia (Plurinational State of);Bolivia;RLA;RSAM;RLA;RSAM
+Bonaire, Sint Eustatius and Saba;BQ;BES;535;Other America;Bonaire, Sint Eustatius and Saba;RoW;RoW;RoW;;#N/A;RCAM;;Bonaire, Sint Eustatius and Saba;#N/A;RLA;RCAM;RLA;
+Brazil;BR;BRA;76;Brazil;Brazil;RoW;BR;BRICS;Brazil;Brazil;BrazilReg;BrazilReg;Brazil;Brazil;RLA;BRA;BR;Brazil
+Bahamas (the);BS;BHS;44;Other America;Bahamas;RoW;RoW;RoW;;Bahamas;RCAM;RCAM;Bahamas;The Bahamas;RLA;RCAM;RLA;RCAM
+Bhutan;BT;BTN;64;Other Asia;Bhutan;RoW;RoW;RoW;;Bhutan;RSAS;RSAS;Bhutan;Bhutan;SAS;RSAS;RAS;RSAS
+Bouvet Island;BV;BVT;74;Antarctica;Bouvet Island;RoW;RoW;RoW;;#N/A;;;#N/A;#N/A;;#N/A;#N/A;
+Botswana;BW;BWA;72;Africa;Botswana;RAF;RAF;Africa;;Botswana;SouthernAf;SouthernAf;Botswana;Botswana;RAF;RSAF;RAF;RoSAfr
+Belarus;BY;BLR;112;Other FSU;Belarus;RoW;RoW;RoW;Belarus;Belarus;Former_USSR;Former_USSR;Belarus;Belarus;FSU;STAN;RAS;Former USSR
+Belize;BZ;BLZ;84;Other America;Belize;RoW;RoW;RoW;;Belize;RCAM;RCAM;Belize;Belize;RLA;RCAM;RLA;RCAM
+Canada;CA;CAN;124;Canada;Canada;RoW;CA;North America;Canada;Canada;CanadaReg;CanadaReg;Canada;Canada;RNA;CAN;CA;Canada
+Cocos (Keeling) Islands (the);CC;CCK;166;Other Asia;Cocos (Keeling) Islands;RoW;RoW;RoW;;#N/A;Pacific_Islands;;#N/A;#N/A;OCE;OCE;AU;
+Congo (the Democratic Republic of the);CD;COD;180;Africa;Democratic Republic of the Congo;RAF;RAF;Africa;;CongoDemR;CongoBasin;CongoBasin;Democratic Republic of the Congo;Congo, Democratic Republic of the;RAF;WAF;RAF;Congo Basin
+Central African Republic (the);CF;CAF;140;Africa;Central African Republic;RAF;RAF;Africa;;CentAfrRep;CongoBasin;CongoBasin;Central African Republic;Central African Republic;RAF;WAF;RAF;Congo Basin
+Congo (the);CG;COG;178;Africa;Congo;RAF;RAF;Africa;;CongoRep;CongoBasin;CongoBasin;Congo;Congo;RAF;WAF;RAF;Congo Basin
+Switzerland;CH;CHE;756;Other Europe;Switzerland;RoW;RoW;Europe;Switzerland;Switzerland;ROWE;ROWE;Switzerland;Switzerland;RER;WEU;RER;ROWE
+Côte d'Ivoire;CI;CIV;384;Africa;C?te d'Ivoire;RAF;RAF;Africa;Côte d'Ivoire;CotedIvoire;WesternAf;WesternAf;Côte d'Ivoire;Ivory Coast;RAF;WAF;RAF;WestCentAfr
+Cook Islands (the);CK;COK;184;Oceania;Cook Islands;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Cook Islands;#N/A;OCE;OCE;AU;
+Chile;CL;CHL;152;Other America;Chile;RoW;RoW;RoW;Chile;Chile;RSAM;RSAM;Chile;Chile;RLA;RSAM;RLA;RSAM
+Cameroon;CM;CMR;120;Africa;Cameroon;RAF;RAF;Africa;Cameroon;Cameroon;CongoBasin;CongoBasin;Cameroon;Cameroon;RAF;WAF;RAF;Congo Basin
+China;CN;CHN;156;China;China, mainland;CN;CN;BRICS;China;China;ChinaReg;ChinaReg;China;China;UN-EASIA;CHN;CN;China
+Colombia;CO;COL;170;Other America;Colombia;RoW;RoW;RoW;Colombia;Colombia;RSAM;RSAM;Colombia;Colombia;RLA;RSAM;RLA;RSAM
+Costa Rica;CR;CRI;188;Other America;Costa Rica;RoW;RoW;RoW;Costa Rica;CostaRica;RCAM;RCAM;Costa Rica;Costa Rica;RLA;RCAM;RLA;RCAM
+Cuba;CU;CUB;192;Other America;Cuba;RoW;RoW;RoW;Cuba;Cuba;RCAM;RCAM;Cuba;Cuba;RLA;RCAM;RLA;RCAM
+Cabo Verde;CV;CPV;132;Africa;Cabo Verde;RAF;RAF;Africa;;CapeVerde;WesternAf;;Cabo Verde;Cape Verde;RAF;WAF;RAF;WestCentAfr
+Curaçao;CW;CUW;531;Other America;Curaçao;RoW;RoW;RoW;;#N/A;RCAM;;Curaçao;#N/A;RLA;RCAM;RLA;
+Christmas Island;CX;CXR;162;Other Asia;Christmas Island;RoW;RoW;RoW;;#N/A;Pacific_Islands;;#N/A;#N/A;OCE;OCE;AU;
+Cyprus;CY;CYP;196;EU;Cyprus;EU;EU;Europe;Cyprus;Cyprus;EU_South;CYPReg;Cyprus;Cyprus;RER;WEU;Europe without Switzerland;EU South
+Czechia;CZ;CZE;203;EU;Czechia;EU;EU;Europe;Czechia;CzechRep;EU_CentralEast;CZEReg;Czechia;Czech Republic;RER;CEU;Europe without Switzerland;EU CentEast
+Germany;DE;DEU;276;EU;Germany;EU;EU;Europe;Germany;Germany;EU_MidWest;DEUReg;Germany;Germany;RER;WEU;Europe without Switzerland;EU MidWest
+Djibouti;DJ;DJI;262;Africa;Djibouti;RAF;RAF;Africa;;Djibouti;WesternAf;;Djibouti;Djibouti;RAF;EAF;RAF;WestCentAfr
+Denmark;DK;DNK;208;EU;Denmark;EU;EU;Europe;Denmark;Denmark;EU_North;DNKReg;Denmark;Denmark;RER;WEU;Europe without Switzerland;EU North
+Dominica;DM;DMA;212;Other America;Dominica;RoW;RoW;RoW;;#N/A;RCAM;;Dominica;Dominica;RLA;RCAM;RLA;
+Dominican Republic (the);DO;DOM;214;Other America;Dominican Republic;RoW;RoW;RoW;Dominican Republic;DominicanRp;RCAM;RCAM;Dominican Republic;Dominican Republic;RLA;RCAM;RLA;RCAM
+Algeria;DZ;DZA;12;Africa;Algeria;RAF;RAF;Africa;Algeria;Algeria;NorthernAf;MidEastNorthAfr;Algeria;Algeria;RAF;NAF;RAF;MidEastNAfr
+Ecuador;EC;ECU;218;Other America;Ecuador;RoW;RoW;RoW;Ecuador;Ecuador;RSAM;RSAM;Ecuador;Ecuador;RLA;RSAM;RLA;RSAM
+Estonia;EE;EST;233;EU;Estonia;EU;EU;Europe;Estonia;Estonia;EU_Baltic;ESTReg;Estonia;Estonia;RER;CEU;Europe without Switzerland;EU Baltic
+Egypt;EG;EGY;818;Africa;Egypt;RAF;RAF;Africa;Egypt;Egypt;NorthernAf;MidEastNorthAfr;Egypt;Egypt;RAF;NAF;RAF;MidEastNAfr
+Western Sahara;EH;ESH;732;Africa;Western Sahara;RAF;RAF;Africa;;WestSahara;WesternAf;;Western Sahara;Western Sahara;RAF;WAF;RAF;
+Eritrea;ER;ERI;232;Africa;Eritrea;RAF;RAF;Africa;;Eritrea;WesternAf;WesternAf;Eritrea;Eritrea;RAF;EAF;RAF;WestCentAfr
+Spain;ES;ESP;724;EU;Spain;EU;EU;Europe;Spain;Spain;EU_South;ESPReg;Spain;Spain;RER;WEU;Europe without Switzerland;EU South
+Ethiopia;ET;ETH;231;Africa;Ethiopia;RAF;RAF;Africa;Ethiopia;Ethiopia;EasternAf;EasternAf;Ethiopia;Ethiopia;RAF;EAF;RAF;EasternAf
+Finland;FI;FIN;246;EU;Finland;EU;EU;Europe;Finland;Finland;EU_North;FINReg;Finland;Finland;RER;WEU;Europe without Switzerland;EU North
+Fiji;FJ;FJI;242;Oceania;Fiji;RoW;RoW;RoW;;FijiIslands;Pacific_Islands;Pacific_Islands;Fiji;Fiji;OCE;OCE;AU;Pacific Islands
+Falkland Islands (the) [Malvinas];FK;FLK;238;Other America;Falkland Islands (the) [Malvinas];RoW;RoW;RoW;;FalklandIs;RCAM;;Falkland Islands (Malvinas);Falkland Islands;RLA;RCAM;RLA;RCAM
+Micronesia (Federated States of);FM;FSM;583;Oceania;Micronesia (Federated States of);RoW;RoW;RoW;;#N/A;Pacific_Islands;;Micronesia (Federated States of);#N/A;OCE;OCE;AU;
+Faroe Islands (the);FO;FRO;234;Other Europe;Faroe Islands;RoW;RoW;Europe;;#N/A;EU_North;;Faroe Islands;Faroe Islands;RER;WEU;Europe without Switzerland;
+France;FR;FRA;250;EU;France;EU;EU;Europe;France;France;EU_MidWest;FRAReg;France;France;RER;WEU;Europe without Switzerland;EU MidWest
+Gabon;GA;GAB;266;Africa;Gabon;RAF;RAF;Africa;;Gabon;CongoBasin;CongoBasin;Gabon;Gabon;RAF;WAF;RAF;Congo Basin
+United Kingdom of Great Britain and Northern Ireland (the);GB;GBR;826;EU;United Kingdom of Great Britain and Northern Ireland;EU;EU;Europe;;UK;EU_North;GBRReg;United Kingdom of Great Britain and Northern Ireland;United Kingdom;RER;WEU;Europe without Switzerland;EU North
+Grenada;GD;GRD;308;Other America;Grenada;RoW;RoW;RoW;;#N/A;RCAM;;Grenada;Grenada;RLA;RCAM;RLA;
+Georgia;GE;GEO;268;Other FSU;Georgia;RoW;RoW;RoW;Georgia;Georgia;Former_USSR;Former_USSR;Georgia;Georgia;FSU;STAN;RAS;Former USSR
+French Guiana;GF;GUF;254;Other America;French Guiana;RoW;RoW;RoW;;FrGuiana;RSAM;RSAM;French Guyana;French Guiana;RLA;RSAM;RLA;RSAM
+Guernsey;GG;GGY;831;Other Europe;Guernsey;RoW;RoW;Europe;;#N/A;ROWE;;Guernsey;#N/A;RER;WEU;RER;
+Ghana;GH;GHA;288;Africa;Ghana;RAF;RAF;Africa;;Ghana;WesternAf;WesternAf;Ghana;Ghana;RAF;WAF;RAF;WestCentAfr
+Gibraltar;GI;GIB;292;Other Europe;Gibraltar;RoW;RoW;Europe;;#N/A;ROWE;;Gibraltar;Gibraltar;RER;WEU;RER;ROWE
+Greenland;GL;GRL;304;Other Europe;Greenland;RoW;RoW;Europe;;Greenland;;;Greenland;Greenland;RER;#N/A;#N/A;
+Gambia (the);GM;GMB;270;Africa;Gambia;RAF;RAF;Africa;;Gambia;WesternAf;WesternAf;Gambia;Gambia;RAF;WAF;RAF;WestCentAfr
+Guinea;GN;GIN;324;Africa;Guinea;RAF;RAF;Africa;;Guinea;WesternAf;WesternAf;Guinea;Guinea;RAF;WAF;RAF;WestCentAfr
+Guadeloupe;GP;GLP;312;Other America;Guadeloupe;RoW;RoW;RoW;;Guadeloupe;RCAM;RCAM;Guadeloupe;Guadeloupe;RLA;RCAM;RLA;RCAM
+Equatorial Guinea;GQ;GNQ;226;Africa;Equatorial Guinea;RAF;RAF;Africa;;EqGuinea;CongoBasin;CongoBasin;Equatorial Guinea;Equatorial Guinea;RAF;WAF;RAF;Congo Basin
+Greece;GR;GRC;300;EU;Greece;EU;EU;Europe;Greece;Greece;EU_South;GRCReg;Greece;Greece;RER;WEU;Europe without Switzerland;EU South
+South Georgia and the South Sandwich Islands;GS;SGS;239;Antarctica;South Georgia and the South Sandwich Islands;RoW;RoW;RoW;;#N/A;;;#N/A;#N/A;;#N/A;#N/A;
+Guatemala;GT;GTM;320;Other America;Guatemala;RoW;RoW;RoW;Guatemala;Guatemala;RCAM;RCAM;Guatemala;Guatemala;RLA;RCAM;RLA;RCAM
+Guam;GU;GUM;316;Oceania;Guam;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Guam;#N/A;OCE;OCE;AU;
+Guinea-Bissau;GW;GNB;624;Africa;Guinea-Bissau;RAF;RAF;Africa;;GuineaBissau;WesternAf;WesternAf;Guinea-Bissau;Guinea Bissau;RAF;WAF;RAF;WestCentAfr
+Guyana;GY;GUY;328;Other America;Guyana;RoW;RoW;RoW;;Guyana;RSAM;RSAM;Guyana;Guyana;RLA;RSAM;RLA;RSAM
+Hong Kong;HK;HKG;344;Other Asia;China, Hong Kong SAR;RoW;RoW;BRICS;;#N/A;ChinaReg;;#N/A;#N/A;UN-EASIA;CHN;CN;
+Heard Island and McDonald Islands;HM;HMD;334;Antarctica;Heard Island and McDonald Islands;RoW;RoW;RoW;;#N/A;;;#N/A;#N/A;;#N/A;#N/A;
+Honduras;HN;HND;340;Other America;Honduras;RoW;RoW;RoW;;Honduras;RCAM;RCAM;Honduras;Honduras;RLA;RCAM;RLA;RCAM
+Croatia;HR;HRV;191;EU;Croatia;EU;EU;Europe;Croatia;Croatia;EU_CentralEast;HRVReg;Croatia;Croatia;RER;CEU;Europe without Switzerland;EU CentEast
+Haiti;HT;HTI;332;Other America;Haiti;RoW;RoW;RoW;;Haiti;RCAM;RCAM;Haiti;Haiti;RLA;RCAM;RLA;RCAM
+Hungary;HU;HUN;348;EU;Hungary;EU;EU;Europe;Hungary;Hungary;EU_CentralEast;HUNReg;Hungary;Hungary;RER;CEU;Europe without Switzerland;EU CentEast
+Indonesia;ID;IDN;360;ASEAN;Indonesia;RoW;ASEAN;Southeast Asia;Indonesia;Indonesia;IndonesiaReg;IndonesiaReg;Indonesia;Indonesia;SAS;INDO;ID;RSEA OPA
+Ireland;IE;IRL;372;EU;Ireland;EU;EU;Europe;Ireland;Ireland;EU_North;IRLReg;Ireland;Ireland;RER;WEU;Europe without Switzerland;EU North
+Israel;IL;ISR;376;Other Asia;Israel;RoW;RoW;RoW;Israel;Israel;MiddleEast;MidEastNorthAfr;Israel;Israel;RME;ME;RME;MidEastNAfr
+Isle of Man;IM;IMN;833;Other Europe;Isle of Man;RoW;RoW;Europe;;#N/A;ROWE;;Isle of Man;Isle of Man;RER;WEU;RER;
+India;IN;IND;356;India;India;IN;IN;BRICS;India;India;IndiaReg;IndiaReg;India;India;SAS;INDIA;IN;India
+British Indian Ocean Territory (the);IO;IOT;86;#N/A;British Indian Ocean Territory (the);RoW;RoW;RoW;;#N/A;;;#N/A;#N/A;SAS;#N/A;#N/A;
+Iraq;IQ;IRQ;368;RME;Iraq;RME;RME;RoW;Iraq;Iraq;MiddleEast;MidEastNorthAfr;Iraq;Iraq;RME;ME;RME;MidEastNAfr
+Iran (Islamic Republic of);IR;IRN;364;RME;Iran (Islamic Republic of);RME;RME;RoW;;Iran;MiddleEast;MidEastNorthAfr;Iran (Islamic Republic of);Iran;RME;ME;RME;MidEastNAfr
+Iceland;IS;ISL;352;Other Europe;Iceland;RoW;RoW;Europe;Iceland;Iceland;ROWE;;Iceland;Iceland;RER;WEU;RER;ROWE
+Italy;IT;ITA;380;EU;Italy;EU;EU;Europe;Italy;Italy;EU_South;ITAReg;Italy;Italy;RER;WEU;Europe without Switzerland;EU South
+Jersey;JE;JEY;832;Other Europe;Jersey;RoW;RoW;Europe;;#N/A;EU_North;;Jersey;Jersey;RER;WEU;Europe without Switzerland;
+Jamaica;JM;JAM;388;Other America;Jamaica;RoW;RoW;RoW;;Jamaica;RCAM;RCAM;Jamaica;Jamaica;RLA;RCAM;RLA;RCAM
+Jordan;JO;JOR;400;Other Asia;Jordan;RoW;RoW;RoW;Jordan;Jordan;MiddleEast;MidEastNorthAfr;Jordan;Jordan;RME;ME;RME;MidEastNAfr
+Japan;JP;JPN;392;Japan;Japan;JP;JP;RoW;Japan;Japan;JapanReg;JapanReg;Japan;Japan;UN-EASIA;JAP;JP;Japan
+Kenya;KE;KEN;404;Africa;Kenya;RAF;RAF;Africa;Kenya;Kenya;EasternAf;EasternAf;Kenya;Kenya;RAF;EAF;RAF;EasternAf
+Kyrgyzstan;KG;KGZ;417;Other FSU;Kyrgyzstan;RoW;RoW;RoW;Kyrgyzstan;Kyrgyzstan;Former_USSR;Former_USSR;Kyrgyzstan;Kyrgyzstan;FSU;STAN;RAS;Former USSR
+Cambodia;KH;KHM;116;ASEAN;Cambodia;RoW;ASEAN;Southeast Asia;;Cambodia;RSEA_PAC;RSEA_PAC;Cambodia;Cambodia;SAS;SEAS;RAS;RSEA PAC
+Kiribati;KI;KIR;296;Oceania;Kiribati;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Kiribati;#N/A;OCE;OCE;AU;
+Comoros (the);KM;COM;174;Africa;Comoros;RAF;RAF;Africa;;Comoros;SouthernAf;SouthernAf;Comoros;Comoros;RAF;RSAF;RAF;RoSAfr
+Saint Kitts and Nevis;KN;KNA;659;Other America;Saint Kitts and Nevis;RoW;RoW;RoW;;#N/A;RSAM;;Saint Kitts and Nevis;Saint Kitts and Nevis;RLA;RSAM;RLA;
+Korea (the Democratic People's Republic of);KP;PRK;408;Other Asia;Democratic People's Republic of Korea;RoW;RoW;RoW;Korea DPR;KoreaDPRp;RSEA_PAC;RSEA_PAC;Democratic People's Republic of Korea;North Korea;UN-EASIA;KOR;RAS;RSEA PAC
+Korea (the Republic of);KR;KOR;410;Korea;Republic of Korea;KR;KR;RoW;Korea Republic;KoreaRep;SouthKorea;SouthKorea;Republic of Korea;South Korea;UN-EASIA;KOR;KR;South Korea
+Kuwait;KW;KWT;414;RME;Kuwait;RME;RME;RoW;Kuwait;Kuwait;MiddleEast;MidEastNorthAfr;Kuwait;Kuwait;RME;ME;RME;MidEastNAfr
+Cayman Islands (the);KY;CYM;136;Other America;Cayman Islands (the);RoW;RoW;RoW;;#N/A;RCAM;;Cayman Islands;#N/A;RLA;RCAM;RLA;
+Kazakhstan;KZ;KAZ;398;Other FSU;Kazakhstan;RoW;RoW;RoW;Kazakhstan;Kazakhstan;Former_USSR;Former_USSR;Kazakhstan;Kazakhstan;FSU;STAN;RAS;Former USSR
+Lao People's Democratic Republic (the);LA;LAO;418;ASEAN;Lao People's Democratic Republic;RoW;ASEAN;Southeast Asia;;Laos;RSEA_PAC;RSEA_PAC;Lao People's Democratic Republic;Laos;SAS;SEAS;RAS;RSEA PAC
+Lebanon;LB;LBN;422;RME;Lebanon;RME;RME;RoW;Lebanon;Lebanon;MiddleEast;MidEastNorthAfr;Lebanon;Lebanon;RME;ME;RME;MidEastNAfr
+Saint Lucia;LC;LCA;662;Other America;Saint Lucia;RoW;RoW;RoW;;#N/A;RSAM;;Saint Lucia;Saint Lucia;RLA;RSAM;RLA;
+Liechtenstein;LI;LIE;438;Other Europe;Liechtenstein;RoW;RoW;Europe;;#N/A;ROWE;;Liechtenstein;Liechtenstein;RER;WEU;RER;
+Sri Lanka;LK;LKA;144;Other Asia;Sri Lanka;RoW;RoW;RoW;Sri Lanka;SriLanka;RSAS;RSAS;Sri Lanka;Sri Lanka;SAS;RSAS;RAS;RSAS
+Liberia;LR;LBR;430;Africa;Liberia;RAF;RAF;Africa;;Liberia;WesternAf;WesternAf;Liberia;Liberia;RAF;WAF;RAF;WestCentAfr
+Lesotho;LS;LSO;426;Africa;Lesotho;RAF;RAF;Africa;;Lesotho;SouthernAf;SouthernAf;Lesotho;Lesotho;RAF;RSAF;RAF;RoSAfr
+Lithuania;LT;LTU;440;EU;Lithuania;EU;EU;Europe;Lithuania;Lithuania;EU_Baltic;LTUReg;Lithuania;Lithuania;RER;CEU;Europe without Switzerland;EU Baltic
+Luxembourg;LU;LUX;442;EU;Luxembourg;EU;EU;Europe;;Luxembourg;EU_MidWest;LUXReg;Luxembourg;Luxembourg;RER;WEU;Europe without Switzerland;EU MidWest
+Latvia;LV;LVA;428;EU;Latvia;EU;EU;Europe;Latvia;Latvia;EU_Baltic;LVAReg;Latvia;Latvia;RER;CEU;Europe without Switzerland;EU Baltic
+Libya;LY;LBY;434;Africa;Libya;RAF;RAF;Africa;Libya;Libya;NorthernAf;MidEastNorthAfr;Libya;Libya;RAF;NAF;RAF;MidEastNAfr
+Morocco;MA;MAR;504;Africa;Morocco;RAF;RAF;Africa;Morocco;Morocco;NorthernAf;MidEastNorthAfr;Morocco;Morocco;RAF;NAF;RAF;MidEastNAfr
+Monaco;MC;MCO;492;Other Europe;Monaco;RoW;RoW;Europe;;#N/A;ROWE;;Monaco;Monaco;RER;WEU;RER;
+Moldova (the Republic of);MD;MDA;498;Other Europe;Republic of Moldova;RoW;RoW;Europe;Moldova Republic of;MoldovaRep;Former_USSR;Former_USSR;Republic of Moldova;Moldova;RER;STAN;RAS;Former USSR
+Montenegro;ME;MNE;499;Other Europe;Montenegro;RoW;RoW;Europe;;#N/A;RCEU;;Montenegro;Montenegro;RER;CEU;Europe without Switzerland;RCEU
+Saint Martin (French part);MF;MAF;663;Other America;Saint Martin (French part);RoW;RoW;RoW;;#N/A;RSAM;;Saint-Martin (French Part);#N/A;RLA;RSAM;RLA;
+Madagascar;MG;MDG;450;Africa;Madagascar;RAF;RAF;Africa;;Madagascar;SouthernAf;SouthernAf;Madagascar;Madagascar;RAF;EAF;RAF;RoSAfr
+Marshall Islands (the);MH;MHL;584;Oceania;Marshall Islands (the);RoW;RoW;RoW;;#N/A;Pacific_Islands;;Marshall Islands;#N/A;OCE;OCE;AU;
+Republic of North Macedonia;MK;MKD;807;Other Europe;North Macedonia;RoW;RoW;Europe;North Macedonia;Macedonia;RCEU;RCEU;North Macedonia;Macedonia;RER;CEU;Europe without Switzerland;RCEU
+Mali;ML;MLI;466;Africa;Mali;RAF;RAF;Africa;Mali;Mali;WesternAf;WesternAf;Mali;Mali;RAF;WAF;RAF;WestCentAfr
+Myanmar;MM;MMR;104;ASEAN;Myanmar;RoW;ASEAN;Southeast Asia;Myanmar;Myanmar;RSEA_OPA;RSEA_OPA;Myanmar;Myanmar;SAS;SEAS;RAS;RSEA OPA
+Mongolia;MN;MNG;496;Other Asia;Mongolia;RoW;RoW;RoW;;Mongolia;RSEA_PAC;RSEA_PAC;Mongolia;Mongolia;UN-EASIA;CHN;RAS;RSEA PAC
+Macao;MO;MAC;446;Other Asia;Macao;RoW;RoW;BRICS;;#N/A;ChinaReg;;#N/A;#N/A;UN-EASIA;CHN;CN;
+Northern Mariana Islands (the);MP;MNP;580;Oceania;Northern Mariana Islands;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Northern Mariana Islands;#N/A;OCE;OCE;AU;
+Martinique;MQ;MTQ;474;Other America;Martinique;RoW;RoW;RoW;;#N/A;RCAM;;Martinique;Martinique;RLA;RCAM;RLA;
+Mauritania;MR;MRT;478;Africa;Mauritania;RAF;RAF;Africa;;Mauritania;WesternAf;WesternAf;Mauritania;Mauritania;RAF;WAF;RAF;WestCentAfr
+Montserrat;MS;MSR;500;Other America;Montserrat;RoW;RoW;RoW;;#N/A;RCAM;;Montserrat;Montserrat;RLA;RCAM;RLA;
+Malta;MT;MLT;470;EU;Malta;EU;EU;Europe;;Malta;EU_South;MLTReg;Malta;Malta;RER;WEU;Europe without Switzerland;EU South
+Mauritius;MU;MUS;480;Africa;Mauritius;RAF;RAF;Africa;Mauritius;Mauritius;SouthernAf;SouthernAf;Mauritius;Mauritius;RAF;RSAF;RAF;RoSAfr
+Maldives;MV;MDV;462;Other Asia;Maldives;RoW;RoW;RoW;;#N/A;RSAS;;Maldives;#N/A;SAS;RSAS;RAS;
+Malawi;MW;MWI;454;Africa;Malawi;RAF;RAF;Africa;;Malawi;SouthernAf;SouthernAf;Malawi;Malawi;RAF;RSAF;RAF;RoSAfr
+Mexico;MX;MEX;484;Other America;Mexico;RoW;RoW;North America;Mexico;Mexico;MexicoReg;MexicoReg;Mexico;Mexico;RNA;MEX;MX;Mexico
+Malaysia;MY;MYS;458;ASEAN;Malaysia;RoW;ASEAN;Southeast Asia;Malaysia;Malaysia;MalaysiaReg;MalaysiaReg;Malaysia;Malaysia;SAS;SEAS;MY;RSEA OPA
+Mozambique;MZ;MOZ;508;Africa;Mozambique;RAF;RAF;Africa;;Mozambique;SouthernAf;SouthernAf;Mozambique;Mozambique;RAF;RSAF;RAF;RoSAfr
+Namibia;NA;NAM;516;Africa;Namibia;RAF;RAF;Africa;;Namibia;SouthernAf;SouthernAf;Namibia;Namibia;RAF;RSAF;RAF;RoSAfr
+New Caledonia;NC;NCL;540;Oceania;New Caledonia;RoW;RoW;RoW;;NewCaledonia;Pacific_Islands;Pacific_Islands;New Caledonia;New Caledonia;OCE;OCE;AU;Pacific Islands
+Niger (the);NE;NER;562;Africa;Niger;RAF;RAF;Africa;;Niger;WesternAf;WesternAf;Niger;Niger;RAF;WAF;RAF;WestCentAfr
+Norfolk Island;NF;NFK;574;Oceania;Norfolk Island;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Norfolk Island;#N/A;OCE;OCE;AU;
+Nigeria;NG;NGA;566;Africa;Nigeria;RAF;RAF;Africa;Nigeria;Nigeria;WesternAf;WesternAf;Nigeria;Nigeria;RAF;WAF;RAF;WestCentAfr
+Nicaragua;NI;NIC;558;Other America;Nicaragua;RoW;RoW;RoW;Nicaragua;Nicaragua;RCAM;RCAM;Nicaragua;Nicaragua;RLA;RCAM;RLA;RCAM
+Netherlands (the);NL;NLD;528;EU;Netherlands;EU;EU;Europe;Netherlands;Netherlands;EU_MidWest;NLDReg;Netherlands;Netherlands;RER;WEU;Europe without Switzerland;EU MidWest
+Norway;NO;NOR;578;Other Europe;Norway;RoW;RoW;Europe;Norway;Norway;ROWE;NorwayReg;Norway;Norway;RER;WEU;RER;ROWE
+Nepal;NP;NPL;524;Other Asia;Nepal;RoW;RoW;RoW;Nepal;Nepal;RSAS;RSAS;Nepal;Nepal;SAS;RSAS;RAS;RSAS
+Nauru;NR;NRU;520;Oceania;Nauru;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Nauru;#N/A;OCE;OCE;AU;
+Niue;NU;NIU;570;Oceania;Niue;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Niue;#N/A;OCE;OCE;AU;
+New Zealand;NZ;NZL;554;Oceania;New Zealand;RoW;RoW;RoW;New Zealand;NewZealand;NewZealandReg;ANZ;New Zealand;New Zealand;OCE;OCE;NZ;ANZ
+Oman;OM;OMN;512;RME;Oman;RME;RME;RoW;;Oman;MiddleEast;MidEastNorthAfr;Oman;Oman;RME;ME;RME;MidEastNAfr
+Panama;PA;PAN;591;Other America;Panama;RoW;RoW;RoW;;Panama;RCAM;RCAM;Panama;Panama;RLA;RCAM;RLA;RCAM
+Peru;PE;PER;604;Other America;Peru;RoW;RoW;RoW;Peru;Peru;RSAM;RSAM;Peru;Peru;RLA;RSAM;RLA;RSAM
+French Polynesia;PF;PYF;258;Oceania;French Polynesia;RoW;RoW;RoW;;FrPolynesia;Pacific_Islands;;French Polynesia;#N/A;OCE;OCE;AU;Pacific Islands
+Papua New Guinea;PG;PNG;598;Oceania;Papua New Guinea;RoW;RoW;RoW;;PapuaNGuin;Pacific_Islands;Pacific_Islands;Papua New Guinea;Papua New Guinea;OCE;OCE;AU;Pacific Islands
+Philippines (the);PH;PHL;608;ASEAN;Philippines;RoW;ASEAN;Southeast Asia;Philippines;Philippines;RSEA_OPA;RSEA_OPA;Philippines;Philippines;SAS;SEAS;RAS;RSEA OPA
+Pakistan;PK;PAK;586;Other Asia;Pakistan;RoW;RoW;RoW;Pakistan;Pakistan;RSAS;RSAS;Pakistan;Pakistan;SAS;RSAS;RAS;RSAS
+Poland;PL;POL;616;EU;Poland;EU;EU;Europe;Poland;Poland;EU_CentralEast;POLReg;Poland;Poland;RER;CEU;Europe without Switzerland;EU CentEast
+Saint Pierre and Miquelon;PM;SPM;666;Other America;Saint Pierre and Miquelon;RoW;RoW;RoW;;#N/A;RSAM;;Saint Pierre and Miquelon;Saint Pierre and Miquelon;RLA;RSAM;RLA;
+Pitcairn;PN;PCN;612;Oceania;Pitcairn;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Pitcairn;#N/A;OCE;OCE;AU;
+Puerto Rico;PR;PRI;630;Other America;Puerto Rico;RoW;RoW;North America;;PuertoRico;USAReg;USAReg;Puerto Rico;Puerto Rico;RNA;USA;US;USA
+Palestine, State of;PS;PSE;275;Other Asia;Palestine;RoW;RoW;RoW;;Palestin;MiddleEast;;Palestine;#N/A;SAS;ME;RME;MidEastNAfr
+Portugal;PT;PRT;620;EU;Portugal;EU;EU;Europe;Portugal;Portugal;EU_South;PRTReg;Portugal;Portugal;RER;WEU;Europe without Switzerland;EU South
+Palau;PW;PLW;585;Oceania;Palau;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Palau;#N/A;OCE;OCE;AU;
+Paraguay;PY;PRY;600;Other America;Paraguay;RoW;RoW;RoW;Paraguay;Paraguay;RSAM;RSAM;Paraguay;Paraguay;RLA;RSAM;RLA;RSAM
+Qatar;QA;QAT;634;RME;Qatar;RME;RME;RoW;Qatar;Qatar;MiddleEast;MidEastNorthAfr;Qatar;Qatar;RME;ME;RME;MidEastNAfr
+Réunion;RE;REU;638;Africa;Réunion;RAF;RAF;Africa;;Reunion;SouthernAf;SouthernAf;Réunion;Raunion;RAF;RSAF;RAF;RoSAfr
+Romania;RO;ROU;642;EU;Romania;EU;EU;Europe;Romania;Romania;EU_CentralEast;ROUReg;Romania;Romania;RER;CEU;Europe without Switzerland;EU CentEast
+Serbia;RS;SRB;688;Other Europe;Serbia;RoW;RoW;Europe;Serbia;Serbia-Monte;RCEU;RCEU;Serbia;Serbia;RER;CEU;Europe without Switzerland;RCEU
+Russian Federation (the);RU;RUS;643;Russia;Russian Federation;RU;RU;BRICS;Russian Federation;RussianFed;RussiaReg;Former_USSR;Russian Federation;Russia;FSU;RUS;RU;Former USSR
+Rwanda;RW;RWA;646;Africa;Rwanda;RAF;RAF;Africa;;Rwanda;EasternAf;EasternAf;Rwanda;Rwanda;RAF;EAF;RAF;EasternAf
+Saudi Arabia;SA;SAU;682;RME;Saudi Arabia;RME;RME;RoW;Saudi Arabia;SaudiArabia;MiddleEast;MidEastNorthAfr;Saudi Arabia;Saudi Arabia;RME;ME;RME;MidEastNAfr
+Solomon Islands;SB;SLB;90;Oceania;Solomon Islands;RoW;RoW;RoW;;SolomonIs;Pacific_Islands;Pacific_Islands;Solomon Islands;Solomon Islands;OCE;OCE;AU;Pacific Islands
+Seychelles;SC;SYC;690;Africa;Seychelles;RAF;RAF;Africa;;#N/A;;;Seychelles;#N/A;RAF;#N/A;#N/A;
+Sudan (the);SD;SDN;729;Africa;Sudan;RAF;RAF;Africa;Sudan;Sudan;WesternAf;WesternAf;Sudan;Sudan;RAF;EAF;RAF;WestCentAfr
+Sweden;SE;SWE;752;EU;Sweden;EU;EU;Europe;Sweden;Sweden;EU_North;SWEReg;Sweden;Sweden;RER;WEU;Europe without Switzerland;EU North
+Singapore;SG;SGP;702;ASEAN;Singapore;RoW;ASEAN;Southeast Asia;;Singapore;RSEA_OPA;;Singapore;Singapore;SAS;SEAS;RAS;RSEA OPA
+Saint Helena, Ascension and Tristan da Cunha;SH;SHN;654;Africa;Saint Helena, Ascension and Tristan da Cunha;RAF;RAF;Africa;;#N/A;;;Saint Helena;#N/A;RAF;#N/A;#N/A;
+Slovenia;SI;SVN;705;EU;Slovenia;EU;EU;Europe;Slovenia;Slovenia;EU_CentralEast;SVNReg;Slovenia;Slovenia;RER;CEU;Europe without Switzerland;EU CentEast
+Svalbard and Jan Mayen;SJ;SJM;744;Other Europe;Svalbard and Jan Mayen;RoW;RoW;Europe;;#N/A;;;Svalbard and Jan Mayen Islands;Svalbard and Jan Mayen;RER;#N/A;#N/A;
+Slovakia;SK;SVK;703;EU;Slovakia;EU;EU;Europe;;Slovakia;EU_CentralEast;SVKReg;Slovakia;Slovakia;RER;CEU;Europe without Switzerland;EU CentEast
+Sierra Leone;SL;SLE;694;Africa;Sierra Leone;RAF;RAF;Africa;;SierraLeone;WesternAf;WesternAf;Sierra Leone;Sierra Leone;RAF;WAF;RAF;WestCentAfr
+San Marino;SM;SMR;674;Other Europe;San Marino;RoW;RoW;Europe;;#N/A;ROWE;;San Marino;San Marino;RER;WEU;RER;
+Senegal;SN;SEN;686;Africa;Senegal;RAF;RAF;Africa;Senegal;Senegal;WesternAf;WesternAf;Senegal;Senegal;RAF;WAF;RAF;WestCentAfr
+Somalia;SO;SOM;706;Africa;Somalia;RAF;RAF;Africa;;Somalia;WesternAf;WesternAf;Somalia;Somalia;RAF;EAF;RAF;WestCentAfr
+Suriname;SR;SUR;740;Other America;Suriname;RoW;RoW;RoW;;Suriname;RSAM;RSAM;Suriname;Suriname;RLA;RSAM;RLA;RSAM
+South Sudan;SS;SSD;728;Africa;South Sudan;RAF;RAF;Africa;;SouthSudan;WesternAf;;South Sudan;#N/A;RAF;EAF;RAF;
+Sao Tome and Principe;ST;STP;678;Africa;Sao Tome and Principe;RAF;RAF;Africa;;#N/A;WesternAf;;Sao Tome and Principe;Sao Tome and Principe;RAF;WAF;RAF;
+El Salvador;SV;SLV;222;Other America;El Salvador;RoW;RoW;RoW;El Salvador;ElSalvador;RCAM;RCAM;El Salvador;El Salvador;RLA;RCAM;RLA;RCAM
+Sint Maarten (Dutch part);SX;SXM;534;Other America;Sint Maarten (Dutch part);RoW;RoW;RoW;;#N/A;RSAM;;Sint Maarten (Dutch part);#N/A;RLA;RSAM;RLA;
+Syrian Arab Republic;SY;SYR;760;RME;Syrian Arab Republic;RME;RME;RoW;Syria;Syria;MiddleEast;MidEastNorthAfr;Syrian Arab Republic;Syria;RME;ME;RME;MidEastNAfr
+Eswatini;SZ;SWZ;748;Africa;Eswatini;RAF;RAF;Africa;;Swaziland;SouthernAf;SouthernAf;Eswatini;Swaziland;RAF;RSAF;RAF;RoSAfr
+Turks and Caicos Islands (the);TC;TCA;796;Other America;Turks and Caicos Islands (the);RoW;RoW;RoW;;#N/A;RSAM;;Turks and Caicos Islands;Turks and Caicos Islands;RLA;RSAM;RLA;
+Chad;TD;TCD;148;Africa;Chad;RAF;RAF;Africa;;Chad;WesternAf;WesternAf;Chad;Chad;RAF;WAF;RAF;WestCentAfr
+French Southern Territories (the);TF;ATF;260;Antarctica;French Southern Territories;RoW;RoW;RoW;;#N/A;;;#N/A;#N/A;;#N/A;#N/A;
+Togo;TG;TGO;768;Africa;Togo;RAF;RAF;Africa;;Togo;WesternAf;WesternAf;Togo;Togo;RAF;WAF;RAF;WestCentAfr
+Thailand;TH;THA;764;ASEAN;Thailand;RoW;ASEAN;Southeast Asia;Thailand;Thailand;RSEA_OPA;RSEA_OPA;Thailand;Thailand;SAS;SEAS;RAS;RSEA OPA
+Tajikistan;TJ;TJK;762;Other FSU;Tajikistan;RoW;RoW;RoW;Tajikistan;Tajikistan;Former_USSR;Former_USSR;Tajikistan;Tajikistan;FSU;STAN;RAS;Former USSR
+Tokelau;TK;TKL;772;Oceania;Tokelau;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Tokelau;#N/A;OCE;OCE;AU;
+Timor-Leste;TL;TLS;626;Other Asia;Timor-Leste;RoW;RoW;RoW;;TimorLeste;RSEA_OPA;RSEA_OPA;Timor-Leste;East Timor;SAS;SEAS;RAS;RSEA OPA
+Turkmenistan;TM;TKM;795;Other FSU;Turkmenistan;RoW;RoW;RoW;Turkmenistan;Turkmenistan;Former_USSR;Former_USSR;Turkmenistan;Turkmenistan;FSU;STAN;RAS;Former USSR
+Tunisia;TN;TUN;788;Africa;Tunisia;RAF;RAF;Africa;Tunisia;Tunisia;NorthernAf;MidEastNorthAfr;Tunisia;Tunisia;RAF;NAF;RAF;MidEastNAfr
+Tonga;TO;TON;776;Oceania;Tonga;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Tonga;Tonga;OCE;OCE;AU;Pacific Islands
+Turkey;TR;TUR;792;Other Europe;Turkey;RoW;RoW;Europe;Turkey;Turkey;TurkeyReg;TurkeyReg;Türkiye;Turkey;RER;TUR;TR;Turkey
+Trinidad and Tobago;TT;TTO;780;Other America;Trinidad and Tobago;RoW;RoW;RoW;Trinidad and Tobago;TrinidadTob;RCAM;RCAM;Trinidad and Tobago;Trinidad and Tobago;RLA;RCAM;RLA;RCAM
+Tuvalu;TV;TUV;798;Oceania;Tuvalu;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Tuvalu;#N/A;OCE;OCE;AU;
+Taiwan (Province of China);TW;TWN;158;Other Asia;China, Taiwan Province of;RoW;RoW;BRICS;Taiwan, China;#N/A;ChinaReg;;#N/A;Taiwan;UN-EASIA;CHN;CN;
+Tanzania, United Republic of;TZ;TZA;834;Africa;United Republic of Tanzania;RAF;RAF;Africa;Tanzania;Tanzania;EasternAf;EasternAf;United Republic of Tanzania;Tanzania;RAF;RSAF;RAF;EasternAf
+Ukraine;UA;UKR;804;Other FSU;Ukraine;RoW;RoW;RoW;Ukraine;Ukraine;UkraineReg;UkraineReg;Ukraine;Ukraine;FSU;UKR;UA;Former USSR
+Uganda;UG;UGA;800;Africa;Uganda;RAF;RAF;Africa;;Uganda;EasternAf;EasternAf;Uganda;Uganda;RAF;EAF;RAF;EasternAf
+United States Minor Outlying Islands (the);UM;UMI;581;Other America;United States Minor Outlying Islands (the);RoW;RoW;RoW;;#N/A;RSAM;;#N/A;#N/A;RLA;RSAM;RLA;
+United States of America (the);US;USA;840;USA;United States of America;US;US;North America;U.S.A.;USA;USAReg;USAReg;United States of America;United States of America;RNA;USA;US;USA
+Uruguay;UY;URY;858;Other America;Uruguay;RoW;RoW;RoW;Uruguay;Uruguay;RSAM;RSAM;Uruguay;Uruguay;RLA;RSAM;RLA;RSAM
+Uzbekistan;UZ;UZB;860;Other FSU;Uzbekistan;RoW;RoW;RoW;Uzbekistan;Uzbekistan;Former_USSR;Former_USSR;Uzbekistan;Uzbekistan;FSU;STAN;RAS;Former USSR
+Holy See (the);VA;VAT;336;Other Europe;Holy See (the);RoW;RoW;Europe;;#N/A;;;Holy See;#N/A;RER;#N/A;#N/A;
+Saint Vincent and the Grenadines;VC;VCT;670;Other America;Saint Vincent and the Grenadines;RoW;RoW;RoW;;#N/A;RSAM;;Saint Vincent and the Grenadines;Saint Vincent and the Grenadines;RLA;RSAM;RLA;
+Venezuela (Bolivarian Republic of);VE;VEN;862;Other America;Venezuela (Bolivarian Republic of);RoW;RoW;RoW;Venezuela;Venezuela;RSAM;RSAM;Venezuela (Bolivarian Republic of);Venezuela;RLA;RSAM;RLA;RSAM
+Virgin Islands (British);VG;VGB;92;Other America;Virgin Islands (British);RoW;RoW;RoW;;#N/A;RSAM;;#N/A;British Virgin Islands;RLA;RSAM;RLA;
+Virgin Islands (U.S.);VI;VIR;850;Other America;Virgin Islands (U.S.);RoW;RoW;RoW;;#N/A;RSAM;;#N/A;#N/A;RLA;RSAM;RLA;
+Viet Nam;VN;VNM;704;ASEAN;Viet Nam;RoW;ASEAN;Southeast Asia;Viet Nam;VietNam;RSEA_PAC;RSEA_PAC;Viet Nam;Vietnam;SAS;SEAS;RAS;RSEA PAC
+Vanuatu;VU;VUT;548;Oceania;Vanuatu;RoW;RoW;RoW;;Vanuatu;Pacific_Islands;Pacific_Islands;Vanuatu;Vanuatu;OCE;OCE;AU;Pacific Islands
+Wallis and Futuna;WF;WLF;876;Oceania;Wallis and Futuna;RoW;RoW;RoW;;#N/A;Pacific_Islands;;Wallis and Futuna Islands;#N/A;OCE;OCE;AU;
+Samoa;WS;WSM;882;Oceania;Samoa;RoW;RoW;RoW;;Samoa;Pacific_Islands;;Samoa;Samoa;OCE;OCE;AU;Pacific Islands
+Yemen;YE;YEM;887;RME;Yemen;RME;RME;RoW;;Yemen;MiddleEast;MidEastNorthAfr;Yemen;Yemen;RME;ME;RME;MidEastNAfr
+Mayotte;YT;MYT;175;Africa;Mayotte;RAF;RAF;Africa;;#N/A;SouthernAf;;Mayotte;Mayotte;RAF;RSAF;RAF;
+South Africa;ZA;ZAF;710;Africa;South Africa;RAF;RAF;BRICS;South Africa;SouthAfrica;SouthAfrReg;SouthAfrReg;South Africa;South Africa;RAF;SAF;ZA;SouthAf
+Zambia;ZM;ZMB;894;Africa;Zambia;RAF;RAF;Africa;Zambia;Zambia;SouthernAf;SouthernAf;Zambia;Zambia;RAF;RSAF;RAF;RoSAfr
+Zimbabwe;ZW;ZWE;716;Africa;Zimbabwe;RAF;RAF;Africa;Zimbabwe;Zimbabwe;SouthernAf;SouthernAf;Zimbabwe;Zimbabwe;RAF;RSAF;RAF;RoSAfr

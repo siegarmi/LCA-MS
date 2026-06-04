@@ -1,0 +1,46 @@
+﻿Gas;Type;GWP_100a;GTP_100a
+Carbon dioxide, fossil;Fossil;1;1
+Carbon monoxide, fossil;Fossil;4.0624;1.9578
+Chloroform;Fossil;20.6;3.72
+Dinitrogen monoxide;Fossil;273;233
+Ethane, 1,1,1,2-tetrafluoro-, HFC-134a;Fossil;1526;306
+Ethane, 1,1,1-trichloro-, HCFC-140;Fossil;161;29.7
+Ethane, 1,1,1-trifluoro-, HFC-143a;Fossil;5810;3250
+Ethane, 1,1,2-trichloro-1,2,2-trifluoro-, CFC-113;Fossil;6520;5210
+Ethane, 1,1-dichloro-1-fluoro-, HCFC-141b;Fossil;860;162
+Ethane, 1,1-difluoro-, HFC-152a;Fossil;164;29.8
+Ethane, 1,2-dichloro-;Fossil;1.3;0.234
+Ethane, 1,2-dichloro-1,1,2,2-tetrafluoro-, CFC-114;Fossil;9430;9410
+Ethane, 1-chloro-1,1-difluoro-, HCFC-142b;Fossil;2300;514
+Ethane, 2,2-dichloro-1,1,1-trifluoro-, HCFC-123;Fossil;90.4;16.4
+Ethane, 2-chloro-1,1,1,2-tetrafluoro-, HCFC-124;Fossil;597;110
+Ethane, chloropentafluoro-, CFC-115;Fossil;9600;11000
+Ethane, hexafluoro-, HFC-116;Fossil;12400;15200
+Ethane, pentafluoro-, HFC-125;Fossil;3740;1300
+Methane;Fossil;27.9;5.38
+Methane, bromo-, Halon 1001;Fossil;2.43;0.438
+Methane, bromochlorodifluoro-, Halon 1211;Fossil;1930;406
+Methane, bromotrifluoro-, Halon 1301;Fossil;7200;5060
+Methane, chlorodifluoro-, HCFC-22;Fossil;1960;379
+Methane, chlorotrifluoro-, CFC-13;Fossil;16200;18800
+Methane, dichloro-, HCC-30;Fossil;11.2;2.01
+Methane, dichlorodifluoro-, CFC-12;Fossil;12500;10400
+Methane, dichlorofluoro-, HCFC-21;Fossil;160;29
+Methane, difluoro-, HFC-32;Fossil;771;142
+Methane, fossil;Fossil;29.8;7.5
+Methane, monochloro-, R-40;Fossil;5.54;1
+Methane, tetrachloro-, R-10;Fossil;2200;810
+Methane, tetrafluoro-, R-14;Fossil;7380;9055
+Methane, trichlorofluoro-, CFC-11;Fossil;6226;3536
+Methane, trifluoro-, HFC-23;Fossil;14600;15100
+Nitric oxide;Fossil;-10.8;-2.8
+Nitrogen fluoride;Fossil;17400;20000
+Perfluoropentane;Fossil;9220;11200
+Sulfur hexafluoride;Fossil;25200;30600
+VOC, volatile organic compounds, unspecified origin;Fossil;4.5;-2.8
+Carbon monoxide, non-fossil;Biogenic;2.491;0.3864
+Methane, non-fossil;Biogenic;27;4.7
+Carbon dioxide, from soil or biomass stock;LUC;1;1
+Carbon dioxide, to soil or biomass stock;LUC;-1;-1
+Carbon monoxide, from soil or biomass stock;LUC;4.0624;1.9578
+Methane, from soil or biomass stock;LUC;27.9;5.38

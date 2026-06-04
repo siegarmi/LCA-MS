@@ -1,0 +1,172 @@
+﻿name;type;min_dosage_percent;max_dosage_percent;comments
+acerola juice;foods;0.05;5;
+acerola extract;foods;0.05;5;
+acetic acid;organic acids;0.01;1;
+agar;stabilizers & thickeners;0.05;5;
+alginate;stabilizers & thickeners;0.05;5;
+alpha-cyclodextrin;others;0.05;5;
+ammonium bicarbonate;inorganic acids and bases;0.001;0.1;
+ammonium carbonate;inorganic acids and bases;0.001;0.1;
+annatto bixin;others;0.0001;0.01;
+anthocyanin;others;0.0001;0.01;
+antioxidant;others;0.001;0.1;
+apple juice concentrate;foods;0.05;5;
+apple extract;foods;0.05;5;
+arabic gum;stabilizers & thickeners;0.05;5;
+aroma;others;0.02;2;
+aronia powder;foods;0.05;5;
+ascorbic acid;vitamins / fortification;0.001;0.1;
+baking soda;inorganic acids and bases;0.001;0.1;
+beet juice concentrate;foods;0.05;5;
+beetroot concentrate;foods;0.05;5;
+beets concentrate;foods;0.05;5;
+bell pepper juice concentrate;foods;0.05;5;
+beta-carotene;others;0.0001;0.01;
+blackcurrant concentrate;foods;0.05;5;
+calcium;vitamins / fortification;0.001;0.1;
+calcium acetate;organic acid salts;0.005;0.5;
+calcium alginate;stabilizers & thickeners;0.05;5;
+calcium carbonate;stabilizers & thickeners;0.05;5;
+calcium chloride;inorganic salts;0.005;0.5;
+calcium citrates;organic acid salts;0.005;0.5;
+calcium disodium EDTA;others;0.00001;0.001;
+calcium hydroxide;inorganic acids and bases;0.001;0.1;
+calcium lactate;organic acid salts;0.005;0.5;
+calcium oxide;inorganic salts;0.005;0.5;
+calcium phosphate;inorganic salts;0.005;0.5;
+calcium propionat;organic acid salts;0.005;0.5;
+calcium sulphate;stabilizers & thickeners;0.05;5;
+carrageenan;stabilizers & thickeners;0.05;5;
+carotene;others;0.0001;0.01;
+carrot concentrate;foods;0.05;5;
+cauliflower juice concentrate;foods;0.05;5;
+celery powder;foods;0.05;5;
+cellulose;stabilizers & thickeners;0.05;5;
+chokeberry extract;foods;0.05;5;
+coconut extract;foods;0.05;5;
+dicalcium phosphate;inorganic salts;0.005;0.5;
+diphosphate;inorganic salts;0.005;0.5;Group of additives
+dipotassium phosphate;inorganic salts;0.005;0.5;
+disodium dihydrogen diphosphate;inorganic salts;0.005;0.5;
+disodium diphosphate;inorganic salts;0.005;0.5;
+flavor;others;0.05;5;
+food coloring;foods;0.05;5;Natural coloring assumed
+fruit and plant concentrates;foods;0.05;5;
+galangal root;foods;0.05;5;
+grape concentrate;foods;0.05;5;
+guar gum;stabilizers & thickeners;0.05;5;
+hibiscus extract;foods;0.01;1;"Recommended dosage for beverages is 1-2g per serving (https://www.botanicalcube.com/natural-dietary-supplements-extracts/hibiscus-extract.html); Anthocyanin content of ~10% in extract --> 1g/100g extract = 100mg anthocyanin/100g, which equals the average estimated exposure levels of adults with 0.7-1.9 mg/kg bw/day (https://efsa.onlinelibrary.wiley.com/doi/pdf/10.2903/j.efsa.2013.3145)"
+iron;vitamins / fortification;0.0001;0.01;
+iron diphosphate;inorganic acids and bases;0.0001;0.01;Iron toxic at high concentrations.
+iron fumarate;organic acid salts;0.0001;0.01;Iron toxic at high concentrations.
+iron gluconate;organic acid salts;0.0001;0.01;Iron toxic at high concentrations.
+iron oxide;vitamins / fortification;0.0001;0.01;Iron toxic at high concentrations.
+iron pyrophosphate;organic acid salts;0.0001;0.01;Iron toxic at high concentrations.
+kalium lactate;inorganic salts;0.005;0.5;
+konjac;stabilizers & thickeners;0.05;5;
+lactic acid;organic acids;0.01;1;
+lecithin;others;0.005;0.5;
+leek concentrate;foods;0.05;5;
+leek juice concentrate;foods;0.05;5;
+lemon juice concentrate;foods;0.05;5;
+lime juice concentrate;foods;0.05;5;
+locust bean gum;stabilizers & thickeners;0.05;5;
+lycopene;others;0.0001;0.01;
+malic acid;organic acids;0.01;1;
+methylcellulose;stabilizers & thickeners;0.05;5;
+monosodium glutamate;inorganic salts;0.005;0.5;
+mushroom extract;foods;0.05;5;
+natural flavor;others;0.05;5;
+niacin;vitamins / fortification;0.0001;0.01;
+onion concentrate;foods;0.05;5;
+orange juice concentrate;foods;0.05;5;
+peach juice concentrate;foods;0.05;5;
+pectin;stabilizers & thickeners;0.05;5;
+polyphosphate;inorganic salts;0.005;0.5;
+pomegranate extract;foods;0.05;5;
+potassium acetate;inorganic salts;0.005;0.5;
+potassium alginate;stabilizers & thickeners;0.05;5;
+potassium chloride;inorganic salts;0.005;0.5;
+potassium hydroxide;inorganic acids and bases;0.001;0.1;
+potassium iodate;inorganic acids and bases;0.00001;0.001;Iodine toxic at high concentrations.
+potassium phosphate;inorganic salts;0.005;0.5;
+potassium sorbate;organic acid salts;0.001;0.1;
+radish concentrate;foods;0.05;5;
+radish concentrate;foods;0.05;5;
+red pepper juice concentrate;foods;0.05;5;
+safflower;foods;0.05;5;
+safflower concentrate;foods;0.05;5;
+silicon dioxide;others;0.001;0.1;
+smoke;others;0.0001;0.01;
+sodium acetate;inorganic salts;0.005;0.5;
+sodium alginate;stabilizers & thickeners;0.05;5;
+sodium ascorbate;organic acid salts;0.001;0.1;
+sodium bicarbonate;inorganic acids and bases;0.001;0.1;
+sodium carboxyl;inorganic acids and bases;0.001;0.1;
+sodium citrate;inorganic salts;0.005;0.5;
+sodium diphosphate;inorganic salts;0.005;0.5;
+sodium hydroxide;inorganic acids and bases;0.001;0.1;
+sodium lactate;organic acid salts;0.005;0.5;
+sodium metabisulphite;inorganic acids and bases;0.001;0.1;
+sodium phosphates;inorganic salts;0.005;0.5;
+sodium sulphite;inorganic acids and bases;0.001;0.1;
+sorbic acid;organic acids;0.001;0.1;
+spice;foods;0.05;5;
+sucrose ester;others;0.005;0.5;
+tara gum;stabilizers & thickeners;0.05;5;
+tea extract;foods;0.05;5;
+tetrasodium diphosphate;inorganic salts;0.005;0.5;
+thiamin;vitamins / fortification;0.0001;0.01;
+thickener;stabilizers & thickeners;0.05;5;
+titanium dioxide;others;0.001;0.1;
+tomato concentrate;foods;0.05;5;
+tricalcium citrate;inorganic salts;0.005;0.5;
+triphosphate;inorganic acids and bases;0.001;0.1;Group of additives
+vitamin b12;vitamins / fortification;0.00000025;0.000025;25 micrograms per item (100g assumed)
+xanthan gum;stabilizers & thickeners;0.05;5;
+yeast extract;foods;0.05;5;
+zinc;vitamins / fortification;0.0001;0.01;
+zinc oxide;vitamins / fortification;0.0001;0.01;
+oregano oil;others;0.000037;0.0037;37 ppm max average use level (https://www.femaflavor.org/sites/default/files/3.%20GRAS%20Substances%282001-3124%29_0.pdf)
+thyme oil;others;0.000033;0.0033;33 ppm max average use level (https://www.femaflavor.org/sites/default/files/3.%20GRAS%20Substances%282001-3124%29_0.pdf)
+lemongrass oil;others;0.000038;0.0038;38 ppm max average use level (https://www.femaflavor.org/sites/default/files/3.%20GRAS%20Substances%282001-3124%29_0.pdf)
+buffered vinegar powder;organic acid salts;0.01;1;Typical/maximum dosage of 7500 mg/kg ( https://doi.org/10.2903/j.efsa.2022.7351)
+vinegar powder;organic acids;0.02;2;dosage up to 2% reported / recommended in foods, e.g., https://www.mezzonifoods.com/info/concentrated-vinegar-powder/
+allspice;foods;0.05;5;
+anis;foods;0.05;5;
+basil;foods;0.05;5;
+bay leaf;foods;0.05;5;
+caraway;foods;0.05;5;
+cardamom;foods;0.05;5;
+cayenne pepper;foods;0.05;5;
+chilli powder;foods;0.05;5;
+chives;foods;0.05;5;
+cinnamon;foods;0.05;5;
+clove;foods;0.05;5;
+coriander;foods;0.05;5;
+cumin;foods;0.05;5;
+turmeric;foods;0.05;5;
+curry;foods;0.05;5;
+dill;foods;0.05;5;
+paprika powder;foods;0.05;5;
+fennel seed;foods;0.05;5;
+fenugreek;foods;0.05;5;
+garlic powder;foods;0.05;5;
+ginger powder;foods;0.05;5;
+mace;foods;0.05;5;
+marjoram;foods;0.05;5;
+mint;foods;0.05;5;
+mustard;foods;0.05;5;
+nutmeg;foods;0.05;5;
+onion powder;foods;0.05;5;
+oregano;foods;0.05;5;
+parsley;foods;0.05;5;
+pepper;foods;0.05;5;
+rosemary;foods;0.05;5;
+sage;foods;0.05;5;
+thyme;foods;0.05;5;
+fruit and plant concentrates;foods;0.05;5;
+food coloring;foods;0.05;5;
+aromatic plants;foods;0.05;5;
+harissa;foods;0.05;5;
+colorants;foods;0.05;5;
