@@ -5,6 +5,11 @@ This repository contains the code and required input data files for an automated
 - Estimate ingredient supply chains based on trade and production data
 - Calculate environmental impacts including contribution and uncertainty analysis
 
+Results of the analysis can be found at ...
+
+The code can be applied to other product data than the one provided in the "stubs" folder.
+Depending on the input, minor modifications might be required.
+
 ## Requirements
 
 ### Database access
