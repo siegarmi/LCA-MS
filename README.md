@@ -31,6 +31,21 @@ However, intermediate and final results after every step are provided.
 
 ## Install 
 
+Clone the repository. Run the following line from your terminal / command prompt:
+```
+git clone https://github.com/siegarmi/LCA-MS.git
+```
+
+Install the two python environments "ingredients" and "lca_meat_substitutes" using the provided yaml files.
+Run the following lines from your terminal / command prompt:
+
+```
+conda env create -f /path/to/folder/ingredients.yml
+conda env create -f /path/to/folder/lca_meat_substitutes.yml
+```
+
+
+
 
 
 ## Run
@@ -45,4 +60,4 @@ The code for loading the agrifootprint database and regionalizing the databases 
 
 The regionalizide impact assessment methods were implemented based on data from [Scherer et al. (2023)](https://doi.org/10.1021/acs.est.3c04191), [Boulay et al. (2018)](https://doi.org/10.1007/s11367-017-1333-8), and [Oberschelp et al. (2020)](https://dx.doi.org/10.1021/acs.est.0c05691).
 
-Transport distances were estimated using data from the []() and []().
+Transport distances were estimated using data from the [CERDI seadistance database](https://zenodo.org/records/46822#.VvFcNWMvyjp) and the [CEPII GeoDist database](https://cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=6).
