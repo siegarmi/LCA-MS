@@ -55,7 +55,7 @@ conda env create -f /path/to/folder/lca_meat_substitutes.yml
 
 ## Run
 
-It is recommended to run the code from the provide jupyter notebooks in the following order:
+It is recommended to run the code from the provided jupyter notebooks in the following order:
 1. ingredient_list_parsing.ipynb
 2. value_chain_creation.ipynb
 3. LCA.ipynb
