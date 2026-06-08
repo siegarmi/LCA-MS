@@ -5,10 +5,14 @@ This repository contains the code and required input data files for an automated
 - Estimate ingredient supply chains based on trade and production data
 - Calculate environmental impacts including contribution and uncertainty analysis
 
-Results of the analysis can be found at ...
+The workflow, methods, and outputs of the code are described in more detail here: DOI: XXX
 
 The code can be applied to other product data than the one provided in the "stubs" folder.
-Depending on the input, minor modifications might be required.
+Depending on the input, minor updates to the input files might be required, e.g.:
+- Adding missing entries to the name migration file
+- Adding nutritional data for missing ingredients
+- Adding origin specifications for missing ingredients
+- Adding life cycle inventories for missing ingredients
 
 ## Requirements
 
@@ -19,7 +23,7 @@ Depending on the input, minor modifications might be required.
 - [FABIO](https://doi.org/10.1021/acs.est.9b03554) v.2 database; contact martin.bruckner@wu.ac.at for more information and access to the database
 
 Without access to these databases, some parts of the code (value chain creation, LCA inventory construction) cannot be run.
-However, intermediate and final results after every step are provided.
+However, intermediate and final results after every step are provided as .pkl files in the output folder.
 
 ### Software requirements
 
@@ -51,10 +55,11 @@ conda env create -f /path/to/folder/lca_meat_substitutes.yml
 
 ## Run
 
-It is recommended to run the code from the provide jupyter notebooks in the following order:
+It is recommended to run the code from the provided jupyter notebooks in the following order:
 1. ingredient_list_parsing.ipynb
 2. value_chain_creation.ipynb
 3. LCA.ipynb
+
 Outputs will be stored in the "Outputs" folder.
 
 Either run them in an integrated development environment such as vs code or launch a jupyter lab.
