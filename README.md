@@ -23,7 +23,7 @@ Depending on the input, minor updates to the input files might be required, e.g.
 - [FABIO](https://doi.org/10.1021/acs.est.9b03554) v.2 database; contact martin.bruckner@wu.ac.at for more information and access to the database
 
 Without access to these databases, some parts of the code (value chain creation, LCA inventory construction) cannot be run.
-However, intermediate and final results after every step are provided.
+However, intermediate and final results after every step are provided as .pkl files in the output folder.
 
 ### Software requirements
 
