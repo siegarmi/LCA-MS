@@ -59,6 +59,7 @@ It is recommended to run the code from the provided jupyter notebooks in the fol
 1. ingredient_list_parsing.ipynb
 2. value_chain_creation.ipynb
 3. LCA.ipynb
+
 Outputs will be stored in the "Outputs" folder.
 
 Either run them in an integrated development environment such as vs code or launch a jupyter lab.
