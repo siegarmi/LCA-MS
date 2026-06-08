@@ -8,7 +8,11 @@ This repository contains the code and required input data files for an automated
 The workflow, methods, and outputs of the code are described in more detail here: DOI: XXX
 
 The code can be applied to other product data than the one provided in the "stubs" folder.
-Depending on the input, minor modifications might be required.
+Depending on the input, minor updates to the input files might be required, e.g.:
+- Adding missing entries to the name migration file
+- Adding nutritional data for missing ingredients
+- Adding origin specifications for missing ingredients
+- Adding life cycle inventories for missing ingredients
 
 ## Requirements
 
