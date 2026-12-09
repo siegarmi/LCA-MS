@@ -4,6 +4,7 @@ from scipy.optimize import minimize
 import numpy as np
 from math import isnan
 from typing import Tuple, List, Dict
+import warnings
 class Optimization:
 
     def __init__(self,method: str = "SLSQP", options: dict ={"disp": True}):
@@ -123,7 +124,7 @@ class Optimization:
         if ingredient.amounts == 0.0 and ingredient.name in list(self.food_additive_dosage['name']) and "thyme oil" not in ingredient.name and ingredient.ingredients:
             max_dosage_lookup = dict(zip(self.food_additive_dosage['name'], self.food_additive_dosage['max_dosage_percent']))
             n_composing_ingredients = ingredient.count_composing_ingredients(counter = 0)
-            print(n_composing_ingredients)
+            #print(n_composing_ingredients)
             equation_string = self.create_equation_string_max_dosage_group(max_dosage_lookup[ingredient.name.lower()] * 0.01,position_objective_function,position_objective_function+n_composing_ingredients-1)
             equation = self.creat_ineq_constraint_max_dosage_group(max_dosage_lookup[ingredient.name.lower()] * 0.01,position_objective_function,position_objective_function+n_composing_ingredients-1)
             self.constraints.append({"type": "ineq", "fun": equation})
@@ -193,6 +194,15 @@ class Optimization:
                 equation = self.creat_ineq_constraint_cooked_grains_and_pulses_max(position_objective_function-1, position_objective_function, position_objective_function + len(ingredient_parent.ingredients) - 2)
                 self.constraints.append({"type": "ineq", "fun": equation})
                 self.constraints_strings.append(equation_string)
+            elif "rehydrated" in ingredient_parent.name.lower() and "juice concentrate" in ingredient_parent.name.lower():
+                equation_string = self.create_equation_string_rehydrated_juice_concentrate_min(position_objective_function-1, position_objective_function, position_objective_function + len(ingredient_parent.ingredients) - 2)
+                equation = self.creat_ineq_constraint_rehydrated_juice_concentrate_min(position_objective_function-1, position_objective_function, position_objective_function + len(ingredient_parent.ingredients) - 2)
+                self.constraints.append({"type": "ineq", "fun": equation})
+                self.constraints_strings.append(equation_string)
+                equation_string = self.create_equation_string_rehydrated_juice_concentrate_max(position_objective_function-1, position_objective_function, position_objective_function + len(ingredient_parent.ingredients) - 2)
+                equation = self.creat_ineq_constraint_rehydrated_juice_concentrate_max(position_objective_function-1, position_objective_function, position_objective_function + len(ingredient_parent.ingredients) - 2)
+                self.constraints.append({"type": "ineq", "fun": equation})
+                self.constraints_strings.append(equation_string)
 
         self.set_counters_above_depth_to_zero(counters,depth)
         return counters
@@ -202,8 +212,11 @@ class Optimization:
         Runs the optimization for a given product, stores the results in the product object, and updates the results overview and total estimated and label values.
         """
 
-        objective_function, weights = self.define_objective_function(product)
-        result = minimize(objective_function, self.initial_guess, method=self.method, bounds=self.bounds, constraints=self.constraints,options=self.options)
+        #objective_function, weights = self.define_objective_function(product)
+        objective_function, gradient, weights = self.define_objective_function(product)
+        with warnings.catch_warnings():
+            warnings.filterwarnings("ignore", message="Values in x were outside bounds", category=RuntimeWarning)
+            result = minimize(objective_function, self.initial_guess, jac=gradient, method=self.method, bounds=self.bounds, constraints=self.constraints,options=self.options)
         print(product.id)
 
         absolute_error_nutrients, relative_error_nutrients = self.calculate_model_error_per_nutrient(result.x, product, weights.keys())
@@ -250,14 +263,45 @@ class Optimization:
 
         return results_overview, results_total_estimated, results_total_label, res_tot_estimated_no_tofu_tempeh, res_tot_label_no_tofu_tempeh, total_weight_ingredients
 
-    def define_objective_function(self,product) -> Tuple[callable, dict]:
-        """
+    def define_objective_function(self, product):
+        names = ["carbs", "fat", "protein", "fiber", "sugar", "saturated_fat", "salt"]
+        A = np.array([getattr(self, n) for n in names], dtype=float)      # 7 x n_ingredients
+        b = np.array([float(getattr(product, n)) for n in names])
+        mask = ~np.isnan(b)
+        A, b = A[mask], b[mask]
+        tol = np.array([self.eu_tolerance(n, v) for n, v in zip(np.array(names)[mask], b)])
+        W = 1.0 / tol**2
+
+        def f(x):
+            r = A @ x - b
+            return float(np.sum(W * r**2))
+
+        def grad(x):
+            r = A @ x - b
+            return 2.0 * A.T @ (W * r)
+
+        return f, grad, {n: 1 for n in names}   # keeps calculate_model_error_per_nutrient working
+
+    @staticmethod
+    def eu_tolerance(nutrient, value):
+        v = abs(value)
+        if nutrient in ("carbs", "protein", "fiber", "sugar"):
+            return 2.0 if v < 10 else (0.2 * v if v <= 40 else 8.0)
+        if nutrient == "fat":
+            return 1.5 if v < 10 else (0.2 * v if v <= 40 else 8.0)
+        if nutrient == "saturated_fat":
+            return 2 if v < 4 else 0.2 * v
+        if nutrient == "salt":
+            return 0.375 if v < 1.25 else 0.2 * v
+
+    """ def define_objective_function(self,product) -> Tuple[callable, dict]:
+        ""
         Defines the objective function for the optimization problem as:
 
         sum(weight_nutrient * (sum(x_i * nutritional_value_ingredient_i) - nutritional_value_product_nutrient)^2)
          
         Change the weights to give more relevance to specific nutrients.
-        """
+        ""
 
 
         weights = {
@@ -287,10 +331,10 @@ class Optimization:
         return objective_function_nutrition, weights
 
     def create_nutrition_objectives(self,product,nutrients) -> dict:
-        """
+        ""
         Creates a dictionary of objective functions for each nutrient, where each function calculates the squared difference
         between the estimated nutritional value from the ingredients and the actual nutritional value of the product for that nutrient.
-        """
+        ""
         
         objectives = {}
         for nutrient in nutrients:
@@ -303,7 +347,7 @@ class Optimization:
             
             objectives[nutrient] = objective_func
         
-        return objectives
+        return objectives """
 
     def calculate_model_error_per_nutrient(self, estimated_ingredients, product, nutrients) -> Tuple[Dict, Dict]:
         """
@@ -507,6 +551,28 @@ class Optimization:
         def constraint_func(x):
             return 2.8 * sum(x[lower_index_2:upper_index_2+1]) - x[index_1]
         return constraint_func
+    
+    @staticmethod
+    def creat_ineq_constraint_rehydrated_juice_concentrate_min(index_1,lower_index_2,upper_index_2) -> callable:
+        """
+        Creates an inequality constraint function that ensures the amount of water added for rehydration / cooking of grains and pulses is at least 1.3 times the amount of the ingredients,
+        based on typical rehydration levels for grains and pulses.
+        """
+        
+        def constraint_func(x):
+            return x[index_1] - 5 * sum(x[lower_index_2:upper_index_2+1])
+        return constraint_func
+    
+    @staticmethod
+    def creat_ineq_constraint_rehydrated_juice_concentrate_max(index_1,lower_index_2,upper_index_2) -> callable:
+        """
+        Creates an inequality constraint function that ensures the amount of water added for rehydration / cooking of grains and pulses does not exceed 2.8 times the amount of the ingredients,
+        based on typical rehydration levels for grains and pulses.
+        """
+        
+        def constraint_func(x):
+            return 6 * sum(x[lower_index_2:upper_index_2+1]) - x[index_1]
+        return constraint_func
 
     @staticmethod
     def create_equation_string_cooked_grains_and_pulses_min(index_1,lower_index_2,upper_index_2) -> str:
@@ -528,6 +594,28 @@ class Optimization:
         equation = "-x[" + str(index_1) + "]"
         for i in range(lower_index_2,upper_index_2+1):
             equation = equation + " + 2.8 * x[" + str(i) + "]"
+        return equation
+    
+    @staticmethod
+    def create_equation_string_rehydrated_juice_concentrate_min(index_1,lower_index_2,upper_index_2) -> str:
+        """
+        Creates a string representation of the min grains / pulses rehydration inequality constraint for better interpretability and debugging.
+        """
+        
+        equation = "x[" + str(index_1) + "]"
+        for i in range(lower_index_2,upper_index_2+1):
+            equation = equation + " - 5 * x[" + str(i) + "]"
+        return equation
+    
+    @staticmethod
+    def create_equation_string_rehydrated_juice_concentrate_max(index_1,lower_index_2,upper_index_2):
+        """
+        Creates a string representation of the max grains / pulses rehydration inequality constraint for better interpretability and debugging.
+        """
+        
+        equation = "-x[" + str(index_1) + "]"
+        for i in range(lower_index_2,upper_index_2+1):
+            equation = equation + " + 6 * x[" + str(i) + "]"
         return equation
     
     @staticmethod

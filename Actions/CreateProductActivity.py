@@ -4,6 +4,7 @@ import wurst.searching as ws
 from bw2io.utils import activity_hash
 import scipy.stats as stats
 from typing import Tuple
+from collections import defaultdict
 class CreateProductActivity:
 
     def __init__(self):
@@ -29,6 +30,8 @@ class CreateProductActivity:
         self.transport_tkm_domestic_cooled = []
         self.transport_tkm_domestic_uncooled = []
         self.waste_parameters = None
+        self._transport_cache = {}      # transport market activities, looked up once
+        self._reset_term_recorder()
 
     def reset(self):
         """
@@ -48,6 +51,7 @@ class CreateProductActivity:
         self.transport_tkm_domestic_cooled = []
         self.transport_tkm_domestic_uncooled = []
         self.waste_parameters = None
+        self._reset_term_recorder()
 
     @staticmethod
     def round_sig(x, sig=3) -> float:
@@ -167,19 +171,21 @@ class CreateProductActivity:
             for process in additional_processes:
                 self.processing_amounts[process] = self.processing_amounts.get(process, 0) + ingredient["amount"]
 
-    def create(self, idx, product):
+    def create(self, idx, product, scenario="baseline"):
         """
         Creates a product activity in the database based on the provided product information.
         """
+        SCENARIO_SUFFIX = {"baseline": "", "no_company_info": ", no company info", "marginal_suppliers": ", marginal suppliers"}
+        name = f'{product.name}, number {idx}, at retailer{SCENARIO_SUFFIX[scenario]}'
 
         self.product_activity = {
             "classifications": [],
-            "comment": f"This activity includes the manufacturing of the product {product.name} in {product.location_production} considering all ingredients and processing steps, packaging, and its delivery to a supermarket in {product.sales_country}.",
+            "comment": f"This activity includes the manufacturing of the product {product.name} in {product.location_production} considering all ingredients and processing steps, packaging, and its delivery to a supermarket in {product.sales_country}. This activity was created based on ingredient supply chains of the {scenario} scenario.",
             "location": self.sales_country,
             "database": "meat_substitutes_new",
             "code": None,
             "categories": None,
-            "name": f'{product.name}, number {idx}, at retailer',
+            "name": name,
             "reference product": f'{product.name}',
             "unit": "kilogram",
             "exchanges": []
@@ -193,16 +199,18 @@ class CreateProductActivity:
             "type": "production",
             "production volume": None,
             "product": f'{product.name}',
-            "name": f'{product.name}, number {idx}, at retailer',
+            "name": name,
             "unit": "kilogram",
             "location": self.sales_country,
             "database": "meat_substitutes_new"
         }
         self.product_activity["exchanges"].append(production_exchange)
     
-    def add_exchange(self, exchange_activity, parameters):
+    def add_exchange(self, exchange_activity, parameters, group=None, tag=None):
         """
         Adds an exchange to the product activity based on the provided exchange activity and parameters.
+        group / tag label the exchange (ingredient, processing, transport, manufacturing, packaging, delivery) so that it
+        is recorded in self.baseline_exchanges; the term table is checked against these recorded exchanges.
         """
 
         exchange = {
@@ -224,6 +232,12 @@ class CreateProductActivity:
                 "output": (self.product_activity.get("database"), self.product_activity.get("code"))
             }
         self.product_activity["exchanges"].append(exchange)
+        self.baseline_exchanges.append({
+            "group": group, "tag": tag, "key": exchange["input"], "name": exchange["name"],
+            "location": exchange["location"], "amount": exchange["amount"],
+            "uncertainty type": exchange["uncertainty type"], "loc": exchange["loc"], "scale": exchange["scale"],
+            "shape": exchange["shape"], "minimum": exchange["minimum"], "maximum": exchange["maximum"]
+        })
     
     def scale_amount_with_waste_parameters(self, amount) -> dict:
         """
@@ -273,7 +287,7 @@ class CreateProductActivity:
             "maximum": np.nan
         }
 
-        self.add_exchange(packaging_activity, parameters)
+        self.add_exchange(packaging_activity, parameters, group="packaging")
 
     def add_ingredient_exchange(self, ingredient_activity, amount):
         """
@@ -281,7 +295,7 @@ class CreateProductActivity:
         """
 
         input_parameters = self.scale_amount_with_waste_parameters(amount)
-        self.add_exchange(ingredient_activity, input_parameters)
+        self.add_exchange(ingredient_activity, input_parameters, group="ingredient")
 
     def add_processing_exchanges(self):
         """
@@ -291,7 +305,7 @@ class CreateProductActivity:
         for processing_activity in self.processing_activities:
             input_parameters = self.scale_amount_with_waste_parameters(self.processing_amounts[processing_activity["name"]])
 
-            self.add_exchange(processing_activity, input_parameters)
+            self.add_exchange(processing_activity, input_parameters, group="processing")
     
     def add_ingredient_transport_exchanges(self, eidb):
         """
@@ -299,41 +313,23 @@ class CreateProductActivity:
         both cooled and uncooled transport are considered depending on the ingredient.
         """
 
-        if sum(self.transport_tkm_road_uncooled) > 0:
-            transport_activity = list(ws.get_many(eidb, 
-                ws.contains("name","market group for transport, freight, lorry, diesel, unspecified"),
-                ws.equals("location", "GLO")
-            ))[0]
-            transport_parameters = self.calculate_transport_parameters(is_road = True, is_cooled = False)
-            self.add_exchange(transport_activity, transport_parameters)
-        if sum(self.transport_tkm_road_cooled) > 0:
-            transport_activity = list(ws.get_many(eidb, 
-                ws.contains("name","market for transport, freight, lorry with reefer, diesel, cooling, fleet average"),
-                ws.equals("location", "GLO")
-            ))[0]
-            transport_parameters = self.calculate_transport_parameters(is_road = True, is_cooled = True)
-            self.add_exchange(transport_activity, transport_parameters)
-        if sum(self.transport_tkm_maritime_uncooled) > 0:
-            transport_activity = list(ws.get_many(eidb, 
-                ws.contains("name","market for transport, freight, sea, container ship, heavy fuel oil"),
-                ws.equals("location", "GLO")
-            ))[0]
-            transport_parameters = self.calculate_transport_parameters(is_road = False, is_cooled = False)
-            self.add_exchange(transport_activity, transport_parameters)
-        if sum(self.transport_tkm_maritime_cooled) > 0:
-            transport_activity = list(ws.get_many(eidb, 
-                ws.contains("name","market for transport, freight, sea, container ship with reefer, heavy fuel oil, cooling"),
-                ws.equals("location", "GLO")
-            ))[0]
-            transport_parameters = self.calculate_transport_parameters(is_road = False, is_cooled = True)
-            self.add_exchange(transport_activity, transport_parameters)
+        for is_road, is_cooled, tkm_list in [
+            (True, False, self.transport_tkm_road_uncooled),
+            (True, True, self.transport_tkm_road_cooled),
+            (False, False, self.transport_tkm_maritime_uncooled),
+            (False, True, self.transport_tkm_maritime_cooled),
+        ]:
+            if sum(tkm_list) > 0:
+                transport_activity = self.get_transport_activity(eidb, is_road, is_cooled)
+                transport_parameters = self.calculate_transport_parameters(is_road = is_road, is_cooled = is_cooled)
+                self.add_exchange(transport_activity, transport_parameters, group="transport", tag=self.transport_tag(is_road, is_cooled))
     
     def calculate_transport_parameters(self, is_road, is_cooled) -> dict:
         """
         Calculates the transport parameters for either road or maritime transport, considering whether the transport is cooled or uncooled.
         """
         
-        np.random.seed(42)
+        rng = np.random.RandomState(42)   # local generator: same draws as np.random.seed(42), but the global random state is left untouched
 
         #create random numbers based on transport parameters
         if is_road:
@@ -348,7 +344,7 @@ class CreateProductActivity:
                 "minimum": sum(road_list) - sum(domestic_list),
                 "maximum": sum(road_list) + sum(domestic_list)
             }
-            distribution_1 = np.random.triangular(sum(road_list) - sum(domestic_list),sum(road_list),sum(road_list) + sum(domestic_list),size=10000)
+            distribution_1 = rng.triangular(sum(road_list) - sum(domestic_list),sum(road_list),sum(road_list) + sum(domestic_list),size=10000)
         else:
             maritime_list = (self.transport_tkm_maritime_cooled if is_cooled else self.transport_tkm_maritime_uncooled)
             transport_parameters = {
@@ -360,15 +356,15 @@ class CreateProductActivity:
                 "minimum": sum(maritime_list),
                 "maximum": sum(maritime_list) * 1.2
             }
-            distribution_1 = np.random.triangular(sum(maritime_list),sum(maritime_list) * 1.1,sum(maritime_list) * 1.2,size=10000)
+            distribution_1 = rng.triangular(sum(maritime_list),sum(maritime_list) * 1.1,sum(maritime_list) * 1.2,size=10000)
 
         #create random numbers based on waste parameters (to scale reqiured amount of transported input materials)
         if self.waste_parameters["uncertainty type"] == 0: #fixed
             return transport_parameters
         elif self.waste_parameters["uncertainty type"] == 5: #triangular
-            distribution_2 = np.random.triangular(self.waste_parameters["minimum"],self.waste_parameters["loc"],self.waste_parameters["maximum"],size=10000)
+            distribution_2 = rng.triangular(self.waste_parameters["minimum"],self.waste_parameters["loc"],self.waste_parameters["maximum"],size=10000)
         else: #gamma
-            distribution_2 = np.random.gamma(self.waste_parameters["shape"], self.waste_parameters["scale"], size=10000) + self.waste_parameters["loc"]
+            distribution_2 = rng.gamma(self.waste_parameters["shape"], self.waste_parameters["scale"], size=10000) + self.waste_parameters["loc"]
 
         resulting_distribution = distribution_1 * distribution_2
 
@@ -462,7 +458,7 @@ class CreateProductActivity:
                 "minimum": sum([delivery_tkm_sea]),
                 "maximum": sum([delivery_tkm_sea]) * 1.2
             }
-            self.add_exchange(sea_transport_activity,parameters)
+            self.add_exchange(sea_transport_activity,parameters,group="delivery",tag="sea")
 
         if delivery_tkm_road > 0:
             road_transport_activity = list(ws.get_many(eidb, 
@@ -479,7 +475,7 @@ class CreateProductActivity:
                 "minimum": sum([delivery_tkm_road]) - sum([delivery_tkm_domestic]),
                 "maximum": sum([delivery_tkm_road]) + sum([delivery_tkm_domestic])
             }
-            self.add_exchange(road_transport_activity,parameters)
+            self.add_exchange(road_transport_activity,parameters,group="delivery",tag="road")
 
     def specify_manufacturing_technology(self, technology, product_type) -> str:
         """
@@ -538,9 +534,340 @@ class CreateProductActivity:
             self.waste_parameters = {
                 "amount": 1,
                 "uncertainty type": 0,
-                "loc": np.nan,
+                "loc": 1,
                 "scale": np.nan,
                 "shape": np.nan,
                 "minimum": np.nan,
                 "maximum": np.nan
             }
+
+    # ==================================================================================================
+    # Term table: how the exchanges of the product activity scale with the recipe.
+    # It is recorded while the baseline product activity is built and is used later to calculate impacts and
+    # contributions for the sampled recipes without building new activities.
+    # ==================================================================================================
+
+    TRANSPORT_ACTIVITY_NAMES = {
+        (True, False): "market group for transport, freight, lorry, diesel, unspecified",
+        (True, True): "market for transport, freight, lorry with reefer, diesel, cooling, fleet average",
+        (False, False): "market for transport, freight, sea, container ship, heavy fuel oil",
+        (False, True): "market for transport, freight, sea, container ship with reefer, heavy fuel oil, cooling",
+    }
+    TERM_TOLERANCE = 1e-6        # relative tolerance for the exact comparisons (the 3-digit rounding of add_exchange is mirrored)
+    TRANSPORT_TOLERANCE = 0.02   # calibrated transport factor vs. analytic expectation (Monte Carlo noise and rounding)
+
+    def _reset_term_recorder(self):
+        """Clears everything recorded for the term table (called for every new product)."""
+
+        self.baseline_exchanges = []   # every exchange added to the baseline product activity (group, key, amount, uncertainty)
+        self.columns = []              # one entry per ingredient-origin pair (main split and reference split)
+        self.factors = {}
+        self.term_table = None
+        self.column_table = None
+        self.term_check = None
+
+    @staticmethod
+    def transport_tag(is_road, is_cooled) -> str:
+        return f"{'road' if is_road else 'sea'}_{'cooled' if is_cooled else 'uncooled'}"
+
+    @staticmethod
+    def activity_key(activity):
+        """(database, code) of an activity, None if there is no activity."""
+
+        if not activity:
+            return None
+        return (activity.get("database"), activity.get("code"))
+
+    def get_transport_activity(self, eidb, is_road, is_cooled) -> dict:
+        """
+        Returns the transport market activity for road/sea and cooled/uncooled transport (looked up once and cached).
+        """
+
+        key = (is_road, is_cooled)
+        if key not in self._transport_cache:
+            self._transport_cache[key] = list(ws.get_many(eidb,
+                ws.contains("name", self.TRANSPORT_ACTIVITY_NAMES[key]),
+                ws.equals("location", "GLO")
+            ))[0]
+        return self._transport_cache[key]
+
+    def get_cooled_flag(self, ingredient_name):
+        """
+        Same lookup as in the product loop: "no" unless the inventory table lists the ingredient as transported cooled.
+        """
+
+        try:
+            return self.data_inventory.loc[self.data_inventory["ingredient_name"] == ingredient_name, "cooled_transport"].iloc[0]
+        except Exception:
+            return "no"
+
+    def waste_mean(self) -> float:
+        """
+        Mean of the waste factor as it enters the transport amounts in calculate_transport_parameters
+        (fixed waste: no waste is applied to transport; triangular: mean of the triangle; gamma: shape * scale + loc).
+        """
+
+        wp = self.waste_parameters
+        if wp["uncertainty type"] == 0:
+            return 1.0
+        if wp["uncertainty type"] == 5:
+            return (wp["minimum"] + wp["loc"] + wp["maximum"]) / 3.0
+        return wp["shape"] * wp["scale"] + wp["loc"]
+
+    def record_column(self, ingredient, ingredient_activity, processing_activities, in_main=True):
+        """
+        Records one ingredient-origin pair ("column") with everything needed to scale its exchanges with the recipe:
+        the ingredient activity, its pre-processing activities, the cooled flag and the transport tkm per kg.
+        Call directly after ActivityGenerator.run (the origin is ISO2 at that point).
+        in_main=False for the reference split (ingredients that are 0 in the main solution): they are recorded for the
+        sampled recipes only and never enter the baseline product activity.
+        """
+
+        road, sea, domestic = self.calculate_transport_tkms(1.0, ingredient["origin"])
+        self.columns.append({
+            "column": len(self.columns),
+            "name": ingredient["name"],
+            "origin": ingredient["origin"],
+            "in_main": bool(in_main),
+            "amount_baseline": float(ingredient["amount"]) if in_main else 0.0,
+            "amount_split": float(ingredient["amount"]),      # basis for the share of this origin within its ingredient
+            "ingredient_activity": ingredient_activity.get("name") if ingredient_activity else None,
+            "ingredient_location": ingredient_activity.get("location") if ingredient_activity else None,
+            "ingredient_key": self.activity_key(ingredient_activity),
+            "processing": [{"name": p.get("name"), "location": p.get("location"), "key": self.activity_key(p)}
+                           for p in processing_activities],
+            "cooled": self.get_cooled_flag(ingredient["name"]) != "no",
+            "tkm_road_per_kg": float(road),
+            "tkm_sea_per_kg": float(sea),
+            "tkm_domestic_per_kg": float(domestic),
+        })
+
+    def convert_origins_to_iso2(self, split_lists):
+        """
+        Converts the origins of a list of origin splits (e.g. all sampled recipes) from ISO3 to ISO2 in place,
+        with the same mapping table as ActivityGenerator.iso_mapping (built once).
+        """
+
+        iso_map = dict(zip(self.countries_weighted_distances["iso_d3"].iloc[0:225], self.countries_weighted_distances["iso_d2"].iloc[0:225]))
+        for split in split_lists:
+            for entry in split:
+                origin = entry.get("origin")
+                if origin is None or len(origin) == 2:
+                    continue
+                if origin in iso_map:
+                    entry["origin"] = iso_map[origin]
+                else:
+                    raise RuntimeError(f'Origin country code {origin} not found in distance mapping.')
+
+    @staticmethod
+    def sample_column_amounts(samples, column_table):
+        """
+        Amounts of every column (ingredient-origin pair) in every sampled recipe = ingredient quantity x share of the column.
+        samples: product.ingredients_quantified_uncertainty ([[(name, quantity), ...], ...]), column_table: product.impact_columns.
+        Returns (array [n_samples, n_columns], names with a positive quantity in some sample but without any column).
+        """
+
+        if not samples or column_table is None or len(column_table) == 0:
+            return None, []
+        names = list(dict.fromkeys(n for s in samples for n, _ in s))
+        position = {n: i for i, n in enumerate(names)}
+        Q = np.zeros((len(samples), len(names)))
+        for i, s in enumerate(samples):
+            for n, q in s:
+                Q[i, position[n]] += q
+        col_names = list(column_table["name"])
+        col_pos = np.array([position.get(n, -1) for n in col_names])
+        A = np.where(col_pos[None, :] >= 0, Q[:, np.maximum(col_pos, 0)], 0.0) * np.asarray(column_table["share"], dtype=float)[None, :]
+        have = set(col_names)
+        missing = [n for n in names if n not in have and Q[:, position[n]].max() > 0]
+        return A, missing
+
+    def finalize_terms(self, eidb, product):
+        """
+        Builds the term table once all exchanges of the baseline product activity have been added, checks it against the
+        recorded baseline exchanges and stores the results on the product:
+        impact_terms, impact_columns, impact_factors, impact_term_check.
+
+        Term table: every row is "this much of this activity is needed per kg of this ingredient-origin (or per kg of product)".
+        The amount of a term for a recipe is coef x amount of the ingredient-origin (coef only for the constant rows).
+        """
+
+        samples_split = getattr(product, "ingredients_quantified_uncertainty_origin", None)
+        if samples_split:
+            self.convert_origins_to_iso2(samples_split)
+
+        if not self.columns:
+            self.term_table, self.column_table, self.term_check = pd.DataFrame(), pd.DataFrame(), pd.DataFrame()
+            product.impact_terms, product.impact_columns = self.term_table, self.column_table
+            product.impact_factors, product.impact_term_check = {}, self.term_check
+            return
+
+        # share of every origin within its ingredient
+        total, count = defaultdict(float), defaultdict(int)
+        for c in self.columns:
+            total[c["name"]] += c["amount_split"]
+            count[c["name"]] += 1
+        for c in self.columns:
+            c["share"] = c["amount_split"] / total[c["name"]] if total[c["name"]] > 0 else 1.0 / count[c["name"]]
+
+        # distributions of the random factors (the waste parameters are those of the product)
+        wp = self.waste_parameters
+        w = float(wp["amount"])
+        wmean = self.waste_mean()
+        self.factors = {
+            "waste": dict(wp),
+            "road_distance": {"distribution": "triangular", "minimum": "1 - D/R", "mode": 1.0, "maximum": "1 + D/R",
+                              "note": "R = sum(tkm_road_per_kg * amount), D = sum(tkm_domestic_per_kg * amount) of the recipe; road transport = R * road_distance * waste"},
+            "sea_distance": {"distribution": "triangular", "minimum": 1.0, "mode": 1.1, "maximum": 1.2,
+                             "note": "relative to S = sum(tkm_sea_per_kg * amount) of the recipe; sea transport = S * sea_distance * waste"},
+        }
+
+        # transport factor per mode: calibrated on the baseline exchange where there is one (reproduces the database exactly),
+        # analytic mean of the waste distribution otherwise (only possible for modes used by reference ingredients alone)
+        mode = {}
+        for is_road in (True, False):
+            tkm_name = "tkm_road_per_kg" if is_road else "tkm_sea_per_kg"
+            for is_cooled in (False, True):
+                cols_mode = [c for c in self.columns if c["cooled"] == is_cooled]
+                tkm_any = sum(c[tkm_name] for c in cols_mode)
+                if tkm_any <= 0:
+                    continue
+                tkm_base = sum(c[tkm_name] * c["amount_baseline"] for c in cols_mode)
+                tag = self.transport_tag(is_road, is_cooled)
+                recorded = sum(e["amount"] for e in self.baseline_exchanges if e["group"] == "transport" and e["tag"] == tag)
+                analytic = (1.0 if is_road else 1.1) * wmean
+                if tkm_base > 0 and recorded > 0:
+                    coef, source = recorded / tkm_base, "baseline exchange"
+                else:
+                    coef, source = analytic, "analytic"
+                activity = self.get_transport_activity(eidb, is_road, is_cooled)
+                mode[(is_road, is_cooled)] = {"coef": coef, "source": source, "analytic": analytic, "tag": tag,
+                                              "tkm_base": tkm_base, "recorded": recorded,
+                                              "key": self.activity_key(activity), "activity": activity.get("name")}
+
+        terms = []
+        nan = float("nan")
+
+        def add_term(group, c, key, activity, location, coef, factor, per, tag=None, unc=None):
+            row = {"group": group, "tag": tag,
+                   "column": None if c is None else c["column"],
+                   "ingredient": None if c is None else c["name"],
+                   "origin": None if c is None else c["origin"],
+                   "key_db": key[0] if key else None, "key_code": key[1] if key else None,
+                   "activity": activity, "location": location,
+                   "coef": float(coef), "per": per, "factor": factor,
+                   "unc_type": nan, "unc_loc": nan, "unc_scale": nan, "unc_shape": nan, "unc_minimum": nan, "unc_maximum": nan}
+            if unc:
+                row.update({"unc_type": unc["uncertainty type"], "unc_loc": unc["loc"], "unc_scale": unc["scale"],
+                            "unc_shape": unc["shape"], "unc_minimum": unc["minimum"], "unc_maximum": unc["maximum"]})
+            terms.append(row)
+
+        per_column = "kg of ingredient-origin"
+        for c in self.columns:
+            if c["ingredient_key"] is not None:
+                add_term("ingredient", c, c["ingredient_key"], c["ingredient_activity"], c["ingredient_location"], w, "waste", per_column)
+            for p in c["processing"]:
+                add_term("processing", c, p["key"], p["name"], p["location"], w, "waste", per_column)
+            for is_road, tkm in ((True, c["tkm_road_per_kg"]), (False, c["tkm_sea_per_kg"])):
+                if tkm > 0:
+                    m = mode[(is_road, c["cooled"])]
+                    add_term("transport", c, m["key"], m["activity"], "GLO", m["coef"] * tkm,
+                             "waste*road_distance" if is_road else "waste*sea_distance", per_column, tag=m["tag"])
+
+        # constant rows (per kg of product): manufacturing, packaging, delivery - amounts and uncertainty as in the product activity
+        factor_of = {"manufacturing": "waste", "packaging": "none", "delivery": "own"}
+        for e in self.baseline_exchanges:
+            if e["group"] in factor_of or e["group"] is None:
+                add_term(e["group"] or "unlabelled", None, e["key"], e["name"], e["location"], e["amount"],
+                         factor_of.get(e["group"], "unlabelled"), "kg of product", tag=e["tag"], unc=e)
+
+        self.term_table = pd.DataFrame(terms)
+        self.column_table = pd.DataFrame([
+            {**{k: v for k, v in c.items() if k not in ("processing", "ingredient_key")},
+             "key_db": c["ingredient_key"][0] if c["ingredient_key"] else None,
+             "key_code": c["ingredient_key"][1] if c["ingredient_key"] else None,
+             "processing": "; ".join(str(p["name"]) for p in c["processing"])}
+            for c in self.columns
+        ])
+        self.term_check = self.check_terms(product, terms, mode, total)
+
+        product.impact_terms = self.term_table
+        product.impact_columns = self.column_table
+        product.impact_factors = self.factors
+        product.impact_term_check = self.term_check
+
+    def check_terms(self, product, terms, mode, total) -> pd.DataFrame:
+        """
+        Compares the term table, evaluated at the baseline amounts, with the exchanges that were actually added to the baseline
+        product activity (summed per group and activity), and checks the samples. Returns one row per comparison.
+        status OK = consistent; anything else needs a look.
+        """
+
+        rows = []
+
+        def row(group, activity, recorded, from_terms, rel, status):
+            rows.append({"product_id": getattr(product, "id", None), "group": group, "activity": activity,
+                         "recorded": recorded, "from_terms": from_terms, "rel_diff": rel, "status": status})
+
+        recorded, rec_name = defaultdict(float), {}
+        for e in self.baseline_exchanges:
+            k = (e["group"] or "unlabelled", e["key"])
+            recorded[k] += e["amount"]
+            rec_name[k] = e["name"]
+
+        base = {c["column"]: c["amount_baseline"] for c in self.columns}
+        expected, exp_name, processing_raw = defaultdict(float), {}, defaultdict(float)
+        for t in terms:
+            k = (t["group"], (t["key_db"], t["key_code"]))
+            exp_name[k] = t["activity"]
+            if t["column"] is None:
+                expected[k] += t["coef"]
+                continue
+            a = base[t["column"]]
+            if a <= 0:
+                continue                                            # reference columns: no baseline amount
+            if t["group"] == "ingredient":
+                expected[k] += self.round_sig(t["coef"] * a)        # one exchange per column, rounded in add_exchange
+            elif t["group"] == "processing":
+                processing_raw[k] += t["coef"] * a                  # one exchange per process, rounded after summing
+            else:
+                expected[k] += t["coef"] * a
+        for k, v in processing_raw.items():
+            expected[k] += self.round_sig(v)
+
+        for k in sorted(set(recorded) | set(expected), key=str):
+            rec, exp = recorded.get(k), expected.get(k)
+            name = rec_name.get(k) or exp_name.get(k)
+            if k[0] == "unlabelled":
+                row(k[0], name, rec, exp, float("nan"), "UNLABELLED EXCHANGE")
+            elif rec is None:
+                row(k[0], name, rec, exp, float("nan"), "NO EXCHANGE")
+            elif exp is None:
+                row(k[0], name, rec, exp, float("nan"), "NO TERM")
+            else:
+                rel = (exp - rec) / rec if rec else float("nan")
+                ok = abs(exp - rec) <= self.TERM_TOLERANCE * max(abs(rec), 1e-12) + 1e-15
+                row(k[0], name, rec, exp, rel, "OK" if ok else "MISMATCH")
+
+        # calibrated transport factor vs. what the waste distribution implies (detects wrong tkm / wrong cooled flags)
+        for m in mode.values():
+            if m["source"] == "baseline exchange":
+                rel = m["coef"] / m["analytic"] - 1.0
+                row("transport factor", m["activity"], m["coef"], m["analytic"], rel,
+                    "OK" if abs(rel) <= self.TRANSPORT_TOLERANCE else "CHECK")
+            else:
+                row("transport factor", m["activity"], None, m["analytic"], float("nan"),
+                    "ANALYTIC (reference only)" if m["tkm_base"] == 0 else "ANALYTIC (no baseline exchange)")
+
+        # samples: every ingredient with a positive quantity needs a column, shares must sum to 1
+        for name, tot in total.items():
+            share_sum = sum(c["share"] for c in self.columns if c["name"] == name)
+            if abs(share_sum - 1.0) > 1e-9:
+                row("samples", name, None, share_sum, share_sum - 1.0, "SHARES")
+        samples = getattr(product, "ingredients_quantified_uncertainty", None)
+        if samples:
+            _, missing = self.sample_column_amounts(samples, pd.DataFrame(self.columns))
+            for name in missing:
+                row("samples", name, None, None, float("nan"), "NO ORIGIN COLUMN")
+
+        return pd.DataFrame(rows)

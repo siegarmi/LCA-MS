@@ -36,6 +36,11 @@ class Product:
         self.salt: Optional[str] = self.from_dict(data, "salt", index)
         self.nutri_score: Optional[Any] = None
         self.ingredients_quantified: Optional[Any] = None
+        self.ingredients_quantified_uncertainty: Optional[Any] = None
+        self.impact_terms: Optional[Any] = None
+        self.impact_columns: Optional[Any] = None
+        self.impact_factors: Optional[Any] = None
+        self.impact_term_check: Optional[Any] = None
         self.ingredient_amounts_by_origin: List[Any] = []
         self.optimization_success: bool = False
         self.location_production: Optional[Any] = None

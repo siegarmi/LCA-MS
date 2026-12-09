@@ -104,7 +104,7 @@ class Ingredient:
                 sub_ingredient.split_rehydrated_and_protein_ingredients_in_components(rehydrated_and_protein_ingredients)
         elif self.name in rehydrated_and_protein_ingredients:
             self.split()
-    
+     
     def split(self) -> None:
         """
         Split the ingredient into its components based on its name.
@@ -152,7 +152,7 @@ class Ingredient:
         self.ordered = False
 
     @staticmethod
-    def get_final_name(self, name: str) -> str:
+    def get_final_name(name: str) -> str:
         """
         Extract the final name for the ingredient.
         """

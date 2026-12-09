@@ -41,7 +41,7 @@ citrus extract;lemon juice concentrate
 corn vinegar;average vinegar
 lime juice concentrate;lemon juice concentrate
 lime powder;lemon powder
-malt vinegar;average vinegar
+malt vinegar;barley malt vinegar
 rice vinegar;average vinegar
 spirit vinegar;distilled vinegar
 vinegar;distilled vinegar
@@ -53,7 +53,7 @@ dried tomato;tomato powder
 onion seeds;onion powder
 paprika;paprika powder
 sea salt;salt
-spice extract;spice
+spice extract;average spice
 beetroot concentrate;beet juice concentrate
 beets concentrate;beet juice concentrate
 safflower;safflower oil
@@ -107,3 +107,25 @@ aronia powder;lemon powder
 onion puree;bell pepper puree
 bell pepper juice concentrate;carrot concentrate
 spice;average spice
+alpha-cyclodextrin;maltodextrin
+aromatic plants;average spice
+bean protein;faba bean protein isolate
+broth;salt
+food coloring;beet juice concentrate
+fruit and plant concentrates;beet juice concentrate
+galangal root;ginger
+lovage;parsley
+mace;nutmeg
+glycerol;glycerine
+nigella;cumin
+pectin;average fiber
+radish concentrate;carrot concentrate
+seasoning;average spice
+star anise;anis
+sugar beet concentrate;beet juice concentrate
+syrup;corn syrup
+herbs;average herbs
+hibiscus extract;acerola extract
+pomegranate extract;acerola extract
+mushroom extract;yeast extract
+natural flavor;average extract

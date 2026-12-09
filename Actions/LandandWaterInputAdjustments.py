@@ -6,6 +6,7 @@ from constructive_geometries import geomatcher
 import copy
 from bw2io.utils import activity_hash
 from typing import Tuple
+from Actions.uncertainty_utils import scale_exchange, set_exchange_amount
 
 class LandandWaterInputAdjustments:
 
@@ -140,9 +141,13 @@ class LandandWaterInputAdjustments:
                     exc["amount"] = lu_area
                     exc["loc"] = np.log(lu_area)
                 else:
-                    exc["amount"] = lu_area / 20 #20 because usually a life time of 20 years is assumed for perennial crops
+                    exc["amount"] = lu_area / 20 #20 because a life time of 20 years is assumed for perennial crops
                     exc["loc"] = np.log(lu_area / 20)
+                exc["uncertainty type"] = 2 #change to lognormal distribution
                 exc["scale"] = 0.003225 # based on pedigree: reliability = 3, completeness = 2, temporal correlation = 1, geographical correlation = 1, further technological correlation = 2
+                exc["minimum"] = np.nan #remove former values in case a different distribution was used in the original dataset
+                exc["maximum"] = np.nan #remove former values in case a different distribution was used in the original dataset
+                exc["shape"] = np.nan #remove former values in case a different distribution was used in the original dataset
             if "Water" in exc.get("name", "") and "biosphere" == exc.get("type", ""):
                 act.get("exchanges").remove(exc) #remove existing water emissions (new ones with the correct values are created below)
         occupation_exchange_counter = 0
@@ -162,9 +167,13 @@ class LandandWaterInputAdjustments:
                 else:
                     exc["amount"] = lu_area
                     exc["loc"] = np.log(lu_area)
+                exc["uncertainty type"] = 2 #change to lognormal distribution
                 exc["scale"] = 0.003225 # based on pedigree: reliability = 3, completeness = 2, temporal correlation = 1, geographical correlation = 1, further technological correlation = 2
+                exc["minimum"] = np.nan #remove former values in case a triangular or uniform distribution was used in the original dataset
+                exc["maximum"] = np.nan #remove former values in case a triangular or uniform distribution was used in the original dataset
+                exc["shape"] = np.nan #remove former values in case a different distribution was used in the original dataset
                 occupation_exchange_counter += 1
-            elif "Occupation" in exc.get("name", "") and occupation_exchange_counter > 0: #if there are multiple occupation exchanges in existing activity, only one is considered
+            elif "Occupation" in exc.get("name", "") and occupation_exchange_counter > 0: #if there are multiple occupation exchanges in existing activity, only one is considered --> multiple could be present from previous regionalization step; not aware of multiple occupation exchanges in original datasets
                 print("Additional occupation exchange removed")
                 act.get("exchanges").remove(exc)
             
@@ -672,37 +681,30 @@ class LandandWaterInputAdjustments:
                             ws.equals("location", exc.get("location"))
                         ))[0]
                         exc["input"] = (technosphere_act.get("database"), technosphere_act.get("code"))
-                        exc["amount"] = exc["amount"] / VEG_div_NPP[land_use_type] * LU_carbon_stock[land_use_type] / net_primary_production #changing the ratio of vegetation biomass to net primary production from AU to new location to adapt values for biomass burning
-                        exc["loc"] = exc["loc"] / VEG_div_NPP[land_use_type] * LU_carbon_stock[land_use_type] / net_primary_production
+                        factor = 1 / VEG_div_NPP[land_use_type] * LU_carbon_stock[land_use_type] / net_primary_production #changing the ratio of vegetation biomass to net primary production from AU to new location to adapt values for biomass burning
+                        scale_exchange(exc, factor)
                 for exc in ws.biosphere(new_transforming_act):
                     if exc["name"] == "Occupation, construction site":
-                        exc["amount"] = 10000 / (net_primary_production * 1000) / 52 # 10000 m2 / ha / (net primary production in ton C / ha / yr * 1000 kg / ton) / 52 weeks per year to get the occupation in m2 * week
-                        exc["loc"] = 10000 / (net_primary_production * 1000) / 52
+                        set_exchange_amount(exc, 10000 / (net_primary_production * 1000) / 52) # 10000 m2 / ha / (net primary production in ton C / ha / yr * 1000 kg / ton) / 52 weeks per year to get the occupation in m2 * week
                     elif "Transformation" in exc["name"]:
-                        exc["amount"] = 10000 / (net_primary_production * 1000) # 10000 m2 / ha / (net primary production in ton C / ha / yr * 1000 kg / ton)
-                        exc["loc"] = 10000 / (net_primary_production * 1000)
+                        set_exchange_amount(exc, 10000 / (net_primary_production * 1000)) # 10000 m2 / ha / (net primary production in ton C / ha / yr * 1000 kg / ton)
                     elif exc["name"] == "Carbon, organic, decrease in soil or biomass stock":
-                        exc["amount"] = (LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production # change in carbon stock / net primary production in ton C / ha / yr to get the amount in kg C per reference unit
-                        exc["loc"] = (LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production
+                        set_exchange_amount(exc, (LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production) # change in carbon stock / net primary production in ton C / ha / yr to get the amount in kg C per reference unit
                     elif exc["name"] == "Carbon, organic, increase in soil or biomass stock":
-                        exc["amount"] = -(LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production # change in carbon stock / net primary production in ton C / ha / yr to get the amount in kg C per reference unit
-                        exc["loc"] = -(LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production    #- sign because it is an increase in carbon stock
+                        set_exchange_amount(exc, -(LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production) # change in carbon stock / net primary production in ton C / ha / yr to get the amount in kg C per reference unit; - sign because it is an increase in carbon stock
                     elif exc["name"] == "Carbon dioxide, from soil or biomass stock":
                         if land_use_type == "primary forest" or land_use_type == "secondary forest":
                             carbon_share_burned = 0.035 #share of carbon that is burned from biomass (wihtout DOM in ecoinvent v3.11)
                         else:
                             carbon_share_burned = 0
-                        exc["amount"] = (LU_carbon_stock[land_use_type] - carbon_stock_new_LU) * 44/12 / net_primary_production * (1-carbon_share_burned) # change in carbon stock * molar mass CO2 / molar mass C / net primary production in ton C / ha / yr to get the amount in kg CO2 per reference unit; 1-carbon_share_burned accounts for the share of carbon that is emitted in other forms than CO2 from biomass burning
-                        exc["loc"] = (LU_carbon_stock[land_use_type] - carbon_stock_new_LU) * 44/12 / net_primary_production * (1-carbon_share_burned)
+                        set_exchange_amount(exc,(LU_carbon_stock[land_use_type] - carbon_stock_new_LU) * 44/12 / net_primary_production * (1-carbon_share_burned)) # change in carbon stock * molar mass CO2 / molar mass C / net primary production in ton C / ha / yr to get the amount in kg CO2 per reference unit; 1-carbon_share_burned accounts for the share of carbon that is emitted in other forms than CO2 from biomass burning
                     elif exc["name"] == "Carbon dioxide, to soil or biomass stock":
-                        exc["amount"] = -(LU_carbon_stock[land_use_type] - carbon_stock_new_LU) * 44/12 / net_primary_production # change in carbon stock * molar mass CO2 / molar mass C / net primary production in ton C / ha / yr to get the amount in kg CO2 per reference unit; 1-carbon_share_burned accounts for the share of carbon that is emitted in other forms than CO2 from biomass burning
-                        exc["loc"] = -(LU_carbon_stock[land_use_type] - carbon_stock_new_LU) * 44/12 / net_primary_production    # - sign because it is a decrease in carbon emissions
+                        set_exchange_amount(exc,-(LU_carbon_stock[land_use_type] - carbon_stock_new_LU) * 44/12 / net_primary_production) # change in carbon stock * molar mass CO2 / molar mass C / net primary production in ton C / ha / yr to get the amount in kg CO2 per reference unit; 1-carbon_share_burned accounts for the share of carbon that is emitted in other forms than CO2 from biomass burning; - sign because it is a decrease in carbon emissions
                     elif "Energy, gross calorific value" in exc["name"]:
-                        exc["amount"] = (LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production * 40 # 40 MJ / kg C to get energy released from biomass
-                        exc["loc"] = (LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production * 40
+                        set_exchange_amount(exc,(LU_carbon_stock[land_use_type] - carbon_stock_new_LU) / net_primary_production * 40) # 40 MJ / kg C to get energy released from biomass
                     else:
-                        exc["amount"] = exc["amount"] / VEG_div_NPP[land_use_type] * LU_carbon_stock[land_use_type] / net_primary_production #changing the ratio of vegetation biomass to net primary production from AU to new location to adapt values for biomass burning
-                        exc["loc"] = exc["loc"] / VEG_div_NPP[land_use_type] * LU_carbon_stock[land_use_type] / net_primary_production
+                        factor = 1 / VEG_div_NPP[land_use_type] * LU_carbon_stock[land_use_type] / net_primary_production #changing the ratio of vegetation biomass to net primary production from AU to new location to adapt values for biomass burning
+                        scale_exchange(exc, factor)
 
                 land_transforming_acts[land_use_type] = new_transforming_act
 

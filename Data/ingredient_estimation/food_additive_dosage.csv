@@ -1,6 +1,6 @@
 ﻿name;type;min_dosage_percent;max_dosage_percent;comments
 acerola juice;foods;0.05;5;
-acerola extract;foods;0.05;5;
+acerola extract;extracts;0.02;2;
 acetic acid;organic acids;0.01;1;
 agar;stabilizers & thickeners;0.05;5;
 alginate;stabilizers & thickeners;0.05;5;
@@ -11,7 +11,7 @@ annatto bixin;others;0.0001;0.01;
 anthocyanin;others;0.0001;0.01;
 antioxidant;others;0.001;0.1;
 apple juice concentrate;foods;0.05;5;
-apple extract;foods;0.05;5;
+apple extract;extracts;0.02;2;
 arabic gum;stabilizers & thickeners;0.05;5;
 aroma;others;0.02;2;
 aronia powder;foods;0.05;5;
@@ -42,7 +42,7 @@ carrot concentrate;foods;0.05;5;
 cauliflower juice concentrate;foods;0.05;5;
 celery powder;foods;0.05;5;
 cellulose;stabilizers & thickeners;0.05;5;
-chokeberry extract;foods;0.05;5;
+chokeberry extract;extracts;0.02;2;
 coconut extract;foods;0.05;5;
 dicalcium phosphate;inorganic salts;0.005;0.5;
 diphosphate;inorganic salts;0.005;0.5;Group of additives
@@ -75,7 +75,7 @@ lycopene;others;0.0001;0.01;
 malic acid;organic acids;0.01;1;
 methylcellulose;stabilizers & thickeners;0.05;5;
 monosodium glutamate;inorganic salts;0.005;0.5;
-mushroom extract;foods;0.05;5;
+mushroom extract;extracts;0.02;2;
 natural flavor;others;0.05;5;
 niacin;vitamins / fortification;0.0001;0.01;
 onion concentrate;foods;0.05;5;
@@ -83,7 +83,7 @@ orange juice concentrate;foods;0.05;5;
 peach juice concentrate;foods;0.05;5;
 pectin;stabilizers & thickeners;0.05;5;
 polyphosphate;inorganic salts;0.005;0.5;
-pomegranate extract;foods;0.05;5;
+pomegranate extract;extracts;0.02;2;
 potassium acetate;inorganic salts;0.005;0.5;
 potassium alginate;stabilizers & thickeners;0.05;5;
 potassium chloride;inorganic salts;0.005;0.5;
@@ -101,6 +101,7 @@ smoke;others;0.0001;0.01;
 sodium acetate;inorganic salts;0.005;0.5;
 sodium alginate;stabilizers & thickeners;0.05;5;
 sodium ascorbate;organic acid salts;0.001;0.1;
+natriumascorbate;organic acid salts;0.001;0.1;
 sodium bicarbonate;inorganic acids and bases;0.001;0.1;
 sodium carboxyl;inorganic acids and bases;0.001;0.1;
 sodium citrate;inorganic salts;0.005;0.5;
@@ -114,7 +115,7 @@ sorbic acid;organic acids;0.001;0.1;
 spice;foods;0.05;5;
 sucrose ester;others;0.005;0.5;
 tara gum;stabilizers & thickeners;0.05;5;
-tea extract;foods;0.05;5;
+tea extract;extracts;0.02;2;
 tetrasodium diphosphate;inorganic salts;0.005;0.5;
 thiamin;vitamins / fortification;0.0001;0.01;
 thickener;stabilizers & thickeners;0.05;5;
@@ -124,7 +125,7 @@ tricalcium citrate;inorganic salts;0.005;0.5;
 triphosphate;inorganic acids and bases;0.001;0.1;Group of additives
 vitamin b12;vitamins / fortification;0.00000025;0.000025;25 micrograms per item (100g assumed)
 xanthan gum;stabilizers & thickeners;0.05;5;
-yeast extract;foods;0.05;5;
+yeast extract;foods;0.05;5;can be dosed higher
 zinc;vitamins / fortification;0.0001;0.01;
 zinc oxide;vitamins / fortification;0.0001;0.01;
 oregano oil;others;0.000037;0.0037;37 ppm max average use level (https://www.femaflavor.org/sites/default/files/3.%20GRAS%20Substances%282001-3124%29_0.pdf)
@@ -170,3 +171,24 @@ food coloring;foods;0.05;5;
 aromatic plants;foods;0.05;5;
 harissa;foods;0.05;5;
 colorants;foods;0.05;5;
+phenol;organic acid;0.001;0.1;
+spice;foods;0.02;2;Regulation (EU) 1169/2011, Annex VII: herbs and spices can be used as terms, if they are below 2%
+herbs;foods;0.02;2;Regulation (EU) 1169/2011, Annex VII: herbs and spices can be used as terms, if they are below 2%
+cocoa extract;extracts;0.02;2;
+sea buckthorn oil;foods;0.05;5;
+hydrochloric acid;inorganic acids and bases;0.001;0.1;
+calcium disodium edta;others;0.00001;0.001;
+distilled vinegar;foods;0.05;5;
+apple vinegar;foods;0.05;5;
+balsamic vinegar;foods;0.05;5;
+barley malt vinegar;foods;0.05;5;
+brandy vinegar;foods;0.05;5;
+wine vinegar;foods;0.05;5;
+average vinegar;foods;0.05;5;
+alcohol vinegar;foods;0.05;5;
+corn vinegar;foods;0.05;5;
+malt vinegar;foods;0.05;5;
+rice vinegar;foods;0.05;5;
+spirit vinegar;foods;0.05;5;
+vinegar;foods;0.05;5;
+white wine vinegar;foods;0.05;5;

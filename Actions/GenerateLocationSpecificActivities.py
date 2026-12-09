@@ -29,6 +29,7 @@ class GenerateLocationSpecificActivities:
         self.ValueChainCreator = CreateValueChains()
         self.ProductActivityCreator = CreateProductActivity()
         self.AdjustLandandWaterInputs = LandandWaterInputAdjustments(self)
+        self.set_supplier_mode(average_or_marginal)
 
     def run(self, eidb, afdb, msdb, bio, ingredient, production_country) -> Tuple[dict, List[dict]]:
         """
@@ -57,6 +58,15 @@ class GenerateLocationSpecificActivities:
         ingredient_activity = self.get_activity(eidb, afdb, msdb, bio, ingredient_activity_name, ingredient["origin"])
         return ingredient_activity, processing_activites
     
+    def set_supplier_mode(self, average_or_marginal):
+        self.FABIO_average_marginal = average_or_marginal
+        self.tag = "average" if average_or_marginal == "a" else "marginal"
+
+    def _scenario_ok(self, act):
+        # untagged activities (originals, and created ones that don't depend on the supplier mode) are shared;
+        # tagged ones are only visible to the scenario that created them
+        return act.get("supplier_scenario") in (None, self.tag)
+
     def iso_mapping(self,ingredient):
         """
         Map 3-letter ISO country codes to 2-letter ISO country codes using the provided mapping table.
@@ -132,7 +142,10 @@ class GenerateLocationSpecificActivities:
 
        
         if "market mix" in name and "(NPK" not in name:
-            name_new = name.replace("market mix, at regional storage", "")
+            if name == "Molasses, market mix, at regional storage":
+                name_new = "Sugar beet molasses, "
+            else:
+                name_new = name.replace("proxy market mix", "market mix").replace("market mix, at regional storage", "")
 
             location_specific_activity = list(ws.get_many(eidb + afdb + msdb, 
                     ws.either(
@@ -141,7 +154,8 @@ class GenerateLocationSpecificActivities:
                         ws.equals("name", f"{name_new}at plant"),
                         ws.equals("name", f"{name_new}at farm")
                     ),
-                    ws.equals("location", location)
+                    ws.equals("location", location),
+                    self._scenario_ok
                 ))
             location_specific_activity_present = bool(location_specific_activity)
 
@@ -158,13 +172,15 @@ class GenerateLocationSpecificActivities:
                     ws.equals("name", f"market for{split_name[1]}"),
                     ws.equals("name", f"market group for{split_name[1]}")
                 ),
-                ws.equals("location", location)
+                ws.equals("location", location),
+                self._scenario_ok
             ))
             location_specific_activity_present = bool(location_specific_activity)
         else:
             location_specific_activity = list(ws.get_many(eidb + afdb + msdb, 
                 ws.equals("name",name),
-                ws.equals("location",location)
+                ws.equals("location",location),
+                self._scenario_ok
             ))
             location_specific_activity_present = bool(location_specific_activity)
 
@@ -175,7 +191,10 @@ class GenerateLocationSpecificActivities:
             return location_specific_activity[0]
         else:
             if "market mix" in name and "(NPK" not in name:
-                name_new = name.replace("market mix, at regional storage", "")
+                if name == "Molasses, market mix, at regional storage":
+                    name_new = "Sugar beet molasses, "
+                else:
+                    name_new = name.replace("proxy market mix", "market mix").replace("market mix, at regional storage", "")
 
                 activities = list(ws.get_many(eidb + afdb + msdb, 
                     ws.either(
@@ -267,7 +286,16 @@ class GenerateLocationSpecificActivities:
                         #print(f'Closest available location for {closest_activity.get("name")} is {closest_activity.get("location")}. Creating new activity for {location} based on that.')
                         self.track_changes.append((f'Closest available location for {closest_activity.get("name")} is {closest_activity.get("location")}. Created new activity for {location} based on that.', "Using closest location"))
                         created_activity = self.create_activity(closest_activity, location, eidb, afdb, msdb, bio)
-                        if check_if_act_is_agri(created_activity) > 0 and (created_activity.get("name"),location,"created activity from closest location") not in self.agri_activities and "grass" not in created_activity.get("name") and "irrigation" not in created_activity.get("name"):
+                        if (check_if_act_is_agri(created_activity) > 0 and
+                            (created_activity.get("name"),location,"created activity from closest location") not in self.agri_activities and
+                            "grass" not in created_activity.get("name").lower() and
+                            "irrigation" not in created_activity.get("name").lower() and
+                            "calves" not in created_activity.get("name").lower() and
+                            "dairy cows" not in created_activity.get("name").lower() and
+                            "consumption egg" not in created_activity.get("name").lower() and
+                            "heifers" not in created_activity.get("name").lower() and
+                            "laying hen" not in created_activity.get("name").lower() and
+                            "milk" not in created_activity.get("name").lower()):
                             self.agri_activities.append((created_activity.get("name"),location,"created activity from closest location"))
                             self.AdjustLandandWaterInputs.run(eidb, afdb, msdb, bio, created_activity)
                         return created_activity
@@ -344,7 +372,7 @@ class GenerateLocationSpecificActivities:
                 exc["database"] = new_input_activity.get("database")
                 exc["input"] = (new_input_activity.get("database"), new_input_activity.get("code"))
             else:
-                RuntimeError(f"Could not find suitable activity for {exc_name} in {location} while creating new activity for {new_activity['name']}.")
+                raise RuntimeError(f"Could not find suitable activity for {exc_name} in {location} while creating new activity for {new_activity['name']}.")
         return new_activity
 
     def find_closest_available_activity(self, activities, location) -> dict:
@@ -392,6 +420,7 @@ class GenerateLocationSpecificActivities:
 
         for exc in ws.production(new_activity):
             exc["location"] = location
+        depends = False
         for exc in ws.technosphere(new_activity):
             exc_name = exc.get("name")
             if "market mix, at regional storage" in exc_name and any(oilcrop in exc_name for oilcrop in self.oilcrops) and "flour" not in new_activity["name"]:
@@ -405,7 +434,10 @@ class GenerateLocationSpecificActivities:
             else:
                 #print("Exc_name: " + exc_name)
                 new_input_activity = self.get_activity(eidb, afdb, msdb, bio, exc_name, location)
+            
             if new_input_activity:
+                if new_input_activity.get("supplier_scenario"):
+                    depends = True
                 exc["location"] = new_input_activity.get("location")
                 exc["database"] = new_input_activity.get("database")
                 exc["input"] = (new_input_activity.get("database"), new_input_activity.get("code"))
@@ -417,8 +449,12 @@ class GenerateLocationSpecificActivities:
                     exc["minimum"] = 0
                     exc["maximum"] = exc.get("maximum") / distance_previous_country * distance
             else:
-                RuntimeError(f"Could not find suitable activity for {exc_name} in {location} while creating new activity for {new_activity['name']}.")
-        new_activity["code"] = activity_hash(new_activity)
+                raise RuntimeError(f"Could not find suitable activity for {exc_name} in {location} while creating new activity for {new_activity['name']}.")
+        if depends:
+            new_activity["supplier_scenario"] = self.tag
+            new_activity["code"] = activity_hash(new_activity) + ("" if self.tag == "average" else f"_{self.tag}")
+        else:
+            new_activity["code"] = activity_hash(new_activity)
         
         return new_activity
     
@@ -440,7 +476,8 @@ class GenerateLocationSpecificActivities:
         location_specific_activity = list(ws.get_many(eidb + afdb + msdb, 
             ws.contains("name",f'{lca_name}, market mix'),
             ws.equals("location", location),
-            ws.contains("comment", "New market activity created for the supply of oil crops")
+            ws.contains("comment", "New market activity created for the supply of oil crops"),
+            self._scenario_ok
         ))
         location_specific_activity_present = bool(location_specific_activity)
 
@@ -472,11 +509,12 @@ class GenerateLocationSpecificActivities:
             "name": f'{lca_name}, market mix',
             "reference product": f'{lca_name}',
             "unit": "kilogram",
-            "exchanges": []
+            "exchanges": [],
+            "supplier_scenario": self.tag
         }
 
         msdb.append(market_activity)
-        market_activity["code"] = activity_hash(market_activity)
+        market_activity["code"] = activity_hash(market_activity) + ("" if self.tag == "average" else f"_{self.tag}")
 
         location_iso3 = self.iso_mapping_reverse(market_activity)
 

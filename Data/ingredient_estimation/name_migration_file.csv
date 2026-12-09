@@ -131,7 +131,7 @@ apple cider vinegar,apple vinegar
 apple concentrate,apple juice concentrate
 apple extract,apple juice concentrate
 Apple Fiber,apple fiber
-Apple Juice,apple juice concentrate
+Apple Juice,rehydrated apple juice concentrate
 apple juice concentrate,apple juice concentrate
 apple puree,apple puree
 Apple puree Powdered,apple juice concentrate
@@ -978,13 +978,13 @@ lemon extract,lemon powder
 Lemon Extract Flavor,lemon powder
 lemon fiber,citrus fiber
 lemon fibers,citrus fiber
-lemon juice,lemon juice concentrate
+lemon juice,rehydrated lemon juice concentrate
 Lemon Juice Concentrate,lemon juice concentrate
 lemon juice concentrate.,lemon juice concentrate
-Lemon Juice from Concentrate ,lemon juice concentrate
-lemon juice from lemon juice concentrate,lemon juice concentrate
+Lemon Juice from Concentrate ,rehydrated lemon juice concentrate
+lemon juice from lemon juice concentrate,rehydrated lemon juice concentrate
 lemon juice powder,lemon powder
-lemon juice.,lemon juice concentrate
+lemon juice.,rehydrated lemon juice concentrate
 Lemon Peel,lemon powder
 lemon peel],lemon powder
 lemon powder.,lemon powder
@@ -1475,7 +1475,7 @@ seaweed,seaweed
 seaweed extract,seaweed
 Seitan,seitan
 selected ferments,ferments
-semi-dried tomatoes,tomato
+semi-dried tomatoes,tomato paste
 SESAME,sesame
 sesame paste,sesame paste
 Sesame Seeded Bun ,sesame bun
@@ -2069,3 +2069,4 @@ isolated soy protein,soy protein isolate
 beetroot juice powder,beetroot concentrate
 caramelized carrot concentrate and carrot,carrot concentrate
 coloring (iron oxide),iron oxide
+raw chickpeas,chickpea

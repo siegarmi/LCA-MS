@@ -1,6 +1,8 @@
 import pandas as pd
 import numpy as np
 from scipy.io import mmread
+from collections import OrderedDict
+import warnings
 
 class CreateValueChains:
 
@@ -32,6 +34,8 @@ class CreateValueChains:
 
         self.get_production_location_and_ingredient_origin_specifications(product)
         self.calculate_ingredient_amounts_by_origin(product, use_producer_information, average_or_marginal, missing_ingredients_FABIO)
+        self.calculate_reference_origin_split(product, use_producer_information, average_or_marginal)
+        self.split_product_samples(product, main_attr="ingredient_amounts_by_origin", samples_attr="ingredients_quantified_uncertainty", out_attr="ingredients_quantified_uncertainty_origin")
 
     @staticmethod
     def round_sig(x, sig=3) -> float:
@@ -89,43 +93,83 @@ class CreateValueChains:
         for ingredient in product.ingredients_quantified:
             if ingredient[1] == 0:
                 continue
-            if ingredient[0].lower() not in self.ingredient_origin_data["name"].str.lower().values:
-                missing_ingredients_FABIO.append(ingredient[0])
-                product.ingredient_amounts_by_origin.append({
-                    "name": ingredient[0],
-                    "origin": product.location_production,
-                    "amount": self.round_sig(ingredient[1]),
-                    "specific_coverage": False
-                })
-            else:
-                ingredient_origin_row = self.ingredient_origin_data.loc[self.ingredient_origin_data["name"].str.lower() == ingredient[0].lower()].squeeze()
-                if pd.notna(ingredient_origin_row["specified_product_origin"]):
+            self.split_ingredient(ingredient, product, use_producer_information, average_or_marginal, missing_ingredients_FABIO)
+
+    def split_ingredient(self, ingredient, product, use_producer_information, average_or_marginal, missing_ingredients_FABIO):
+        """
+        Split one ingredient (name, amount) by origin and append the result to product.ingredient_amounts_by_origin.
+        """
+
+        if ingredient[0].lower() not in self.ingredient_origin_data["name"].str.lower().values:
+            missing_ingredients_FABIO.append(ingredient[0])
+            product.ingredient_amounts_by_origin.append({
+                "name": ingredient[0],
+                "origin": product.location_production,
+                "amount": self.round_sig(ingredient[1]),
+                "specific_coverage": False
+            })
+        else:
+            ingredient_origin_row = self.ingredient_origin_data.loc[self.ingredient_origin_data["name"].str.lower() == ingredient[0].lower()].squeeze()
+            if pd.notna(ingredient_origin_row["specified_product_origin"]):
+                if average_or_marginal == "a":
                     self.split_production(ingredient,product,ingredient_origin_row["specified_product_origin"])
-                elif ingredient_origin_row["covered_by_FABIO"] == "Yes":
-                    if use_producer_information == "y":
-                        if "soy" in ingredient[0].lower() and product.origin_soy_ingredients:
-                            self.split_production_equally(ingredient,product,average_or_marginal,product.origin_soy_ingredients,ingredient_origin_row)
-                        elif "pea" in ingredient[0].lower() and "peanut" not in ingredient[0].lower() and "peach" not in ingredient[0].lower() and product.origin_pea_ingredients:
-                            self.split_production_equally(ingredient,product,average_or_marginal,product.origin_pea_ingredients,ingredient_origin_row)
-                        elif "wheat" in ingredient[0].lower() and product.origin_wheat_ingredients:
-                            self.split_production_equally(ingredient,product,average_or_marginal,product.origin_wheat_ingredients,ingredient_origin_row)
-                        elif product.origin_other_ingredients:
-                            self.split_production_equally(ingredient,product,average_or_marginal,product.origin_other_ingredients,ingredient_origin_row)
-                        elif average_or_marginal == "a":
-                            self.get_average_market(ingredient,product,ingredient_origin_row,ingredient[1])
-                        else:
-                            self.get_marginal_supplier(ingredient,product,ingredient_origin_row,ingredient[1])
+                else:
+                    self.get_main_supplier(ingredient,product,ingredient_origin_row["specified_product_origin"])
+            elif ingredient_origin_row["covered_by_FABIO"] == "Yes":
+                if use_producer_information == "y":
+                    if "soy" in ingredient[0].lower() and product.origin_soy_ingredients:
+                        self.split_production_equally(ingredient,product,average_or_marginal,product.origin_soy_ingredients,ingredient_origin_row)
+                    elif "pea" in ingredient[0].lower() and "peanut" not in ingredient[0].lower() and "peach" not in ingredient[0].lower() and product.origin_pea_ingredients:
+                        self.split_production_equally(ingredient,product,average_or_marginal,product.origin_pea_ingredients,ingredient_origin_row)
+                    elif "wheat" in ingredient[0].lower() and product.origin_wheat_ingredients:
+                        self.split_production_equally(ingredient,product,average_or_marginal,product.origin_wheat_ingredients,ingredient_origin_row)
+                    elif product.origin_other_ingredients:
+                        self.split_production_equally(ingredient,product,average_or_marginal,product.origin_other_ingredients,ingredient_origin_row)
                     elif average_or_marginal == "a":
                         self.get_average_market(ingredient,product,ingredient_origin_row,ingredient[1])
                     else:
                         self.get_marginal_supplier(ingredient,product,ingredient_origin_row,ingredient[1])
+                elif average_or_marginal == "a":
+                    self.get_average_market(ingredient,product,ingredient_origin_row,ingredient[1])
                 else:
-                    product.ingredient_amounts_by_origin.append({
-                        "name": ingredient[0],
-                        "origin": product.location_production,
-                        "amount": self.round_sig(ingredient[1]),
-                        "specific_coverage": True if ingredient_origin_row["specifically_covered"] == "yes" else False
-                    })
+                    self.get_marginal_supplier(ingredient,product,ingredient_origin_row,ingredient[1])
+            else:
+                product.ingredient_amounts_by_origin.append({
+                    "name": ingredient[0],
+                    "origin": product.location_production,
+                    "amount": self.round_sig(ingredient[1]),
+                    "specific_coverage": True if ingredient_origin_row["specifically_covered"] == "yes" else False
+                })
+
+    def calculate_reference_origin_split(self, product, use_producer_information, average_or_marginal, reference_amount=1.0):
+        """
+        Origin split for ingredients that are 0 in the main solution (and therefore skipped there) but > 0 in some samples.
+        The origin logic only produces relative shares (specified shares, equal split, average market shares or marginal supplier),
+        so any positive reference amount gives the same split. The result is stored in
+        product.ingredient_amounts_by_origin_reference and is NOT part of the main solution.
+        """
+
+        main = product.ingredient_amounts_by_origin
+        samples = getattr(product, "ingredients_quantified_uncertainty", None)
+        product.ingredient_amounts_by_origin_reference = []
+        if not samples:
+            return
+        present = {e["name"] for e in main}
+        needed = []
+        for sample in samples:
+            for name, qty in sample:
+                if qty > 0 and name not in present and name not in needed:
+                    needed.append(name)
+        if not needed:
+            return
+
+        product.ingredient_amounts_by_origin = []          # temporary list, main solution is restored below
+        try:
+            for name in needed:
+                self.split_ingredient((name, reference_amount), product, use_producer_information, average_or_marginal, [])
+            product.ingredient_amounts_by_origin_reference = product.ingredient_amounts_by_origin
+        finally:
+            product.ingredient_amounts_by_origin = main
 
     def split_production(self, ingredient, product, ingredient_origin):
         """
@@ -156,6 +200,37 @@ class CreateValueChains:
                         "amount": self.round_sig(amount_per_country),
                         "specific_coverage": True
                     })
+                
+    def get_main_supplier(self, ingredient, product, ingredient_origin):
+        """
+        If multiple specific origins are provided for an ingredient, the ingredient amount is assigned to the origin with the highest share.
+        If shares are not provided, the first origin in the list is used.
+        """
+
+        countries_of_origin = ingredient_origin.split(",")
+        if "(" in countries_of_origin[0]:
+            max_share = 0
+            main_supplier = None
+            for country in countries_of_origin:
+                country_split = country.split(" (")
+                country_name = country_split[0]
+                amount = float(country_split[1].replace(")", ""))
+                if amount > max_share:
+                    max_share = amount
+                    main_supplier = country_name.strip()
+            product.ingredient_amounts_by_origin.append({
+                "name": ingredient[0],
+                "origin": main_supplier,
+                "amount": self.round_sig(ingredient[1]),
+                "specific_coverage": True
+            })
+        else:
+            product.ingredient_amounts_by_origin.append({
+                "name": ingredient[0],
+                "origin": countries_of_origin[0].strip(),
+                "amount": self.round_sig(ingredient[1]),
+                "specific_coverage": True
+            })
     
     def split_production_equally(self, ingredient, product, average_or_marginal, ingredient_origin, ingredient_origin_row):
         """
@@ -584,3 +659,70 @@ class CreateValueChains:
         else:
             df_avg = contributions_list.copy()
         return df_avg
+    
+    #-------------------------------
+    """
+    Split the sampled recipes by supplying country, using the same origin shares as the main solution.
+
+    main_split : list of dicts of the main (baseline) solution, e.g.
+                {'name': 'soy protein concentrate', 'origin': 'UKR', 'amount': 0.0281, 'specific_coverage': True}
+    samples    : product.ingredients_quantified_uncertainty = [[(name, quantity), ...], ...]
+
+    For every ingredient the origin shares are taken from the main solution
+    (share = amount of that origin / total amount of that ingredient in main_split)
+    and applied to the quantity of that ingredient in each sample. All other keys of the
+    dicts (e.g. 'specific_coverage') are copied unchanged. The split of every sample
+    therefore sums to the sample's quantity for each ingredient.
+    """
+    @staticmethod
+    def origin_shares(main_split):
+        """{ingredient name: [(entry dict, share), ...]} with shares summing to 1 per ingredient."""
+        groups = OrderedDict()
+        for e in main_split:
+            groups.setdefault(e["name"], []).append(e)
+        shares = {}
+        for name, entries in groups.items():
+            total = sum(float(e["amount"]) for e in entries)
+            if total > 0:
+                shares[name] = [(e, float(e["amount"]) / total) for e in entries]
+            else:  # all origins have zero amount: equal shares as a neutral fallback
+                shares[name] = [(e, 1.0 / len(entries)) for e in entries]
+        return shares
+
+    @staticmethod
+    def split_sample(sample, shares, missing):
+        out = []
+        for name, qty in sample:
+            if name in shares:
+                for e, s in shares[name]:
+                    d = dict(e)                 # keeps origin, specific_coverage, ...
+                    d["amount"] = float(qty) * s
+                    out.append(d)
+            else:                               # ingredient not in the main split: no origin information
+                missing.add(name)
+                out.append({"name": name, "origin": None, "amount": float(qty), "specific_coverage": False})
+        return out
+
+    def split_samples_by_origin(self,main_split, samples):
+        """Returns a list (one entry per sample) of lists of dicts, same structure as main_split."""
+        shares = self.origin_shares(main_split)
+        missing = set()
+        result = [self.split_sample(s, shares, missing) for s in samples]
+        if missing:
+            warnings.warn("No origin split in the main solution for: " + ", ".join(sorted(missing))
+                        + " (kept with origin=None)")
+        return result
+
+    def split_product_samples(self,product,
+                            main_attr="ingredients_quantified_origin",
+                            samples_attr="ingredients_quantified_uncertainty",
+                            out_attr="ingredients_quantified_uncertainty_origin"):
+        """Reads the main split and the samples from the product object and stores the split samples on it.
+        Change the attribute names to the ones you use."""
+        main_split = getattr(product, main_attr)
+        main_split = list(main_split or []) + list(getattr(product, main_attr + "_reference", None) or [])   # reference split for ingredients that are 0 in the main solution
+        samples = getattr(product, samples_attr)
+        if not main_split or not samples:
+            return None
+        setattr(product, out_attr, self.split_samples_by_origin(main_split, samples))
+        return getattr(product, out_attr)

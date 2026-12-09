@@ -1,0 +1,894 @@
+0,1,2
+market for irrigation,IN,found location-specific activity
+lemon production,IN,created activity from closest location
+lemon production,AR,created activity from closest location
+market for irrigation,AR,found location-specific activity
+"irrigation, drip",AR,found location-specific activity
+"irrigation, sprinkler",AR,found location-specific activity
+"irrigation, surface",AR,found location-specific activity
+lemon production,TR,found location-specific activity
+market for irrigation,ZA,found location-specific activity
+lemon production,ZA,created activity from closest location
+market for irrigation,DE,found location-specific activity
+onion production,DE,created activity from closest location
+onion production,NL,found location-specific activity
+market for salt,DE,used larger region activity
+market for irrigation,ES,found location-specific activity
+"tomato production, processing grade, open field",ES,created activity from closest location
+"tomato production, processing grade, open field",TR,created activity from closest location
+market for irrigation,TR,found location-specific activity
+"irrigation, drip",TR,found location-specific activity
+"irrigation, sprinkler",TR,found location-specific activity
+"irrigation, surface",TR,found location-specific activity
+market for irrigation,CN,found location-specific activity
+"tomato production, processing grade, open field",CN,created activity from closest location
+"tomato production, processing grade, open field",PT,created activity from closest location
+market for irrigation,PT,found location-specific activity
+"irrigation, drip",PT,found location-specific activity
+"irrigation, sprinkler",PT,found location-specific activity
+"irrigation, surface",PT,found location-specific activity
+onion production,DE,found location-specific activity
+"Manure (poultry), at farm",DE,used larger region activity
+"Herbicide emissions, at farm",DE,used larger region activity
+"Insecticide emissions, at farm",DE,used larger region activity
+"Manure (pig), at farm",DE,used larger region activity
+"Basic infrastructure, at farm",DE,used larger region activity
+"Fungicide emissions, at farm",DE,used larger region activity
+"Carrots and turnips, at farm",DE,created activity from closest location
+"radish production, unheated",DE,created activity from closest location
+chilli production,IN,created activity from closest location
+chilli production,CN,created activity from closest location
+chilli production,ES,created activity from closest location
+black pepper production,BR,created activity from closest location
+mint production,DE,created activity from closest location
+barley grain production,DE,found location-specific activity
+market for salt,CZ,used larger region activity
+"Sugar beet, at farm",CZ,found location-specific activity
+"irrigation, sprinkler",ES,found location-specific activity
+guar cultivation,ES,created activity from closest location
+guar cultivation,PT,created activity from closest location
+guar cultivation,IT,created activity from closest location
+"irrigation, sprinkler",IT,found location-specific activity
+"irrigation, drip",IT,found location-specific activity
+"irrigation, surface",IT,found location-specific activity
+market for salt,CH,used larger region activity
+"Fungicide emissions, at farm",FR,used larger region activity
+"Manure (poultry), at farm",FR,used larger region activity
+"Herbicide emissions, at farm",FR,used larger region activity
+"Basic infrastructure, at farm",FR,used larger region activity
+"Insecticide emissions, at farm",FR,used larger region activity
+"Manure (pig), at farm",FR,used larger region activity
+"Chick peas, at farm",FR,created activity from closest location
+"Silo, for grain storage, at farm",FR,used larger region activity
+"Fungicide emissions, at farm",ES,used larger region activity
+"Manure (poultry), at farm",ES,used larger region activity
+"Herbicide emissions, at farm",ES,used larger region activity
+"Basic infrastructure, at farm",ES,used larger region activity
+"Insecticide emissions, at farm",ES,used larger region activity
+"Manure (pig), at farm",ES,used larger region activity
+"Chick peas, at farm",ES,created activity from closest location
+"Silo, for grain storage, at farm",ES,used larger region activity
+"Fungicide emissions, at farm",IT,used larger region activity
+"Manure (poultry), at farm",IT,used larger region activity
+"Herbicide emissions, at farm",IT,used larger region activity
+"Basic infrastructure, at farm",IT,used larger region activity
+"Insecticide emissions, at farm",IT,used larger region activity
+"Manure (pig), at farm",IT,used larger region activity
+"Chick peas, at farm",IT,created activity from closest location
+market for irrigation,IT,found location-specific activity
+"Silo, for grain storage, at farm",IT,used larger region activity
+"Fungicide emissions, at farm",BG,used larger region activity
+"Manure (poultry), at farm",BG,used larger region activity
+"Herbicide emissions, at farm",BG,used larger region activity
+"Basic infrastructure, at farm",BG,used larger region activity
+"Insecticide emissions, at farm",BG,used larger region activity
+"Manure (pig), at farm",BG,used larger region activity
+"Chick peas, at farm",BG,created activity from closest location
+"irrigation, drip",BG,found location-specific activity
+"irrigation, sprinkler",BG,found location-specific activity
+"irrigation, surface",BG,found location-specific activity
+"Silo, for grain storage, at farm",BG,used larger region activity
+"Herbicide emissions, at farm",MX,used larger region activity
+"Fungicide emissions, at farm",MX,used larger region activity
+"Basic infrastructure, at farm",MX,used larger region activity
+"Insecticide emissions, at farm",MX,used larger region activity
+"Chick peas, at farm",MX,created activity from closest location
+"irrigation, drip",MX,found location-specific activity
+"irrigation, sprinkler",MX,found location-specific activity
+"irrigation, surface",MX,found location-specific activity
+"Silo, for grain storage, at farm",MX,used larger region activity
+mint production,DE,found location-specific activity
+coriander production,IN,found location-specific activity
+"irrigation, drip",IN,found location-specific activity
+olive production,ES,found location-specific activity
+olive production,GR,created activity from closest location
+market for irrigation,GR,found location-specific activity
+"irrigation, drip",GR,found location-specific activity
+"irrigation, sprinkler",GR,found location-specific activity
+"irrigation, surface",GR,found location-specific activity
+olive production,TR,created activity from closest location
+"tomato production, processing grade, open field",ES,found location-specific activity
+"tomato production, processing grade, open field",TR,found location-specific activity
+"tomato production, processing grade, open field",CN,found location-specific activity
+"tomato production, processing grade, open field",PT,found location-specific activity
+"Carrots and turnips, at farm",DE,found location-specific activity
+"Carrots and turnips, at farm",ES,created activity from closest location
+"Herbicide emissions, at farm",CN,used larger region activity
+"Insecticide emissions, at farm",CN,used larger region activity
+"Basic infrastructure, at farm",CN,used larger region activity
+"Fungicide emissions, at farm",CN,used larger region activity
+"Carrots and turnips, at farm",CN,created activity from closest location
+"Carrots and turnips, at farm",NL,found location-specific activity
+"Carrots and turnips, at farm",IT,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",DE,used larger region activity
+beetroot production,DE,created activity from closest location
+olive production,GR,found location-specific activity
+olive production,IT,found location-specific activity
+"Rice, at farm",MM,found location-specific activity
+"Silo, for grain storage, at farm",MM,used larger region activity
+"Insecticide emissions, at farm",LT,used larger region activity
+"Manure (poultry), at farm",LT,used larger region activity
+"Basic infrastructure, at farm",LT,used larger region activity
+"Herbicide emissions, at farm",LT,used larger region activity
+"Manure (pig), at farm",LT,used larger region activity
+"Fungicide emissions, at farm",LT,used larger region activity
+"Broad beans, at farm",LT,created activity from closest location
+"irrigation, drip",LT,found location-specific activity
+"irrigation, sprinkler",LT,found location-specific activity
+"Silo, for grain storage, at farm",LT,used larger region activity
+"Broad beans, at farm",IT,found location-specific activity
+apple production,CZ,created activity from closest location
+market for irrigation,CZ,found location-specific activity
+"irrigation, drip",CZ,found location-specific activity
+"irrigation, sprinkler",CZ,found location-specific activity
+"Manure (poultry), at farm",CZ,used larger region activity
+"Herbicide emissions, at farm",CZ,used larger region activity
+"Insecticide emissions, at farm",CZ,used larger region activity
+"Manure (pig), at farm",CZ,used larger region activity
+"Basic infrastructure, at farm",CZ,used larger region activity
+"Fungicide emissions, at farm",CZ,used larger region activity
+"Carrots and turnips, at farm",CZ,created activity from closest location
+hibiscus cultivation,TH,created activity from closest location
+"irrigation, drip",TH,found location-specific activity
+"irrigation, surface",TH,found location-specific activity
+barley grain production,CZ,created activity from closest location
+apple production,DE,created activity from closest location
+"irrigation, drip",DE,found location-specific activity
+blackcurrant cultivation,DE,created activity from closest location
+chilli production,CN,found location-specific activity
+chilli production,ES,found location-specific activity
+"Carrots and turnips, at farm",ES,found location-specific activity
+"Carrots and turnips, at farm",CN,found location-specific activity
+"Carrots and turnips, at farm",IT,found location-specific activity
+"Cassava, at farm",CN,created activity from closest location
+beetroot production,DE,found location-specific activity
+"Sugar beet, at farm",DE,found location-specific activity
+market for salt,NL,used larger region activity
+barley grain production,NL,created activity from closest location
+market for irrigation,NL,found location-specific activity
+"irrigation, drip",NL,found location-specific activity
+"irrigation, sprinkler",NL,found location-specific activity
+"irrigation, drip",CN,found location-specific activity
+"bell pepper production, open field",DE,created activity from closest location
+chilli production,IN,found location-specific activity
+mint production,NL,created activity from closest location
+mint production,NL,found location-specific activity
+lemon production,AR,found location-specific activity
+lemon production,ZA,found location-specific activity
+lemon production,EG,created activity from closest location
+market for irrigation,EG,found location-specific activity
+"irrigation, drip",EG,found location-specific activity
+"irrigation, sprinkler",EG,found location-specific activity
+"irrigation, surface",EG,found location-specific activity
+lemon production,IN,found location-specific activity
+lemon production,MX,found location-specific activity
+apple production,CZ,found location-specific activity
+apple production,PL,created activity from closest location
+market for irrigation,PL,found location-specific activity
+"irrigation, drip",PL,found location-specific activity
+"irrigation, sprinkler",PL,found location-specific activity
+"Consumption egg, at farm",CZ,used larger region activity
+"Consumption egg, at farm",PL,used larger region activity
+"Consumption egg, at farm",DE,used larger region activity
+onion production,CZ,created activity from closest location
+onion production,SK,created activity from closest location
+market for irrigation,SK,found location-specific activity
+"irrigation, drip",SK,found location-specific activity
+"irrigation, sprinkler",SK,found location-specific activity
+onion production,AT,created activity from closest location
+market for irrigation,AT,found location-specific activity
+"irrigation, drip",AT,found location-specific activity
+"irrigation, sprinkler",AT,found location-specific activity
+"irrigation, surface",AT,found location-specific activity
+onion production,CZ,found location-specific activity
+onion production,SK,found location-specific activity
+onion production,AT,found location-specific activity
+"tomato production, processing grade, open field",IT,found location-specific activity
+market for irrigation,CH,found location-specific activity
+"tomato production, processing grade, open field",CH,created activity from closest location
+apple production,CH,created activity from closest location
+onion production,CH,created activity from closest location
+"Herbicide emissions, at farm",NP,used larger region activity
+"Insecticide emissions, at farm",NP,used larger region activity
+"Fungicide emissions, at farm",NP,used larger region activity
+"Basic infrastructure, at farm",NP,used larger region activity
+"Mustard seed, at farm",NP,created activity from closest location
+"irrigation, drip",NP,found location-specific activity
+"irrigation, sprinkler",NP,found location-specific activity
+"irrigation, surface",NP,found location-specific activity
+"Silo, for grain storage, at farm",NP,used larger region activity
+"Herbicide emissions, at farm",MY,used larger region activity
+"Insecticide emissions, at farm",MY,used larger region activity
+"Fungicide emissions, at farm",MY,used larger region activity
+"Basic infrastructure, at farm",MY,used larger region activity
+"Mustard seed, at farm",MY,created activity from closest location
+"Silo, for grain storage, at farm",MY,used larger region activity
+onion production,CH,found location-specific activity
+"Silo, for grain storage, at farm",MD,used larger region activity
+"Fungicide emissions, at farm",MD,used larger region activity
+"Manure (poultry), at farm",MD,used larger region activity
+"Insecticide emissions, at farm",MD,used larger region activity
+"Manure (pig), at farm",MD,used larger region activity
+"Basic infrastructure, at farm",MD,used larger region activity
+"Herbicide emissions, at farm",MD,used larger region activity
+"Maize, at farm",MD,created activity from closest location
+"irrigation, drip",MD,found location-specific activity
+"irrigation, sprinkler",MD,found location-specific activity
+"Basic infrastructure, at farm",KZ,used larger region activity
+"Insecticide emissions, at farm",KZ,used larger region activity
+"Fungicide emissions, at farm",KZ,used larger region activity
+"Herbicide emissions, at farm",KZ,used larger region activity
+"Linseed, at farm",KZ,created activity from closest location
+"irrigation, drip",KZ,found location-specific activity
+"irrigation, sprinkler",KZ,found location-specific activity
+"irrigation, surface",KZ,found location-specific activity
+"Silo, for grain storage, at farm",KZ,used larger region activity
+black pepper production,JM,created activity from closest location
+mint production,CZ,created activity from closest location
+"bell pepper production, open field",CZ,created activity from closest location
+"Consumption egg, at farm",NL,found location-specific activity
+market for salt,AU,used larger region activity
+market for salt,IL,used larger region activity
+market for salt,IN,used larger region activity
+"irrigation, sprinkler",PE,found location-specific activity
+guar cultivation,PE,created activity from closest location
+"Sugar beet, at farm",NL,found location-specific activity
+apple production,NL,created activity from closest location
+lemon production,EG,found location-specific activity
+"Basic infrastructure, at farm",CI,used larger region activity
+"Herbicide emissions, at farm",CI,used larger region activity
+"Insecticide emissions, at farm",CI,used larger region activity
+"Fungicide emissions, at farm",CI,used larger region activity
+"Cassava, at farm",CI,created activity from closest location
+"irrigation, drip",CI,found location-specific activity
+"irrigation, sprinkler",CI,found location-specific activity
+"irrigation, surface",CI,found location-specific activity
+"Cassava, at farm",CN,found location-specific activity
+"Insecticide emissions, at farm",TW,used larger region activity
+"Basic infrastructure, at farm",TW,used larger region activity
+"Herbicide emissions, at farm",TW,used larger region activity
+"Fungicide emissions, at farm",TW,used larger region activity
+"Cassava, at farm",TW,created activity from closest location
+"Maize, at farm",UA,found location-specific activity
+"Maize, at farm",FR,found location-specific activity
+"Maize, at farm",BR,found location-specific activity
+"Maize, at farm",PL,found location-specific activity
+"Maize, at farm",RO,found location-specific activity
+"Maize, at farm",DE,found location-specific activity
+apple production,DE,found location-specific activity
+apple production,PL,found location-specific activity
+apple production,CR,created activity from closest location
+market for irrigation,CR,found location-specific activity
+"irrigation, drip",CR,found location-specific activity
+"irrigation, sprinkler",CR,found location-specific activity
+"irrigation, surface",CR,found location-specific activity
+apple production,IT,found location-specific activity
+"Insecticide emissions, at farm",GT,used larger region activity
+"Herbicide emissions, at farm",GT,used larger region activity
+"Basic infrastructure, at farm",GT,used larger region activity
+"Fungicide emissions, at farm",GT,used larger region activity
+"Oil palm fruit, at orchard",GT,created activity from closest location
+"irrigation, surface",GT,found location-specific activity
+"irrigation, drip",GT,found location-specific activity
+"irrigation, sprinkler",GT,found location-specific activity
+"Basic infrastructure, at farm",PG,used larger region activity
+"Fungicide emissions, at farm",PG,used larger region activity
+"Herbicide emissions, at farm",PG,used larger region activity
+"Insecticide emissions, at farm",PG,used larger region activity
+"Oil palm fruit, at orchard",PG,created activity from closest location
+"irrigation, drip",PG,found location-specific activity
+"irrigation, sprinkler",PG,found location-specific activity
+"irrigation, surface",PG,found location-specific activity
+"Carrots and turnips, at farm",CZ,found location-specific activity
+"Manure (poultry), at farm",PL,used larger region activity
+"Herbicide emissions, at farm",PL,used larger region activity
+"Insecticide emissions, at farm",PL,used larger region activity
+"Manure (pig), at farm",PL,used larger region activity
+"Basic infrastructure, at farm",PL,used larger region activity
+"Fungicide emissions, at farm",PL,used larger region activity
+"Carrots and turnips, at farm",PL,created activity from closest location
+"Maize, at farm",CZ,found location-specific activity
+"Maize, at farm",SK,found location-specific activity
+"bell pepper production, open field",ES,created activity from closest location
+"bell pepper production, open field",CZ,found location-specific activity
+"bell pepper production, open field",PL,created activity from closest location
+"bell pepper production, open field",IT,created activity from closest location
+"bell pepper production, open field",CN,created activity from closest location
+"bell pepper production, open field",NL,created activity from closest location
+"bell pepper production, open field",DE,found location-specific activity
+"bell pepper production, open field",ES,found location-specific activity
+"bell pepper production, open field",CN,found location-specific activity
+"bell pepper production, open field",NL,found location-specific activity
+"bell pepper production, open field",IT,found location-specific activity
+"cucumber production, in heated greenhouse",DE,used larger region activity
+"cucumber production, in heated greenhouse",ES,used larger region activity
+"cucumber production, in heated greenhouse",CN,used larger region activity
+"cucumber production, in heated greenhouse",NL,used larger region activity
+"cucumber production, in heated greenhouse",IT,used larger region activity
+leek production,DE,created activity from closest location
+market for cocoa bean,NL,used larger region activity
+"market for grass seed, Swiss integrated production, at farm",GLO,found location-specific activity
+"zucchini production, conventional, plain region",DE,created activity from closest location
+"zucchini production, conventional, plain region",ES,created activity from closest location
+"zucchini production, conventional, plain region",CN,created activity from closest location
+"zucchini production, conventional, plain region",NL,created activity from closest location
+"zucchini production, conventional, plain region",IT,created activity from closest location
+leek production,DE,found location-specific activity
+"market for transport, freight, sea, container ship, heavy fuel oil",ES,used larger region activity
+leek production,ES,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",CN,used larger region activity
+leek production,CN,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",NL,used larger region activity
+leek production,NL,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",IT,used larger region activity
+leek production,IT,created activity from closest location
+celery production,DE,used larger region activity
+celery production,ES,used larger region activity
+celery production,CN,used larger region activity
+celery production,NL,used larger region activity
+celery production,IT,used larger region activity
+"irrigation, surface",ID,found location-specific activity
+"zucchini production, conventional, plain region",DE,found location-specific activity
+"zucchini production, conventional, plain region",ES,found location-specific activity
+"zucchini production, conventional, plain region",CN,found location-specific activity
+"zucchini production, conventional, plain region",NL,found location-specific activity
+"zucchini production, conventional, plain region",IT,found location-specific activity
+lemon production,ES,found location-specific activity
+market for irrigation,FR,found location-specific activity
+lemon production,FR,created activity from closest location
+market for salt,FR,used larger region activity
+"tomato production, processing grade, open field",FR,created activity from closest location
+market for irrigation,MA,found location-specific activity
+"tomato production, processing grade, open field",MA,created activity from closest location
+mint production,FR,created activity from closest location
+"tomato production, processing grade, open field",FR,found location-specific activity
+"tomato production, processing grade, open field",MA,found location-specific activity
+onion production,FR,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",FR,used larger region activity
+"tea production, dried",FR,created activity from closest location
+mint production,FR,found location-specific activity
+market for salt,ES,used larger region activity
+"Spinach, at farm",FR,created activity from closest location
+"Spinach, at farm",ES,created activity from closest location
+"Cassava, at farm",TH,found location-specific activity
+"Cassava, at farm",CI,found location-specific activity
+"Cassava, at farm",TW,found location-specific activity
+onion production,FR,found location-specific activity
+"Lentils, at farm",CA,found location-specific activity
+"Fungicide emissions, at farm",US,used larger region activity
+"Herbicide emissions, at farm",US,used larger region activity
+"Basic infrastructure, at farm",US,used larger region activity
+"Insecticide emissions, at farm",US,used larger region activity
+"Lentils, at farm",US,created activity from closest location
+"Fungicide emissions, at farm",TR,used larger region activity
+"Herbicide emissions, at farm",TR,used larger region activity
+"Basic infrastructure, at farm",TR,used larger region activity
+"Insecticide emissions, at farm",TR,used larger region activity
+"Lentils, at farm",TR,created activity from closest location
+"Lentils, at farm",ES,created activity from closest location
+"Lentils, at farm",FR,created activity from closest location
+"zucchini production, conventional, plain region",FR,created activity from closest location
+"Coconuts, at orchard",FR,created activity from closest location
+market for irrigation,TN,found location-specific activity
+olive production,TN,created activity from closest location
+"Beans, dry, at farm",CI,created activity from closest location
+"Silo, for grain storage, at farm",CI,used larger region activity
+"Insecticide emissions, at farm",GH,used larger region activity
+"Fungicide emissions, at farm",GH,used larger region activity
+"Herbicide emissions, at farm",GH,used larger region activity
+"Basic infrastructure, at farm",GH,used larger region activity
+"Beans, dry, at farm",GH,created activity from closest location
+"Silo, for grain storage, at farm",GH,used larger region activity
+"Basic infrastructure, at farm",CM,used larger region activity
+"Insecticide emissions, at farm",CM,used larger region activity
+"Herbicide emissions, at farm",CM,used larger region activity
+"Fungicide emissions, at farm",CM,used larger region activity
+"Beans, dry, at farm",CM,created activity from closest location
+"irrigation, drip",CM,found location-specific activity
+"irrigation, sprinkler",CM,found location-specific activity
+"irrigation, surface",CM,found location-specific activity
+"Silo, for grain storage, at farm",CM,used larger region activity
+"Basic infrastructure, at farm",NG,used larger region activity
+"Insecticide emissions, at farm",NG,used larger region activity
+"Herbicide emissions, at farm",NG,used larger region activity
+"Fungicide emissions, at farm",NG,used larger region activity
+"Beans, dry, at farm",NG,created activity from closest location
+"irrigation, drip",NG,found location-specific activity
+"irrigation, sprinkler",NG,found location-specific activity
+"irrigation, surface",NG,found location-specific activity
+"Silo, for grain storage, at farm",NG,used larger region activity
+"bell pepper production, open field",FR,created activity from closest location
+"Lentils, at farm",US,found location-specific activity
+"Lentils, at farm",TR,found location-specific activity
+"Lentils, at farm",ES,found location-specific activity
+"Lentils, at farm",FR,found location-specific activity
+"zucchini production, conventional, plain region",FR,found location-specific activity
+"Potatoes, at farm",US,found location-specific activity
+"Potatoes, at farm",ES,found location-specific activity
+"Potatoes, at farm",EG,found location-specific activity
+"Potatoes, at farm",PT,found location-specific activity
+"Sugar beet, at farm",ES,found location-specific activity
+apple production,ES,created activity from closest location
+lemon production,FR,found location-specific activity
+"radish production, unheated",ES,created activity from closest location
+mint production,ES,created activity from closest location
+"Carrots and turnips, at farm",FR,created activity from closest location
+"tea production, dried",FR,found location-specific activity
+"Carrots and turnips, at farm",FR,found location-specific activity
+sugar beet production,FR,found location-specific activity
+apple production,FR,created activity from closest location
+olive production,MA,created activity from closest location
+olive production,TN,found location-specific activity
+"Cauliflowers and broccoli, at farm",FR,found location-specific activity
+"Cauliflowers and broccoli, at farm",ES,found location-specific activity
+"bell pepper production, open field",FR,found location-specific activity
+olive production,MA,found location-specific activity
+quinoa production,PE,found location-specific activity
+"market for transport, freight, sea, container ship, heavy fuel oil",BO,used larger region activity
+quinoa production,BO,created activity from closest location
+"irrigation, drip",BO,found location-specific activity
+"irrigation, sprinkler",BO,found location-specific activity
+"irrigation, surface",BO,found location-specific activity
+millet production,FR,created activity from closest location
+"Spinach, at farm",FR,found location-specific activity
+"Spinach, at farm",ES,found location-specific activity
+"Sesame seed, at farm",CN,created activity from closest location
+"Silo, for grain storage, at farm",CN,used larger region activity
+"aubergine production, open field",FR,created activity from closest location
+"aubergine production, open field",ES,created activity from closest location
+almond production,FR,created activity from closest location
+millet production,FR,found location-specific activity
+leek production,FR,found location-specific activity
+leek production,ES,found location-specific activity
+"Sugar cane, at farm",IN,found location-specific activity
+leek production,CN,found location-specific activity
+leek production,NL,found location-specific activity
+leek production,IT,found location-specific activity
+pomegranate production,TR,created activity from closest location
+quinoa production,BO,found location-specific activity
+"spelt grain production, conventional, plain region",FR,created activity from closest location
+"spelt grain production, conventional, plain region",FR,found location-specific activity
+celery production,FR,used larger region activity
+"grape production, conventional, plain region",FR,created activity from closest location
+chestnut production,FR,created activity from closest location
+mint production,CZ,found location-specific activity
+"Carrots and turnips, at farm",PL,found location-specific activity
+celery production,CZ,used larger region activity
+celery production,PL,used larger region activity
+"bell pepper production, open field",PL,found location-specific activity
+"Spinach, at farm",CZ,created activity from closest location
+"Spinach, at farm",PL,created activity from closest location
+"Spinach, at farm",IT,created activity from closest location
+"Spinach, at farm",CN,created activity from closest location
+"Spinach, at farm",NL,found location-specific activity
+"Silo, for grain storage, at farm",VN,used larger region activity
+"Rice, at farm",VN,found location-specific activity
+"tomato production, processing grade, open field",NL,created activity from closest location
+blackcurrant cultivation,CN,created activity from closest location
+"tomato production, processing grade, open field",NL,found location-specific activity
+"Spinach, at farm",CN,found location-specific activity
+market for salt,GB,used larger region activity
+onion production,GB,created activity from closest location
+market for irrigation,GB,found location-specific activity
+"irrigation, drip",GB,found location-specific activity
+"irrigation, sprinkler",GB,found location-specific activity
+"irrigation, surface",GB,found location-specific activity
+onion production,EG,created activity from closest location
+"bell pepper production, open field",GB,created activity from closest location
+mango production,IN,created activity from closest location
+"Groundnuts, with shell, at farm",CN,found location-specific activity
+"market for transport, freight, sea, container ship, heavy fuel oil",GH,used larger region activity
+beetroot production,GH,created activity from closest location
+market for irrigation,GH,found location-specific activity
+"irrigation, drip",GH,found location-specific activity
+"irrigation, sprinkler",GH,found location-specific activity
+"irrigation, surface",GH,found location-specific activity
+beetroot production,CN,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",CR,used larger region activity
+beetroot production,CR,created activity from closest location
+onion production,SE,created activity from closest location
+market for irrigation,SE,found location-specific activity
+"irrigation, drip",SE,found location-specific activity
+"irrigation, sprinkler",SE,found location-specific activity
+onion production,SE,found location-specific activity
+market for salt,SE,used larger region activity
+apple production,SE,created activity from closest location
+"Silo, for grain storage, at farm",SE,used larger region activity
+"Manure (poultry), at farm",SE,used larger region activity
+"Manure (pig), at farm",SE,used larger region activity
+"Basic infrastructure, at farm",SE,used larger region activity
+"Herbicide emissions, at farm",SE,used larger region activity
+"Fungicide emissions, at farm",SE,used larger region activity
+"Insecticide emissions, at farm",SE,used larger region activity
+"Maize, at farm",SE,created activity from closest location
+mint production,SE,created activity from closest location
+mint production,SE,found location-specific activity
+"Cauliflowers and broccoli, at farm",NL,found location-specific activity
+"aubergine production, open field",NL,created activity from closest location
+"aubergine production, open field",ES,found location-specific activity
+"aubergine production, open field",CN,created activity from closest location
+"zucchini production, conventional, plain region",CZ,created activity from closest location
+"zucchini production, conventional, plain region",PL,created activity from closest location
+"Cauliflowers and broccoli, at farm",CZ,created activity from closest location
+"Cauliflowers and broccoli, at farm",PL,created activity from closest location
+"Cauliflowers and broccoli, at farm",IT,created activity from closest location
+"Cauliflowers and broccoli, at farm",CN,created activity from closest location
+"zucchini production, conventional, plain region",CZ,found location-specific activity
+"zucchini production, conventional, plain region",PL,found location-specific activity
+"Beans, dry, at farm",CZ,created activity from closest location
+"Silo, for grain storage, at farm",CZ,used larger region activity
+"market for transport, freight, sea, container ship, heavy fuel oil",CZ,used larger region activity
+"tea production, dried",CZ,created activity from closest location
+beetroot production,GH,found location-specific activity
+beetroot production,CN,found location-specific activity
+beetroot production,CR,found location-specific activity
+"Consumption egg, at farm",GB,used larger region activity
+barley grain production,GB,created activity from closest location
+"Silo, for grain storage, at farm",NL,used larger region activity
+"Insecticide emissions, at farm",NL,used larger region activity
+"Manure (pig), at farm",NL,used larger region activity
+"Manure (poultry), at farm",NL,used larger region activity
+"Fungicide emissions, at farm",NL,used larger region activity
+"Herbicide emissions, at farm",NL,used larger region activity
+"Basic infrastructure, at farm",NL,used larger region activity
+"Linseed, at farm",NL,created activity from closest location
+"Fungicide emissions, at farm",TH,used larger region activity
+"Basic infrastructure, at farm",TH,used larger region activity
+"Herbicide emissions, at farm",TH,used larger region activity
+"Insecticide emissions, at farm",TH,used larger region activity
+"Potatoes, at farm",TH,created activity from closest location
+market for irrigation,TH,found location-specific activity
+"Fungicide emissions, at farm",ID,used larger region activity
+"Basic infrastructure, at farm",ID,used larger region activity
+"Herbicide emissions, at farm",ID,used larger region activity
+"Insecticide emissions, at farm",ID,used larger region activity
+"Potatoes, at farm",ID,created activity from closest location
+"irrigation, drip",ID,found location-specific activity
+"irrigation, sprinkler",ID,found location-specific activity
+"radish production, unheated",NL,created activity from closest location
+"Milk raw, at farm",DE,found location-specific activity
+"Milk raw, at farm",FR,found location-specific activity
+"Milk raw, at farm",IT,found location-specific activity
+chestnut production,NL,created activity from closest location
+"Spinach, at farm",CZ,found location-specific activity
+"Spinach, at farm",PL,found location-specific activity
+"Spinach, at farm",IT,found location-specific activity
+"radish production, unheated",CZ,created activity from closest location
+sugar beet production,NL,created activity from closest location
+"Milk raw, at farm",CZ,used larger region activity
+blackcurrant cultivation,PL,created activity from closest location
+"Silo, for grain storage, at farm",BR,used larger region activity
+"Herbicide emissions, at farm",BR,used larger region activity
+"Basic infrastructure, at farm",BR,used larger region activity
+"Fungicide emissions, at farm",BR,used larger region activity
+"Insecticide emissions, at farm",BR,used larger region activity
+"Beans, dry, at farm",BR,created activity from closest location
+"Basic infrastructure, at farm",MM,used larger region activity
+"Fungicide emissions, at farm",MM,used larger region activity
+"Herbicide emissions, at farm",MM,used larger region activity
+"Insecticide emissions, at farm",MM,used larger region activity
+"Beans, dry, at farm",MM,created activity from closest location
+"irrigation, drip",MM,found location-specific activity
+"irrigation, surface",MM,found location-specific activity
+blackcurrant cultivation,NL,created activity from closest location
+"cocoa bean production, sun-dried",CI,found location-specific activity
+"cocoa bean production, sun-dried",GH,found location-specific activity
+market for irrigation,CM,found location-specific activity
+"cocoa bean production, sun-dried",CM,created activity from closest location
+market for irrigation,NG,found location-specific activity
+"cocoa bean production, sun-dried",NG,created activity from closest location
+"Beans, green, at farm",BR,created activity from closest location
+"Herbicide emissions, at farm",CA,used larger region activity
+"Insecticide emissions, at farm",CA,used larger region activity
+"Basic infrastructure, at farm",CA,used larger region activity
+"Fungicide emissions, at farm",CA,used larger region activity
+"Beans, green, at farm",CA,created activity from closest location
+"irrigation, drip",CA,found location-specific activity
+"irrigation, sprinkler",CA,found location-specific activity
+"irrigation, surface",CA,found location-specific activity
+"Beans, green, at farm",US,created activity from closest location
+"Beans, green, at farm",MM,created activity from closest location
+market for irrigation,MM,found location-specific activity
+"Beans, green, at farm",NL,found location-specific activity
+"Beans, green, at farm",CN,created activity from closest location
+market for salt,RO,used larger region activity
+"Sugar beet, at farm",RO,found location-specific activity
+"radish production, unheated",RO,created activity from closest location
+market for irrigation,RO,found location-specific activity
+"irrigation, drip",RO,found location-specific activity
+"irrigation, sprinkler",RO,found location-specific activity
+mint production,RO,created activity from closest location
+palm date production,IL,used larger region activity
+palm date production,TN,used larger region activity
+palm date production,MX,used larger region activity
+"tea production, dried",NL,created activity from closest location
+"Lupins, at farm",US,created activity from closest location
+"Silo, for grain storage, at farm",US,used larger region activity
+"Fungicide emissions, at farm",RU,used larger region activity
+"Insecticide emissions, at farm",RU,used larger region activity
+"Basic infrastructure, at farm",RU,used larger region activity
+"Herbicide emissions, at farm",RU,used larger region activity
+"Lupins, at farm",RU,created activity from closest location
+"irrigation, drip",RU,found location-specific activity
+"irrigation, sprinkler",RU,found location-specific activity
+"Silo, for grain storage, at farm",RU,used larger region activity
+"Lupins, at farm",CA,created activity from closest location
+"Silo, for grain storage, at farm",CA,used larger region activity
+"Lupins, at farm",KZ,created activity from closest location
+market for irrigation,KZ,found location-specific activity
+"Lupins, at farm",NL,created activity from closest location
+mint production,ES,found location-specific activity
+"bell pepper production, open field",RO,created activity from closest location
+"Manure (poultry), at farm",RO,used larger region activity
+"Herbicide emissions, at farm",RO,used larger region activity
+"Insecticide emissions, at farm",RO,used larger region activity
+"Manure (pig), at farm",RO,used larger region activity
+"Basic infrastructure, at farm",RO,used larger region activity
+"Fungicide emissions, at farm",RO,used larger region activity
+"Carrots and turnips, at farm",RO,created activity from closest location
+"Beans, green, at farm",BR,found location-specific activity
+"Beans, green, at farm",CA,found location-specific activity
+"Beans, green, at farm",US,found location-specific activity
+"Beans, green, at farm",MM,found location-specific activity
+"Beans, green, at farm",CN,found location-specific activity
+"Cauliflowers and broccoli, at farm",CN,found location-specific activity
+"grape production, conventional, plain region",ZA,created activity from closest location
+"grape production, conventional, plain region",TR,created activity from closest location
+"grape production, conventional, plain region",IN,created activity from closest location
+"grape production, conventional, plain region",PE,created activity from closest location
+"grape production, conventional, plain region",CL,created activity from closest location
+"irrigation, drip",CL,found location-specific activity
+"irrigation, sprinkler",CL,found location-specific activity
+"irrigation, surface",CL,found location-specific activity
+"grape production, conventional, plain region",EG,created activity from closest location
+onion production,GB,found location-specific activity
+"Sugar beet, at farm",GB,found location-specific activity
+onion production,EG,found location-specific activity
+mint production,GB,created activity from closest location
+mint production,GB,found location-specific activity
+"bell pepper production, open field",GB,found location-specific activity
+"radish production, unheated",GB,created activity from closest location
+"Manure (poultry), at farm",GB,used larger region activity
+"Manure (pig), at farm",GB,used larger region activity
+"Basic infrastructure, at farm",GB,used larger region activity
+"Insecticide emissions, at farm",GB,used larger region activity
+"Fungicide emissions, at farm",GB,used larger region activity
+"Herbicide emissions, at farm",GB,used larger region activity
+"Carrots and turnips, at farm",GB,created activity from closest location
+"Maize, at farm",CA,found location-specific activity
+"Maize, at farm",US,found location-specific activity
+"Maize, at farm",AR,found location-specific activity
+"market for transport, freight, sea, container ship, heavy fuel oil",GB,used larger region activity
+"tea production, dried",GB,created activity from closest location
+"tea production, dried",GB,found location-specific activity
+"Spinach, at farm",GB,created activity from closest location
+apple production,GB,created activity from closest location
+market for cocoa bean,GB,used larger region activity
+"Spinach, at farm",GB,found location-specific activity
+"Carrots and turnips, at farm",GB,found location-specific activity
+"Silo, for grain storage, at farm",GB,used larger region activity
+"Sunflower seed, at farm",GB,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",RW,used larger region activity
+beetroot production,RW,created activity from closest location
+market for irrigation,RW,found location-specific activity
+"irrigation, drip",RW,found location-specific activity
+"irrigation, sprinkler",RW,found location-specific activity
+"irrigation, surface",RW,found location-specific activity
+"market for transport, freight, sea, container ship, heavy fuel oil",VC,used larger region activity
+beetroot production,VC,created activity from closest location
+blackcurrant cultivation,GB,created activity from closest location
+"Potatoes, at farm",GB,found location-specific activity
+"zucchini production, conventional, plain region",GB,created activity from closest location
+leek production,GB,created activity from closest location
+"Cauliflowers and broccoli, at farm",GB,created activity from closest location
+leek production,GB,found location-specific activity
+"Sunflower seed, at farm",KZ,created activity from closest location
+peach production,ES,found location-specific activity
+peach production,GR,created activity from closest location
+market for irrigation,BR,found location-specific activity
+"orange production, fresh grade",BR,created activity from closest location
+"orange production, fresh grade",ZA,found location-specific activity
+"orange production, fresh grade",EG,created activity from closest location
+"grape production, conventional, plain region",TR,found location-specific activity
+"grape production, conventional, plain region",ZA,found location-specific activity
+"grape production, conventional, plain region",ES,created activity from closest location
+"grape production, conventional, plain region",EG,found location-specific activity
+"grape production, conventional, plain region",CL,found location-specific activity
+"Cauliflowers and broccoli, at farm",GB,found location-specific activity
+"Cauliflowers and broccoli, at farm",CZ,found location-specific activity
+"Cauliflowers and broccoli, at farm",PL,found location-specific activity
+"Cauliflowers and broccoli, at farm",IT,found location-specific activity
+"Silo, for grain storage, at farm",HR,used larger region activity
+"Manure (pig), at farm",HR,used larger region activity
+"Basic infrastructure, at farm",HR,used larger region activity
+"Herbicide emissions, at farm",HR,used larger region activity
+"Fungicide emissions, at farm",HR,used larger region activity
+"Manure (poultry), at farm",HR,used larger region activity
+"Insecticide emissions, at farm",HR,used larger region activity
+"Maize, at farm",HR,created activity from closest location
+"irrigation, drip",HR,found location-specific activity
+"irrigation, sprinkler",HR,found location-specific activity
+"irrigation, surface",HR,found location-specific activity
+"Sugar beet, at farm",IT,found location-specific activity
+market for salt,IT,used larger region activity
+onion production,IT,created activity from closest location
+mint production,IT,created activity from closest location
+barley grain production,IT,created activity from closest location
+mint production,IT,found location-specific activity
+onion production,IT,found location-specific activity
+"Consumption egg, at farm",IT,used larger region activity
+"Consumption egg, at farm",UA,used larger region activity
+"Consumption egg, at farm",HU,used larger region activity
+sugar beet production,IT,created activity from closest location
+"Maize, at farm",IT,found location-specific activity
+"tomato production, processing grade, open field",CH,found location-specific activity
+mango production,IN,found location-specific activity
+millet production,UA,created activity from closest location
+"irrigation, drip",UA,found location-specific activity
+"irrigation, sprinkler",UA,found location-specific activity
+millet production,IN,found location-specific activity
+"Basic infrastructure, at farm",CR,used larger region activity
+"Herbicide emissions, at farm",CR,used larger region activity
+"Insecticide emissions, at farm",CR,used larger region activity
+"Fungicide emissions, at farm",CR,used larger region activity
+"Coconuts, at orchard",CR,created activity from closest location
+lemon production,BR,created activity from closest location
+beetroot production,RW,found location-specific activity
+beetroot production,VC,found location-specific activity
+market for alfalfa-grass silage,GB,used larger region activity
+market for hay,GB,used larger region activity
+"Barley grain, at farm",GB,found location-specific activity
+"grass production, permanent grassland, organic, intensive",GB,found location-specific activity
+"Wheat straw, at farm",GB,found location-specific activity
+market for alfalfa-grass silage,DE,used larger region activity
+market for hay,DE,used larger region activity
+"Barley grain, at farm",DE,found location-specific activity
+"grass production, permanent grassland, organic, intensive",DE,found location-specific activity
+"Wheat straw, at farm",DE,found location-specific activity
+apple production,GB,found location-specific activity
+apple production,CR,found location-specific activity
+apple production,FR,found location-specific activity
+"Cabbages, at farm",GB,created activity from closest location
+"Cabbages, at farm",ES,found location-specific activity
+"Cabbages, at farm",CN,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",CM,used larger region activity
+beetroot production,CM,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",DM,used larger region activity
+beetroot production,DM,created activity from closest location
+"irrigation, surface",MG,found location-specific activity
+"market for transport, freight, sea, container ship, heavy fuel oil",MG,used larger region activity
+beetroot production,MG,created activity from closest location
+market for irrigation,MG,found location-specific activity
+"irrigation, drip",MG,found location-specific activity
+"irrigation, sprinkler",MG,found location-specific activity
+onion production,ES,created activity from closest location
+"tea production, dried",ES,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",EC,used larger region activity
+beetroot production,EC,created activity from closest location
+market for irrigation,CI,found location-specific activity
+"market for transport, freight, sea, container ship, heavy fuel oil",CI,used larger region activity
+beetroot production,CI,created activity from closest location
+"market for transport, freight, sea, container ship, heavy fuel oil",TG,used larger region activity
+beetroot production,TG,created activity from closest location
+market for irrigation,TG,found location-specific activity
+"irrigation, drip",TG,found location-specific activity
+"irrigation, sprinkler",TG,found location-specific activity
+"irrigation, surface",TG,found location-specific activity
+market for irrigation,MX,found location-specific activity
+"market for transport, freight, sea, container ship, heavy fuel oil",MX,used larger region activity
+beetroot production,MX,created activity from closest location
+onion production,ES,found location-specific activity
+beetroot production,CZ,created activity from closest location
+blackcurrant cultivation,CZ,created activity from closest location
+olive production,TR,found location-specific activity
+"Basic infrastructure, at farm",MZ,used larger region activity
+"Insecticide emissions, at farm",MZ,used larger region activity
+"Herbicide emissions, at farm",MZ,used larger region activity
+"Fungicide emissions, at farm",MZ,used larger region activity
+"Sunflower seed, at farm",MZ,created activity from closest location
+"irrigation, drip",MZ,found location-specific activity
+"irrigation, sprinkler",MZ,found location-specific activity
+"irrigation, surface",MZ,found location-specific activity
+"Silo, for grain storage, at farm",MZ,used larger region activity
+"Silo, for grain storage, at farm",UG,used larger region activity
+"Basic infrastructure, at farm",UG,used larger region activity
+"Insecticide emissions, at farm",UG,used larger region activity
+"Herbicide emissions, at farm",UG,used larger region activity
+"Fungicide emissions, at farm",UG,used larger region activity
+"Sunflower seed, at farm",UG,created activity from closest location
+"irrigation, drip",UG,found location-specific activity
+"irrigation, sprinkler",UG,found location-specific activity
+"irrigation, surface",UG,found location-specific activity
+"aubergine production, open field",FR,found location-specific activity
+pomegranate production,TR,found location-specific activity
+"Soybeans, at farm",KZ,created activity from closest location
+"aubergine production, open field",NL,found location-specific activity
+"aubergine production, open field",CN,found location-specific activity
+"tea production, dried",CZ,found location-specific activity
+"Potatoes, at farm",TH,found location-specific activity
+"Potatoes, at farm",ID,found location-specific activity
+chestnut production,NL,found location-specific activity
+"cocoa bean production, sun-dried",CM,found location-specific activity
+"cocoa bean production, sun-dried",NG,found location-specific activity
+"tea production, dried",NL,found location-specific activity
+"Carrots and turnips, at farm",RO,found location-specific activity
+"zucchini production, conventional, plain region",GB,found location-specific activity
+"Maize, at farm",HU,found location-specific activity
+"Maize, at farm",HR,found location-specific activity
+millet production,UA,found location-specific activity
+lemon production,BR,found location-specific activity
+"Cabbages, at farm",GB,found location-specific activity
+"Cabbages, at farm",CN,found location-specific activity
+beetroot production,CM,found location-specific activity
+beetroot production,DM,found location-specific activity
+beetroot production,MG,found location-specific activity
+"tea production, dried",ES,found location-specific activity
+beetroot production,EC,found location-specific activity
+beetroot production,CI,found location-specific activity
+beetroot production,TG,found location-specific activity
+beetroot production,MX,found location-specific activity
+"Coconuts, at orchard",CZ,created activity from closest location
+"Silo, for grain storage, at farm",PK,used larger region activity
+"Maize, at farm",PK,found location-specific activity
+"Oil palm fruit, at orchard",CR,created activity from closest location
+"Potatoes, at farm",FR,found location-specific activity
+"Wheat straw, at farm",IN,found location-specific activity
+"Insecticide emissions, at farm",IN,used larger region activity
+"Herbicide emissions, at farm",IN,used larger region activity
+"Basic infrastructure, at farm",IN,used larger region activity
+"Fungicide emissions, at farm",IN,used larger region activity
+"Maize silage, at farm",IN,created activity from closest location
+"Maize silage, at farm",IN,found location-specific activity
+"Rye grain, at farm",IN,created activity from closest location
+"Silo, for grain storage, at farm",IN,used larger region activity
+"Maize, at farm",MM,created activity from closest location
+"Triticale grain, at farm",IN,created activity from closest location
+"Potatoes, at farm",IN,found location-specific activity
+"Barley grain, at farm",IN,created activity from closest location
+"Oat grain, at farm",IN,created activity from closest location
+"Grass, at farm",IN,found location-specific activity
+"Grass silage, at farm",IN,found location-specific activity
+"Lupins, at farm",IN,created activity from closest location
+"Dairy cows ration, at farm",IN,found location-specific activity
+"Heifers ration, at farm",IN,found location-specific activity
+"Calves 1-2 year ration, at farm",IN,found location-specific activity
+"Calves <1 year ration, at farm",IN,found location-specific activity
+"Milk raw, at farm",IN,found location-specific activity
+"One-day-chicken, at farm",BR,found location-specific activity
+"Silo, for grain storage, at farm",PY,used larger region activity
+"Insecticide emissions, at farm",PY,used larger region activity
+"Herbicide emissions, at farm",PY,used larger region activity
+"Fungicide emissions, at farm",PY,used larger region activity
+"Basic infrastructure, at farm",PY,used larger region activity
+"Maize, at farm",PY,created activity from closest location
+"irrigation, drip",PY,found location-specific activity
+"irrigation, sprinkler",PY,found location-specific activity
+"irrigation, surface",PY,found location-specific activity
+"Sugar beet, at farm",BR,created activity from closest location
+"Insecticide emissions, at farm",CO,used larger region activity
+"Herbicide emissions, at farm",CO,used larger region activity
+"Basic infrastructure, at farm",CO,used larger region activity
+"Fungicide emissions, at farm",CO,used larger region activity
+"Oil palm fruit, at orchard",CO,created activity from closest location
+market for irrigation,PE,found location-specific activity
+onion production,PE,created activity from closest location
