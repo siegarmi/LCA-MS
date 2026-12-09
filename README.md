@@ -4,6 +4,7 @@ This repository contains the code and required input data files for an automated
 - Parse ingredient lists of complex food items (currently applied to meat substitutes)
 - Estimate ingredient supply chains based on trade and production data
 - Calculate environmental impacts including contribution and uncertainty analysis
+- Calculate product-level Nutri-Scores
 
 The workflow, methods, and outputs of the code are described in more detail here: DOI: XXX
 
