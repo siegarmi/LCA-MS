@@ -68,7 +68,7 @@ Either run them in an integrated development environment such as vs code or laun
 To run the first two notebooks, the jupyter lab should be launched from the "ingredients" environment:
 
 ```
-conda activate ingredients
+conda activate ingredient_list_parsing
 jupyter lab
 ```
 
