@@ -53,6 +53,7 @@ Run the following lines from your terminal / command prompt:
 conda env create -f /path/to/folder/ingredients.yml
 conda env create -f /path/to/folder/lca_meat_substitutes.yml
 ```
+The download and installation time is in the order of minutes.
 
 ## Run
 
