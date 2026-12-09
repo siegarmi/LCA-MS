@@ -24,11 +24,11 @@ Depending on the input, minor updates to the input files might be required, e.g.
 - [FABIO](https://doi.org/10.1021/acs.est.9b03554) v.2 database; contact martin.bruckner@wu.ac.at for more information and access to the database
 
 Without access to these databases, some parts of the code (value chain creation, LCA inventory construction) cannot be run.
-However, intermediate and final results after every step are provided as .pkl files in the output folder.
+However, intermediate and final results after every step are provided on [Zenodo](https://doi.org/10.5281/zenodo.24998694).
 
 ### Software requirements
 
-- python >=3.12
+- python >=3.11.14
 
 ### Operating system tested on
 
@@ -60,6 +60,7 @@ It is recommended to run the code from the provided jupyter notebooks in the fol
 1. ingredient_list_parsing.ipynb
 2. value_chain_creation.ipynb
 3. LCA.ipynb
+4. nutri_score_calculation.ipynb
 
 Outputs will be stored in the "Outputs" folder.
 
@@ -71,7 +72,7 @@ conda activate ingredients
 jupyter lab
 ```
 
-To run the last notebook, the jupyter lab should be launched from the "lca_meat_substitutes" environment:
+To run the last two notebooks, the jupyter lab should be launched from the "lca_meat_substitutes" environment:
 
 ```
 conda activate lca_meat_substitutes
@@ -81,7 +82,9 @@ jupyter lab
 From the jupyter lab that opens in the web browser, navigate to the cloned repository and open the notebook. Run the cells step by step.
 
 If access to the databases listed under the section [Database access](#database-access) is unavailable, only the first script can be run.
-However, (intermediate) results can be checked by running the first cell of the notebook to load necessary dependencies and the sections labelled "Inspection of results".
+However, (intermediate) results can be found in the Expected Outputs folder and on [Zenodo](https://doi.org/10.5281/zenodo.24998694).
+
+The data can be inspected using data_inspection.ipynb.
 
 ## Model dependencies
 
