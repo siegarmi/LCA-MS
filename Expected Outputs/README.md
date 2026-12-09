@@ -1,5 +1,7 @@
 # Expected output files description
 
+The archive pkl_and_npz_files.zip containing the Python pickle (.pkl) and NumPy (.npz) files can be accessed on [Zenodo](https://doi.org/10.5281/zenodo.24998694).
+
 ## Expected outputs after running ingredient_list_parsing.ipynb
 
 ### Unique_ingredients_base_level.csv
