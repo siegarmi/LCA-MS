@@ -87,7 +87,7 @@ However, (intermediate) results can be found in the Expected Outputs folder and 
 
 The data can be inspected using data_inspection.ipynb.
 
-Not that due to floating-point differences between platforms and library versions, re-running the formulation estimation optimization can yield slightly different results; the Expected Outputs here and on [Zenodo](https://doi.org/10.5281/zenodo.24998694) correspond to the published results.
+Note that due to floating-point differences between platforms and library versions, re-running the formulation estimation optimization can yield slightly different results; the Expected Outputs here and on [Zenodo](https://doi.org/10.5281/zenodo.24998694) correspond to the published results.
 
 ## Model dependencies
 
