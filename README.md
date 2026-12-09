@@ -82,10 +82,12 @@ jupyter lab
 
 From the jupyter lab that opens in the web browser, navigate to the cloned repository and open the notebook. Run the cells step by step.
 
-If access to the databases listed under the section [Database access](#database-access) is unavailable, only the first script can be run.
+If access to the databases listed under the section [Database access](#database-access) is unavailable, only the first and last script can be run.
 However, (intermediate) results can be found in the Expected Outputs folder and on [Zenodo](https://doi.org/10.5281/zenodo.24998694).
 
 The data can be inspected using data_inspection.ipynb.
+
+Not that due to floating-point differences between platforms and library versions, re-running the formulation estimation optimization can yield slightly different results; the Expected Outputs here and on [Zenodo](https://doi.org/10.5281/zenodo.24998694) correspond to the published results.
 
 ## Model dependencies
 
