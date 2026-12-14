@@ -63,10 +63,10 @@ The download and installation time is in the order of minutes.
 ## Run
 
 It is recommended to run the code from the provided jupyter notebooks in the following order:
-1. ingredient_list_parsing.ipynb
-2. value_chain_creation.ipynb
-3. LCA.ipynb
-4. nutri_score_calculation.ipynb
+1. ingredient_list_parsing.ipynb (Runtime ~3h on regular laptop)
+2. value_chain_creation.ipynb (Runtime ~30min on regular laptop)
+3. LCA.ipynb (Runtime 8-10h on regular laptop; mainly database setup and regionalization; running the LCAs takes ~20min)
+4. nutri_score_calculation.ipynb (1 min)
 
 Outputs will be stored in the "Outputs" folder.
 
@@ -103,3 +103,6 @@ The code for loading the agrifootprint database and regionalizing the databases 
 The regionalizide impact assessment methods were implemented based on data from [Scherer et al. (2023)](https://doi.org/10.1021/acs.est.3c04191), [Boulay et al. (2018)](https://doi.org/10.1007/s11367-017-1333-8), and [Oberschelp et al. (2020)](https://dx.doi.org/10.1021/acs.est.0c05691).
 
 Transport distances were estimated using data from the [CERDI seadistance database](https://zenodo.org/records/46822#.VvFcNWMvyjp) and the [CEPII GeoDist database](https://cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=6).
+
+## Use of AI
+Parts of this code were written with the help of Claude, Opus 5.5. All code was reviewed and tested by the authors, who take responsibility for it.
