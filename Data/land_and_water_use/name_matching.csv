@@ -3,6 +3,7 @@ almond production;Almonds, in shell;almond;perennial crop
 apple production;Apples;apple;perennial crop
 aubergine production, open field;Eggplants (aubergines);eggplant;annual crop
 barley grain production;Barley;barley;annual crop
+Barley grain, at farm;Barley;barley;annual crop
 Beans, dry, at farm;Beans, dry;bean;annual crop
 Beans, green, at farm;String beans;greenbean;annual crop
 beetroot production;Edible roots and tubers with high starch or inulin content, n.e.c., fresh;beetfor;annual crop
@@ -23,16 +24,19 @@ coriander production;Anise, badian, coriander, cumin, caraway, fennel and junipe
 grape production, conventional, plain region;Grapes;grape;perennial crop
 Groundnuts, with shell, at farm;Groundnuts, excluding shelled;groundnut;annual crop
 guar cultivation;Other pulses n.e.c.;legumenes;annual crop
+hibiscus cultivation;Other stimulant, spice and aromatic crops, n.e.c.;spicenes;annual crop
 leek production;Leeks and other alliaceous vegetables;vegetablenes;annual crop
 lemon production;Lemons and limes;lemonlime;perennial crop
 Lentils, at farm;Lentils, dry;lentil;annual crop
 Linseed, at farm;Linseed;linseed;annual crop
 Lupins, at farm;Lupins;lupin;annual crop
+Maize silage, at farm;Maize (corn);maize;annual crop
 Maize, at farm;Maize (corn);maize;annual crop
 mango production;Mangoes, guavas and mangosteens;mango;perennial crop
 millet production;Millet;millet;annual crop
 mint production;Peppermint, spearmint;spinach;annual crop
 Mustard seed, at farm;Mustard seed;mustard;annual crop
+Oat grain, at farm;Oats;oats;annual crop
 Oil palm fruit, at orchard;Oil palm fruit;oilpalm;perennial crop
 olive production;Olives;olive;perennial crop
 onion production;Onions and shallots, dry (excluding dehydrated);onion;annual crop
@@ -43,12 +47,15 @@ Potatoes, at farm;Potatoes;potato;annual crop
 quinoa production;Quinoa;quinoa;annual crop
 radish production, unheated;Edible roots and tubers with high starch or inulin content, n.e.c., fresh;rootnes;annual crop
 Rice, at farm;Rice;rice;annual crop
+Rye grain, at farm;Rye;rye;annual crop
 Sesame seed, at farm;Sesame seed;sesame;annual crop
+Soybeans, at farm;Soya beans;soybean;annual crop
 spelt grain production, conventional, plain region;Mixed grain;mixedgrain;annual crop
 Spinach, at farm;Spinach;spinach;annual crop
 sugar beet production;Sugar beet;sugarbeet;annual crop
+Sugar beet, at farm;Sugar beet;sugarbeet;annual crop
 Sunflower seed, at farm;Sunflower seed;sunflower;annual crop
 tea production, dried;Tea leaves;tea;perennial crop
 tomato production, processing grade, open field;Tomatoes;tomato;annual crop
+Triticale grain, at farm;Triticale;triticale;annual crop
 zucchini production, conventional, plain region;Other vegetables, fresh n.e.c.;vegetablenes;annual crop
-hibiscus cultivation;Other stimulant, spice and aromatic crops, n.e.c.;spicenes;annual crop
