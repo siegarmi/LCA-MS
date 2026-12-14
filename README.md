@@ -105,4 +105,4 @@ The regionalizide impact assessment methods were implemented based on data from 
 Transport distances were estimated using data from the [CERDI seadistance database](https://zenodo.org/records/46822#.VvFcNWMvyjp) and the [CEPII GeoDist database](https://cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=6).
 
 ## Use of AI
-Parts of this code were written with the help of Claude, Opus 5.5. All code was reviewed and tested by the authors, who take responsibility for it.
+Parts of this code (mainly uncertainty_utils.py, uncertainty_diagnostics.py, and inspect_npz.py) were written with the help of Claude, Opus 5.5. All code was reviewed and tested by the authors, who take responsibility for it.
